@@ -41,7 +41,9 @@ _（所列版本号为 Bitwarden 服务器的版本号，在此周期中发布�
 
 ### Password Manager
 
-* <i class="fa-star">:star:</i> **App 间同步解锁状态**：在同一设备上运行时，Bitwarden 网页 App、浏览器扩展和桌面 App 现可[同步其锁定与解锁状态](account/log-in-and-unlock/more-log-in-unlock-methods/synchronized-unlock.md)。
+* <i class="fa-star">:star:</i> Bitwarden App 重新设计：从 11 月 19 日开始，[重新设计的用户界面](https://bitwarden.com/blog/2026-design-update/)将逐步推送至云端用户的网页 App、桌面 App 和浏览器扩展。
+  * 对于云端客户，新版界面将在接下来几周内分阶段逐步推出。
+  * 对于自托管客户，相关更新将在未来的自托管服务器版本中推出。
 * <i class="fa-star">:star:</i> **Android 自动填充身份**：Bitwarden Android App 现支持[自动填充身份信息](password-manager/autofill/more-autofill-options/auto-fill-cards-and-identities.md)，例如姓名、电子邮箱和地址。
 
 ### Admin Console
@@ -54,7 +56,7 @@ _（所列版本号为 Bitwarden 服务器的版本号，在此周期中发布�
 
 ### 安全 <a href="#security" id="security"></a>
 
-* <i class="fa-star">:star:</i> **新用户加密机制更新**：从 2026.11.0 版本开始，新创建的 Bitwarden 账户将采用更新后的加密算法，来加密密码库数据、公钥加密及数字签名。现有用户将在后续版本中完成迁移。**当此项更新开始向新用户推出时，将发布新版**[**白皮书**](security/bitwarden-security-whitepaper.md)**。**
+* <i class="fa-star">:star:</i> **新用户加密更新**：从 2026.11.0 版本开始，新 Bitwarden 账户将采用更新后的加密算法，来加密密码库数据、公钥加密及数字签名。现有用户将在后续版本中完成迁移。**当此项更新开始向新用户推送时，将发布新版**[**白皮书**](security/bitwarden-security-whitepaper.md)**。**
 
 ## 2026.10.1
 
