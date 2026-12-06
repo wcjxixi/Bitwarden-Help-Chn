@@ -1,4 +1,4 @@
-# Bitwarden 安全白皮书
+# =Bitwarden 安全白皮书
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/article/bitwarden-security-white-paper/)
@@ -6,11 +6,11 @@
 
 ## 概述 <a href="#overview" id="overview"></a>
 
-### 人与人之间的联系比以往任何时候都更加紧密 <a href="#everyone-is-more-connected-than-ever" id="everyone-is-more-connected-than-ever"></a>
+#### 人与人之间的联系比以往任何时候都更加紧密 <a href="#everyone-is-more-connected-than-ever" id="everyone-is-more-connected-than-ever"></a>
 
 在当今社会，与互联网连接的设备和服务比以往任何时候都更加重要。随着越来越多的公司提供创新的软件即服务产品来改善用户的家庭和工作生活，凭据和机器机密的数量呈指数级增长。对他们安全的威胁也是如此。
 
-### 网络安全威胁很高，但应对措施不足 <a href="#cybersecurity-threats-are-high-but-practices-are-low" id="cybersecurity-threats-are-high-but-practices-are-low"></a>
+#### 网络安全威胁很高，但应对措施不足 <a href="#cybersecurity-threats-are-high-but-practices-are-low" id="cybersecurity-threats-are-high-but-practices-are-low"></a>
 
 用户和客户数据面临的威胁持续上升。几乎每周都会有数据泄露或勒索软件攻击的新闻出现，而这些仅仅是规模大到足以被公布的事件。2023 年，[IBM 报告](https://www.ibm.com/reports/data-breach)称，考虑到调查成本、法律费用、机会成本以及客户信任损失，美国数据泄露事件的平均成本接近 948 万美元。
 
@@ -20,7 +20,7 @@
 
 安全专家建议用户为每个账户使用不同的随机生成的密码。但如何管理所有这些密码呢？如何在整个组织中保持良好的密码习惯呢？
 
-### Bitwarden 帮助保护个人、企业和基础设施的安全 <a href="#bitwarden-helps-secure-individuals-businesses-and-infrastructure-secrets" id="bitwarden-helps-secure-individuals-businesses-and-infrastructure-secrets"></a>
+#### Bitwarden 帮助保护个人、企业和基础设施机密 <a href="#bitwarden-helps-secure-individuals-businesses-and-infrastructure-secrets" id="bitwarden-helps-secure-individuals-businesses-and-infrastructure-secrets"></a>
 
 Bitwarden 提供了一系列安全产品，旨在保护每个人，防止数据泄露，并确保工作效率。
 
@@ -30,7 +30,7 @@ Bitwarden Secrets Manager 使开发人员、DevOps 和 IT 团队能够存储、�
 
 Bitwarden Passwordless.dev 提供了开发人员所需的 API 和工具，以实施基于 FIDO2 WebAuthn 通行密钥身份验证（这是用于网站和应用程序的下一代安全凭据验证）。
 
-### 维护安全性和合规性 <a href="#maintaining-security-and-compliance" id="maintaining-security-and-compliance"></a>
+#### 维护安全性和合规性 <a href="#maintaining-security-and-compliance" id="maintaining-security-and-compliance"></a>
 
 Bitwarden 的解决方案、软件、基础设施和安全流程都是以多层次、深入防御的方式从头设计的。Bitwarden 的安全与合规计划基于 ISO27001 信息安全管理体系 (ISMS)。我们制定了相关政策来规范安全实践和流程，并持续更新，以确保其符合服务条款协议下所提供服务的适用法律、行业和监管要求。
 
@@ -60,7 +60,7 @@ Bitwarden 采用以下关键的安全措施来保护存储在 Bitwarden 中的�
 
 **合规性：**&#x42;itwarden 遵守AICPA SOC2 Type 2 /数据隐私框架、GDPR 和 CCPA 法规。[了解更多](compliance-audits-and-certifications.md)。
 
-### 适用于用户的安全工具 <a href="#security-tools-for-users" id="security-tools-for-users"></a>
+### 用户安全工具 <a href="#security-tools-for-users" id="security-tools-for-users"></a>
 
 以下工具由 Bitwarden 提供，个人用户和企业必须采取行动，以优化账户保护和避免锁定：
 
@@ -68,13 +68,13 @@ Bitwarden 采用以下关键的安全措施来保护存储在 Bitwarden 中的�
 
 Bitwarden 的用户数据保护从用户创建账户和主密码的那一刻就开始了。主密码是用户访问其存储了敏感数据的密码库的令牌。用户应使用强密码创建账户，Bitwarden 提供了一个密码强度指示器，以帮助用户创建强大的主密码：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6Nopwp0Wbr6FmfQBfzhAGb/e80b52613f70186f491e629cc7906c91/Screenshot_2024-04-01_at_9.41.44_AM.png?w=619&#x26;fm=avif" alt=""><figcaption><p>密码强度计</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6Nopwp0Wbr6FmfQBfzhAGb/6a283e756b602969ab9aedfecc0056f6/Password_strength_meter.png?w=544&#x26;fm=avif" alt=""><figcaption><p>密码强度计</p></figcaption></figure></div>
 
 当用户尝试使用弱主密码注册时，系统会发出警告，并且还提供了通过与 [Have I Been Pwned (HIBP)](https://haveibeenpwned.com/FAQs) 的集成来检查主密码是否已被泄露的选项：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2fc9uAmERxfK7QEkFzeeO0/0fbe2a9b1d207950a2d30358f904c405/Screenshot_2024-04-01_at_9.50.46_AM.png?w=619&#x26;fm=avif" alt=""><figcaption><p>密码弱或暴露</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2fc9uAmERxfK7QEkFzeeO0/3043cf3ec94b0c71396dc074134af413/Weak_or_exposed_master_password.png?w=553&#x26;fm=avif" alt=""><figcaption><p>弱或暴露的主密码</p></figcaption></figure></div>
 
-**用户永远不要忘记他们的主密码，这一点非常重要**。主密码：
+**用户永远不要忘记他们的主密码，这一点非常重要**。主密码是：
 
 * 使用后会被清除或标记为从内存中被移除。
 * 绝不会通过互联网传输到 Bitwarden 服务器。
@@ -92,7 +92,7 @@ Bitwarden 客户端提供了以下几种替代身份验证方法。其中一些�
 
 * **设备登录**：从 Bitwarden 客户端发起身份验证请求，并通过在您已登录的设备上批准该请求来完成身份验证。[了解它的工作原理](../account/log-in-and-unlock/more-log-in-unlock-methods/log-in-with-device.md)。
 * **通行密钥登录**：使用通行密钥登录 Bitwarden 客户端，如果该通行密钥支持 PRF，则使用它来解密您的密码库数据。[了解它的工作原理](../account/log-in-and-unlock/more-log-in-unlock-methods/log-in-with-passkeys.md)。
-* **受信任设备 SSO** ：受信任设备 SSO 允许用户使用 SSO 进行身份验证并使用设备存储的加密密钥解密其密码库，从而无需输入主密码。[了解它的工作原理](../admin-console/login-with-sso/trusted-devices/about-trusted-devices.md)。
+* **受信任设备 SSO**：受信任设备 SSO 允许用户使用 SSO 进行身份验证并使用设备存储的加密密钥解密其密码库，从而无需输入主密码。[了解它的工作原理](../admin-console/login-with-sso/trusted-devices/about-trusted-devices.md)。
 
 #### 两步登录 <a href="#two-step-login" id="two-step-login"></a>
 
@@ -137,9 +137,66 @@ Bitwarden 为用户提供了一个恢复代码，用于在丢失了辅助设备�
 2. 使用解密后的 **RSA 私钥**解密用户的**账户恢复密钥**，从而得到**用户对称密钥**（在产品中称为「账户加密密钥」）。
 3. **用户对称密钥**将用于加密新的**主密码** 。与标准密码更改类似，服务器存储的加密的账户加密密钥和服务器身份验证哈希值将被替换。
 
-## 哈希、密钥派生和加密 <a href="#hashing-key-derivation-and-encryption" id="hashing-key-derivation-and-encryption"></a>
+## 端到端加密 <a href="#end-to-end-encryption" id="end-to-end-encryption"></a>
 
-本章节将介绍当用户创建 Bitwarden 账户并随后登录以访问其数据时所实施的加密过程：
+### 密码学构建模块 <a href="#cryptographic-building-blocks" id="cryptographic-building-blocks"></a>
+
+#### 验证加密 <a href="#authenticated-encryption" id="authenticated-encryption"></a>
+
+#### 数字签名 <a href="#digital-signatures" id="digital-signatures"></a>
+
+#### 公钥加密 <a href="#public-key-encryption" id="public-key-encryption"></a>
+
+#### 密码随机性 <a href="#cryptographic-randomness" id="cryptographic-randomness"></a>
+
+### 账户加密版本 <a href="#account-encryption-versions" id="account-encryption-versions"></a>
+
+### 用户账户架构 <a href="#user-account-architecture" id="user-account-architecture"></a>
+
+### 当您创建组织时 <a href="#when-you-create-an-organization" id="when-you-create-an-organization"></a>
+
+创建组织时，会使用加密安全的伪随机数生成器 (CSPRNG) 生成**组织对称密钥**。该密钥用于加密组织所拥有的密码库数据，因此与组织成员共享数据需要安全地提供**组织对称密钥**的访问权限。不受保护的**组织对称密钥**绝不会存储在 Bitwarden 服务器上。
+
+**组织对称密钥**一经创建，就会使用 RSA-OAEP 和组织创建者的 **RSA 公钥**对其进行加密。
+
+{% hint style="info" %}
+每个用户在创建账户时都会生成一个 **RSA 密钥对**，无论其是否为组织成员，因此该密钥在创建组织之前就已经存在。**RSA 私钥**（用途如下所述）与用户的用**户对称密钥**一起加密存储，因此用户必须完全登录后才能访问它。
+{% endhint %}
+
+此操作的结果值称为**受保护的组织对称密钥**，并被发送到 Bitwarden 服务器。
+
+当组织创建者或任何组织成员登录到他们的账户时，客户端应用程序使用已解密的 **RSA 私钥**来解密**受保护的组织对称密钥**，从而产生**组织对称密钥**。使用组织对称密钥，在本地解密组织拥有的密码库数据。
+
+> **\[译者注]**：
+>
+> * **CSPRNG**：Cryptographically Secure Pseudorandom Number Generator（加密安全的伪随机数生成器）。是一种用于生成高安全性伪随机数的算法或工具。主要用于需要高安全性的场景，如加密密钥生成、数字签名、随机数种子等。
+> * **RSA-OAEP**：RSA Optimal Asymmetric Encryption Padding（RSA 最优非对称加密填充）。是一种基于 RSA 加密算法的填充方案，常用于加密敏感数据，如密钥或消息。
+
+### 当用户加入组织时 <a href="#when-users-join-an-organization" id="when-users-join-an-organization"></a>
+
+后续用户加入组织的过程非常相似，但有些差异值得注意。
+
+首先，组织的既定成员（特别是有权限入职其他用户的成员）向组织确认该用户。该既定成员由于已经登录其账户并完成了上一节中描述的组织数据解密过程，因此可以访问已解密的**组织对称密钥**。
+
+因此，当新用户得到确认时，既定成员的客户端将连接到 Bitwarden 服务器，获取新用户的 **RSA 公钥**（该密钥在创建账户时存储在 Bitwarden 服务器上），并用它来加密已解密的**组织对称密钥**。这会产生一个新的**受保护的组织对称密钥**，该密钥将发送到 Bitwarden 服务器并为新成员存储。
+
+{% hint style="info" %}
+每个**受保护的组织对称密钥**对于其用户来说都是唯一的，但是当使用特定用户的 **RSA 私钥**解密时，每个受保护的组织对称密钥都将解密为相同的要求的**组织对称密钥**。
+{% endhint %}
+
+新用户登录其账户时，客户端应用程序使用已解密的 **RSA 私钥**来解密**受保护的组织对称密钥**，从而产生**组织对称密钥**。使用组织对称密钥，在本地解密组织拥有的密码库数据。
+
+### 账户创建与密钥派生 <a href="#account-creation-and-key-derivation" id="account-creation-and-key-derivation"></a>
+
+#### 基于密码的密钥派生 (PBKDF) <a href="#password-based-key-derivation" id="password-based-key-derivation"></a>
+
+#### 账户创建流程 <a href="#account-creation-flow" id="account-creation-flow"></a>
+
+#### 主密码验证 <a href="#master-password-authentication" id="master-password-authentication"></a>
+
+#### 使用密码创建账户 <a href="#account-creation-using-a-password" id="account-creation-using-a-password"></a>
+
+#### 主密码解密 <a href="#master-password-decryption" id="master-password-decryption"></a>
 
 ### 账户创建 <a href="#account-creation" id="account-creation"></a>
 
@@ -191,20 +248,6 @@ Bitwarden 不会将主密码本身存储在本地或 Bitwarden 客户端内存�
 
 本章节将介绍当用户使用设备登录、通行密钥登录或使用受信任设备 SSO 时加密过程的变体。
 
-#### 设备登录 <a href="#log-in-with-device" id="log-in-with-device"></a>
-
-当发起设备登录时：
-
-1. 发起客户端向 Bitwarden 服务器发送请求，其中包括账户电子邮箱地址、唯一的**身份验证请求公钥**<mark style="color:red;">ª</mark> 和访问代码。
-2. 已注册设备，即已登录并在 Bitwarden 服务器中存储了[唯一设备 GUID](data/administrative-data.md) 的移动或桌面 App，将收到请求。
-3. 当请求获得批准时，批准客户端使用请求中包含的**身份验证请求公钥**对账户的**主密钥**和**主密码哈希**进行加密。
-4. 然后，批准客户端将**加密的主密钥**和**加密的主密码哈希**发送到 Bitwarden 服务器，并将请求标记为已完成。
-5. 发起客户端向 Bitwarden 服务器请求**加密的主密钥**和**加密的主密码哈希**。
-6. 然后，发起客户端使用**身份验证请求私钥**在**本地**解密**主密钥**和**主密码哈希**。
-7. 然后，发起客户端使用访问代码和已完成的身份验证请求，通过 Bitwarden Identity 服务对用户进行身份验证。
-
-<mark style="color:red;">ª</mark> - **身份验证请求公钥和私钥**是为每个无密码登录请求唯一生成的，并且仅在请求期间存在。如果请求未获批准或拒绝，则请求将过期并每 15 分钟从 Bitwarden 服务器中清除一次。
-
 #### 通行密钥登录 <a href="#log-in-with-passkeys" id="log-in-with-passkeys"></a>
 
 下面将介绍当用户的通行密钥被设置为加密时使用通行密钥登录的机制。用户可以选择不使用通行密钥进行加密。
@@ -231,6 +274,20 @@ Bitwarden 不会将主密码本身存储在本地或 Bitwarden 客户端内存�
 3. 使用 Bitwarden 提供的相同**盐化**和您的通行密钥特有的**内部机密**，在本地重新创建 **PRF 对称密钥**。
 4. **PRF 对称密钥**用于解密您的**PRF 加密私钥**，从而生成您的 **PRF 私钥**。
 5. **PRF 私钥**用于解密您的 **PRF 加密的用户对称密钥**，从而生成您的**用户对称密钥**。这用于解密您的密码库数据。
+
+#### 设备登录 <a href="#log-in-with-device" id="log-in-with-device"></a>
+
+当发起设备登录时：
+
+1. 发起客户端向 Bitwarden 服务器发送请求，其中包括账户电子邮箱地址、唯一的**身份验证请求公钥**<mark style="color:red;">ª</mark> 和访问代码。
+2. 已注册设备，即已登录并在 Bitwarden 服务器中存储了[唯一设备 GUID](data/administrative-data.md) 的移动或桌面 App，将收到请求。
+3. 当请求获得批准时，批准客户端使用请求中包含的**身份验证请求公钥**对账户的**主密钥**和**主密码哈希**进行加密。
+4. 然后，批准客户端将**加密的主密钥**和**加密的主密码哈希**发送到 Bitwarden 服务器，并将请求标记为已完成。
+5. 发起客户端向 Bitwarden 服务器请求**加密的主密钥**和**加密的主密码哈希**。
+6. 然后，发起客户端使用**身份验证请求私钥**在**本地**解密**主密钥**和**主密码哈希**。
+7. 然后，发起客户端使用访问代码和已完成的身份验证请求，通过 Bitwarden Identity 服务对用户进行身份验证。
+
+<mark style="color:red;">ª</mark> - **身份验证请求公钥和私钥**是为每个无密码登录请求唯一生成的，并且仅在请求期间存在。如果请求未获批准或拒绝，则请求将过期并每 15 分钟从 Bitwarden 服务器中清除一次。
 
 #### 受信任设备 SSO <a href="#sso-with-trusted-devices" id="sso-with-trusted-devices"></a>
 
@@ -321,7 +378,9 @@ Bitwarden 不会将主密码本身存储在本地或 Bitwarden 客户端内存�
 {% endtab %}
 {% endtabs %}
 
-## 在用户之间共享数据 <a href="#sharing-data-between-users" id="sharing-data-between-users"></a>
+### 密码库项目加密 <a href="#vault-item-encryption" id="vault-item-encryption"></a>
+
+### 在用户之间共享数据 <a href="#sharing-data-between-users" id="sharing-data-between-users"></a>
 
 协作是使用密码管理器的主要优势之一。要实现共享，首先需要创建一个[组织](../admin-console/organizations-overview.md)。Bitwarden 组织是一个实体，它将希望共享项目的用户联系在一起。组织可以是家庭、团队、公司或其他任何希望共享数据的群体。
 
@@ -329,40 +388,13 @@ Bitwarden 不会将主密码本身存储在本地或 Bitwarden 客户端内存�
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1f8B41wwuVVuaJP8NjI8jy/c059ab0fa4a645eb14973571c7669128/whitepaper-orgcloseup.png?w=960&#x26;fm=avif" alt=""><figcaption><p>组织密钥保护与交换</p></figcaption></figure></div>
 
-### 当您创建组织时 <a href="#when-you-create-an-organization" id="when-you-create-an-organization"></a>
+### 内存清除 <a href="#memory-clearing" id="memory-clearing"></a>
 
-创建组织时，会使用加密安全的伪随机数生成器 (CSPRNG) 生成**组织对称密钥**。该密钥用于加密组织所拥有的密码库数据，因此与组织成员共享数据需要安全地提供**组织对称密钥**的访问权限。不受保护的**组织对称密钥**绝不会存储在 Bitwarden 服务器上。
+### 密钥生命周期 <a href="#key-lifespan" id="key-lifespan"></a>
 
-**组织对称密钥**一经创建，就会使用 RSA-OAEP 和组织创建者的 **RSA 公钥**对其进行加密。
+### 轮换账户加密密钥 <a href="#rotating-an-account-encryption-key" id="rotating-an-account-encryption-key"></a>
 
-{% hint style="info" %}
-每个用户在创建账户时都会生成一个 **RSA 密钥对**，无论其是否为组织成员，因此该密钥在创建组织之前就已经存在。**RSA 私钥**（用途如下所述）与用户的用**户对称密钥**一起加密存储，因此用户必须完全登录后才能访问它。
-{% endhint %}
-
-此操作的结果值称为**受保护的组织对称密钥**，并被发送到 Bitwarden 服务器。
-
-当组织创建者或任何组织成员登录到他们的账户时，客户端应用程序使用已解密的 **RSA 私钥**来解密**受保护的组织对称密钥**，从而产生**组织对称密钥**。使用组织对称密钥，在本地解密组织拥有的密码库数据。
-
-> **\[译者注]**：
->
-> * **CSPRNG**：Cryptographically Secure Pseudorandom Number Generator（加密安全的伪随机数生成器）。是一种用于生成高安全性伪随机数的算法或工具。主要用于需要高安全性的场景，如加密密钥生成、数字签名、随机数种子等。
-> * **RSA-OAEP**：RSA Optimal Asymmetric Encryption Padding（RSA 最优非对称加密填充）。是一种基于 RSA 加密算法的填充方案，常用于加密敏感数据，如密钥或消息。
-
-### 当用户加入组织时 <a href="#when-users-join-an-organization" id="when-users-join-an-organization"></a>
-
-后续用户加入组织的过程非常相似，但有些差异值得注意。
-
-首先，组织的既定成员（特别是有权限入职其他用户的成员）向组织确认该用户。该既定成员由于已经登录其账户并完成了上一节中描述的组织数据解密过程，因此可以访问已解密的**组织对称密钥**。
-
-因此，当新用户得到确认时，既定成员的客户端将连接到 Bitwarden 服务器，获取新用户的 **RSA 公钥**（该密钥在创建账户时存储在 Bitwarden 服务器上），并用它来加密已解密的**组织对称密钥**。这会产生一个新的**受保护的组织对称密钥**，该密钥将发送到 Bitwarden 服务器并为新成员存储。
-
-{% hint style="info" %}
-每个**受保护的组织对称密钥**对于其用户来说都是唯一的，但是当使用特定用户的 **RSA 私钥**解密时，每个受保护的组织对称密钥都将解密为相同的要求的**组织对称密钥**。
-{% endhint %}
-
-新用户登录其账户时，客户端应用程序使用已解密的 **RSA 私钥**来解密**受保护的组织对称密钥**，从而产生**组织对称密钥**。使用组织对称密钥，在本地解密组织拥有的密码库数据。
-
-### 其他安全措施 <a href="#additional-security-measures" id="additional-security-measures"></a>
+### 额外的安全措施 <a href="#additional-security-measures" id="additional-security-measures"></a>
 
 #### 访问控制、权限和角色 <a href="#access-controls-permissions-and-roles" id="access-controls-permissions-and-roles"></a>
 
@@ -497,7 +529,7 @@ Bitwarden 为所有生产系统维护文档化的运行手册，涵盖部署、�
 
 Bitwarden 使用 Microsoft 团队管理的服务（包括 Azure Kubernetes 服务 (AKS)）在 Microsoft Azure 云中安全地处理和存储所有数据。
 
-#### Azure Kubernetes Services (AKS)
+#### Azure Kubernetes Services (AKS) <a href="#azure-kubernetes-services" id="azure-kubernetes-services"></a>
 
 使用云安全态势管理和漏洞管理服务建立和监控安全基准配置。
 
@@ -530,14 +562,14 @@ Bitwarden 使用内容分发网络 (CDN) 服务，以便在边缘提供网页应
 
 Bitwarden 是一款开源软件。我们所有的源代码都托管在 GitHub 上，任何人都可以免费审查。Bitwarden 源代码由信誉良好的第三方安全审计公司和独立安全研究人员进行审计。此外，Bitwarden 漏洞披露计划还寻求 HackerOne 黑客社区的帮助，以提高 Bitwarden 的安全性。
 
-### 扫码扫描 <a href="#code-scanning" id="code-scanning"></a>
+### 代码扫描 <a href="#code-scanning" id="code-scanning"></a>
 
 除了由信誉良好的第三方安全审计公司和独立安全研究人员对 Bitwarden 源代码进行审计之外，每当向任何 Bitwarden 存储库中的任何分支进行推送时，都会使用以下一组工具扫描 Bitwarden 源代码：
 
 * **Checkmarx One**：用于静态应用程序安全测试 (SAST)、动态应用程序安全测试 (DAST)、软件组合分析 (SCA)、恶意包检测、基础设施即代码 (IaC) 和容器扫描，以快速发现潜在漏洞并将其呈现给 Bitwarden 工程师。
 * **SonarQube**：用于代码质量分析，以确保遵循安全性、可靠性和可维护性的最佳实践。
 * **Codecov**：用于测试覆盖率分析，以最大限度地增加自动化测试中包含的代码量。
-* **Linters**：一些以安全为中心的 linter 也用于检查所有代码更改。
+* **Linters**：还有多种专注于安全性的代码检查工具，用于检查所有的代码变更。
 
 ### 业务连续性和灾难恢复 <a href="#business-continuity-and-disaster-recovery" id="business-continuity-and-disaster-recovery"></a>
 
@@ -545,7 +577,7 @@ Bitwarden 采用了 Microsoft Azure 的全套灾难恢复和业务连续性实�
 
 ### 软件生命周期和变更管理 <a href="#software-lifecycle-and-change-management" id="software-lifecycle-and-change-management"></a>
 
-Bitwarden 对平台、应用程序和生产基础设施的变更进行评估，以最大限度地降低风险，并按照 Bitwarden 的标准操作程序实施变更。
+Bitwarden 会对平台、应用程序和生产基础设施的变更进行评估，以最大限度地降低风险，并按照 Bitwarden 的标准操作程序实施变更。
 
 变更请求项目根据路线图进行规划，并提交给工程部门。工程部门将对其能力进行审查和评估，并对每个变更请求项目的工作量进行评估。经过审核和评估后，产品和工程团队将制定具体版本的工作内容。当该版本的开发生命周期开始时，首席技术官会通过沟通渠道和管理会议提供该版本的详细信息。
 
