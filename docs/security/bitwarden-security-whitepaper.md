@@ -116,7 +116,7 @@ Bitwarden 为用户提供了一个恢复代码，用于在丢失了辅助设备�
 2. 受让人将通过电子邮件收到邀请通知，并接受邀请成为可信紧急联系人。接受邀请后，受让人的 **RSA 公共密钥**将与邀请一起存储。
 3. 授予人将通过电子邮件收到接受通知，并确认受让人成为其可信紧急联系人。确认后，授予人的**用户对称密钥**将使用受让人的 **RSA 公共密钥**进行加密，并在加密后存储。受让人将收到确认通知。
 4. 发生紧急情况时，受让人可以提交紧急访问请求以要求进入授予人的密码库。
-5. 授予人将通过电子邮件收到请求通知。授予人可以随时手动批准请求，否则请求将受到授予人指定的等待时间的约束。当请求被批准或等待时间结束后，经**公钥加密的主密钥**将交付给受让人，并使用受让人的 **RSA 私钥**进行解密。
+5. 授予人将通过电子邮件收到请求通知。授予人可以随时手动批准请求，否则请求将受到授予人指定的等待时间的约束。当请求被批准或等待时间结束后，经**公钥-已加密的用户对称密钥**将交付给受让人，并使用受让人的 **RSA 私钥**进行解密。
 6. 根据指定的用户访问级别，受让人可以：
    * 获得对授予人密码库中的项目的查看/读取权限。
    * 被要求为授予人的密码库创建新的主密码。
@@ -147,12 +147,12 @@ Bitwarden 的安全架构采用了成熟的加密技术，这些技术相互配�
 
 对于给定的数据，Bitwarden 会采用两种对称加密方式中的一种来进行加密处理：
 
-* AES-256-CBC 结合 HMAC：采用密码块链接模式 (CBC) 的 AES 加密算法，并结合 HMAC（基于哈希的消息验证码）进行身份验证。
-* XAES-GCM：一种现代化的对称加密算法。
+* **结合 HMAC 的 AES-256-CBC**：结合 HMAC（基于哈希的消息验证码）身份验证的密码块链接模式 (CBC) 的 AES。
+* **XAES-GCM**：一种现代化的对称加密算法。
 
 AES 是一种加密标准，被美国政府以及世界各地的其他政府机构用于保护绝密数据。这两种加密方式都因其在防止网络攻击方面的有效性而受到安全研究人员的认可。
 
-AES-256-CBC 结合 HMAC 密钥包含两个子密钥：一个 256 位的 AES 加密密钥，以及一个 256 位的 HMAC 身份验证密钥。XAES-GCM 密钥也是 256 位，既用于加密也用于身份验证，其具体规格由 XAES-GCM 标准定义。
+结合 HMAC 的 AES-256-CBC 密钥包含两个子密钥：一个 256 位的 AES 加密密钥，以及一个 256 位的 HMAC 身份验证密钥。XAES-GCM 密钥也是 256 位，既用于加密也用于身份验证，其具体规格由 XAES-GCM 标准定义。
 
 {% hint style="info" %}
 应用于用户的密码库数据的加密方案取决于该账户的加密版本。目前，组织数据采用 AES-256-CBC-HMAC 进行加密保护。
@@ -224,13 +224,13 @@ Optimal Asymmetric Encryption Padding (OAEP) 模式采用 RSA 算法进行公钥
 每个**受保护的组织对称密钥**对于其用户来说都是唯一的，但是当使用特定用户的 **RSA 私钥**解密时，每个受保护的组织对称密钥都将解密为相同的要求的**组织对称密钥**。
 {% endhint %}
 
-新用户登录其账户时，客户端应用程序使用解密后的 **RSA 私钥**来解密**受保护的组织对称密钥**，从而得到**组织对称密钥**。使用组织对称密钥，在本地解密组织拥有的密码库数据。
+新用户登录其账户时，客户端应用程序使用解密后的 **RSA 私钥**来解密新的**受保护的组织对称密钥**，从而得到**组织对称密钥**。使用组织对称密钥，在本地解密组织拥有的密码库数据。
 
 ### 账户创建与密钥派生 <a href="#account-creation-and-key-derivation" id="account-creation-and-key-derivation"></a>
 
 #### 基于密码的密钥派生 (PBKDF) <a href="#password-based-key-derivation" id="password-based-key-derivation"></a>
 
-通过密钥派生函数 (KDF)，密码库数据能够免受暴力攻击的威胁；该函数可利用您的主密码来确保身份验证与解密的安全性。
+通过密钥派生函数 (KDF)，密码库数据能够免受暴力攻击的威胁，该函数使用您的主密码来确保身份验证与解密的安全性。
 
 * **加密版本 1 账户**使用 PBKDF2，迭代次数为 600,000 次。
 * **加密版本 2 账户**使用 Argon2id，迭代次数为 6 次，内存使用量为 32 MiB。由于其基于内存消耗量的设计方式，因此能够提供更强的保护。
@@ -239,7 +239,7 @@ Optimal Asymmetric Encryption Padding (OAEP) 模式采用 RSA 算法进行公钥
 
 #### 账户创建流程 <a href="#account-creation-flow" id="account-creation-flow"></a>
 
-当使用主密码创建账户时，会按照[用户账户架构](bitwarden-security-whitepaper.md#user-account-architecture)中的描述，生成**主密码哈希值**以及**受保护的对称密钥**。
+当使用主密码创建账户时，将按照[用户账户架构](bitwarden-security-whitepaper.md#user-account-architecture)中的描述，创建**主密码哈希**和**受保护的对称密钥**。
 
 **版本 1 账户（2026 年之前创建）**
 
@@ -259,7 +259,7 @@ Optimal Asymmetric Encryption Padding (OAEP) 模式采用 RSA 算法进行公钥
 
 #### 主密码身份验证 <a href="#master-password-authentication" id="master-password-authentication"></a>
 
-用户需要输入电子邮箱地址，通常还需要输入密码才能登录 Bitwarden 账户。登录时，Bitwarden 会使用基于密码的密钥派生函数 2 (PBKDF2)，默认迭代次数为 600,000 次，并结合账户电子邮箱地址作为盐值，从而对主密码进行扩展。最终得到的盐化值即为 256 位的**主密钥**。使用 **PBKDF2-SHA256**，以**主密钥**和主密码的盐值为输入，生成**主密码哈希值**，该哈希值会被发送到服务器，通过与服务器上存储的哈希值进行比对来完成身份验证。
+用户需要输入电子邮箱地址，通常还需要输入密码才能登录 Bitwarden 账户。登录时，Bitwarden 会使用基于密码的默认迭代次数为 600,000 次的密钥派生函数 2 (PBKDF2)，并结合账户电子邮箱地址作为盐值，从而对主密码进行扩展。最终得到的盐化值即为 256 位的**主密钥**。然后，使用 **PBKDF2-SHA256**，以**主密钥**和主密码的盐值为有效载荷，生成**主密码哈希值**，该哈希值会被发送到服务器，通过与服务器上存储的哈希值进行比对来完成身份验证。
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6nm36M2VAPwxdwlD8HoR2N/0b39079292cb7c80ac5147ffa5ab36eb/whitepaper-1.png?w=960&#x26;fm=avif" alt=""><figcaption><p>基于密码的密钥派生</p></figcaption></figure></div>
 
@@ -269,9 +269,9 @@ Optimal Asymmetric Encryption Padding (OAEP) 模式采用 RSA 算法进行公钥
 
 #### 使用密码创建账户 <a href="#account-creation-using-a-password" id="account-creation-using-a-password"></a>
 
-当使用主密码创建账户时，如前文所述，会创建**主密码哈希值**以及**受保护的对称密钥**。
+当使用主密码创建账户时，如上述章节所述，将创建**主密码哈希值**以及**受保护的对称密钥**。
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1rLMJoZFka4Per5lIyuMv9/33bc3f62358591bfe4cb86d3c3375535/whitepaper-acctcreate.png?w=960&#x26;fm=avif" alt=""><figcaption><p>Bitwarden 密码散列、密钥派生和加密</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1rLMJoZFka4Per5lIyuMv9/33bc3f62358591bfe4cb86d3c3375535/whitepaper-acctcreate.png?w=960&#x26;fm=avif" alt=""><figcaption><p>Bitwarden 密码哈希、密钥派生和加密</p></figcaption></figure></div>
 
 对于版本 1（2026 年 11 月之前的账户）的用户加密，默认的 KDF 为 PBKDF2，迭代次数为 600,000 次。创建账户时会生成一个**用户对称密钥**以及一个 RSA 密钥对。此用户对称密钥用于保护 RSA 密钥对。
 
@@ -287,19 +287,19 @@ Optimal Asymmetric Encryption Padding (OAEP) 模式采用 RSA 算法进行公钥
 
 ### 变体 <a href="#variations" id="variations"></a>
 
-本章节将介绍当用户使用设备登录、通行密钥登录或使用受信任设备 SSO 时加密过程的变体。
+本章节将介绍当用户使用设备登录、使用通行密钥登录或使用受信任设备 SSO 时加密过程的变体。
 
 #### 通行密钥登录 <a href="#log-in-with-passkeys" id="log-in-with-passkeys"></a>
 
-以下介绍了当用户的通行密钥被设置为加密时使用通行密钥登录的机制。当然，用户也可以选择不使用通行密钥进行加密。
+以下描述了当用户的通行密钥被设置为加密时使用通行密钥登录的机制。当然，用户也可以选择不使用通行密钥进行加密。
 
 当通行密钥被注册用于登录 Bitwarden 时：
 
-1. 身份验证器通过 WebAuthn API 生成**通行密钥公钥和私钥对**。根据定义，该密钥对构成了您的通行密钥。鉴权选项，例如使用的加密算法，由 Bitwarden 提供给身份验证器。
-2. 身份验证器通过 WebAuthn API 的 PRF 扩展生成 **PRF 对称密钥**。该密钥源自您的通行密钥特有的**内部机密**和 Bitwarden 提供的**盐化**。
-3. Bitwarden 客户端生成 **PRF 公钥和私钥对**。PRF 公钥对您的**用户对称密钥**（在产品中称为「账户加密密钥」）进行加密，您的客户端可以通过登录和解锁来访问该密钥，并将生成的 **PRF 加密的用户对称密钥**发送到服务器。
-4. 使用 **PRF 对称密钥**（请参阅步骤 2）加密 **PRF 私钥**，并将生成的 **PRF 加密的私钥**发送到服务器。
-5. 您的客户端将数据发送到 Bitwarden 服务器，为您的账户创建新的通行密钥凭据记录。如果您的通行密钥被注册为支持密码库加密和解密，则此记录包括：
+1. 身份验证器通过 WebAuthn API 生成**通行密钥公钥和私钥对**。根据定义，该密钥对构成了您的通行密钥。Bitwarden 会向身份验证器提供鉴权选项，例如使用的加密算法。
+2. 身份验证器通过 WebAuthn API 的 PRF 扩展生成 **PRF 对称密钥**。该密钥派生自您的通行密钥特有的**内部机密**和 Bitwarden 提供的**盐值**。
+3. Bitwarden 客户端生成 **PRF 公钥和私钥对**。PRF 公钥对您的**用户对称密钥**（在产品中称为「账户加密密钥」）进行加密，您的客户端可以通过登录和解锁来访问该密钥，并将生成的 **PRF-已加密的用户对称密钥**发送到服务器。
+4. 使用 **PRF 对称密钥**（请参阅步骤 2）加密 **PRF 私钥**，并将生成的 **PRF-已加密的私钥**发送到服务器。
+5. 您的客户端将数据发送到 Bitwarden 服务器，为您的账户创建新的通行密钥凭据记录。如果您的通行密钥被注册为支持密码库加密和解密，则此记录包含：
    * 通行密钥名称
    * 通行密钥公钥
    * 用户对称密钥加密的 PRF 公钥
@@ -311,46 +311,46 @@ Optimal Asymmetric Encryption Padding (OAEP) 模式采用 RSA 算法进行公钥
 当使用通行密钥登录，特别是解密您的密码库数据时：
 
 1. 使用 WebAuthn API 公钥加密技术，您的身份验证请求将得到断言和确认。
-2. 您的 **PRF 加密的用户对称密钥**（在产品中称为「账户加密密钥」）和 **PRF 加密的私钥**将从服务器发送到您的客户端。
-3. 使用 Bitwarden 提供的相同**盐化**和您的通行密钥特有的**内部机密**，在本地重新创建 **PRF 对称密钥**。
-4. **PRF 对称密钥**用于解密您的**PRF 加密私钥**，从而生成您的 **PRF 私钥**。
-5. **PRF 私钥**用于解密您的 **PRF 加密的用户对称密钥**，从而生成您的**用户对称密钥**。这用于解密您的密码库数据。
+2. 您的 **PRF-已加密的用户对称密钥**（在产品中称为「账户加密密钥」）和 **PRF-已加密的私钥**将从服务器发送到您的客户端。
+3. 使用 Bitwarden 提供的相同**盐值**和您的通行密钥特有的**内部机密**，在本地重新创建 **PRF 对称密钥**。
+4. **PRF 对称密钥**用于解密您的**PRF-已加密的私钥**，从而生成您的 **PRF 私钥**。
+5. **PRF 私钥**用于解密您的 **PRF-已加密的用户对称密钥**，从而生成您的**用户对称密钥**。该密钥用于解密您的密码库数据。
 
-#### ===设备登录 <a href="#log-in-with-device" id="log-in-with-device"></a>
+#### 设备登录 <a href="#log-in-with-device" id="log-in-with-device"></a>
 
-当发起设备登录时：
+设备登录是一种机制，它允许已认证且已解锁的设备授权另一台设备登录，并向该设备提供访问用户账户所需的解密密钥。当发起设备登录时：
 
-1. 发起客户端向 Bitwarden 服务器发送请求，其中包括账户电子邮箱地址、唯一的**身份验证请求公钥**<mark style="color:red;">ª</mark> 和访问代码。
-2. 已注册设备，即已登录并在 Bitwarden 服务器中存储了[唯一设备 GUID](data/administrative-data.md) 的移动或桌面 App，将收到请求。
-3. 当请求获得批准时，批准客户端使用请求中包含的**身份验证请求公钥**对账户的**主密钥**和**主密码哈希**进行加密。
-4. 然后，批准客户端将**加密的主密钥**和**加密的主密码哈希**发送到 Bitwarden 服务器，并将请求标记为已完成。
-5. 发起客户端向 Bitwarden 服务器请求**加密的主密钥**和**加密的主密码哈希**。
-6. 然后，发起客户端使用**身份验证请求私钥**在**本地**解密**主密钥**和**主密码哈希**。
-7. 然后，发起客户端使用访问代码和已完成的身份验证请求，通过 Bitwarden Identity 服务对用户进行身份验证。
+1. 发起客户端向 Bitwarden 数据库中的身份验证请求表发请求，，其中包括账户电子邮箱地址、唯一的**身份验证请求公钥**<mark style="color:red;">ª</mark> 和访问代码。已注册设备，即已登录并在 Bitwarden 服务器中存储了[设备特定 GUID](data/administrative-data.md) 的移动或桌面 App，将收到请求。
+2. 当请求获得批准时，批准客户端使用请求中包含的**身份验证请求公钥**对账户的**用户加密密钥**进行加密。
+3. 然后，批准客户端将加密的**用户加密密钥**发送到身份验证请求记录，并将请求标记为已完成。
+4. 发起客户端请求**用户加密密钥**。
+5. 然后，发起客户端使用**身份验证请求私钥**在**本地**解密**用户加密密钥**。
+6. 然后，发起客户端使用访问代码向 Bitwarden Identity 服务对用户进行身份验证。
+7. 然后，发起客户端可以获取用户的密码库数据，然后使用**用户加密密钥**对其进行解密。
 
-<mark style="color:red;">ª</mark> - **身份验证请求公钥和私钥**是为每个无密码登录请求唯一生成的，并且仅在请求期间存在。如果请求未获批准或拒绝，则请求将过期并每 15 分钟从 Bitwarden 服务器中清除一次。
+<mark style="color:red;">ª</mark> - **身份验证请求公钥和私钥**是为每个无密码登录请求唯一生成的，并且仅在请求期间存在。如果请求未获批准或拒绝，则该请求将过期并定期清除。
 
 #### 受信任设备 SSO <a href="#sso-with-trusted-devices" id="sso-with-trusted-devices"></a>
 
-下面章节介绍了不同受信任设备程序中的加密过程和密钥交换：
+下面章节描述了不同受信任设备流程中的加密过程和密钥交换：
 
 {% tabs %}
 {% tab title="入职" %}
-当新用户加入组织时，会使用**组织公钥**对其账户加密密钥进行加密，从而创建**账户恢复密钥**（[了解更多](https://help.ppgg.in/admin-console/user-management/account-recovery)）。账户恢复是启用受信任设备 SSO 的先决条件。
+[账户恢复](../admin-console/manage-members/account-recovery/about-account-recovery.md)是启用受信任设备 SSO 的先决条件。当新用户加入共享密码库时，会使用**组织公钥**对其账户加密密钥进行加密，从而创建**账户恢复密钥**。
 
-然后询问用户是否想要记住或信任此设备。当他们选择这样做时：
+然后询问用户是否想要记住或信任此设备。当用户选择这样做时：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2o9o8L0JZMvWZYJvfKGMzj/b7cab59682862c8e782331ed6a2ef9d9/td-create.png?w=960&#x26;fm=avif" alt=""><figcaption><p>创建受信任设备</p></figcaption></figure></div>
 
 1. 客户端生成一个新的**设备密钥**。该密钥永远不会离开客户端。
 2. 客户端生成一个新的 RSA 密钥对，称为**设备私钥**和**设备公钥**。
-3. 用户的账户加密密钥使用未加密的**设备公钥**进行加密，并将结果值作为**公钥加密的用户密钥**发送到服务器。
-4. **设备公钥**使用用户的账户加密密钥进行加密，并将结果值作为**用户密钥加密的公钥**发送到服务器。
-5. **设备私钥**使用第一个**设备密钥**进行加密，并将所得值作为**设备密钥加密的私钥**发送到服务器。
+3. 用户的账户加密密钥使用未加密的**设备公钥**进行加密，并将结果值作为**公钥-已加密的用户密钥**发送到服务器。
+4. **设备公钥**使用用户的账户加密密钥进行加密，并将结果值作为**用户密钥-已加密的公钥**发送到服务器。
+5. **设备私钥**使用第一个**设备密钥**进行加密，并将所得值作为**设备密钥-已加密的私钥**发送到服务器。
 
-最重要的是，在发起登录&#x65F6;**，公钥加密的用户密钥**和**设备密钥加密的私钥**将从服务器发送到客户端。
+最重要的是，在发起登录&#x65F6;**，公钥-已加密的用户密钥**和**设备密钥-已加密的私钥**将从服务器发送到客户端。
 
-如果用户需要轮换其账户加密密钥，则将使用**用户密钥加密的公钥**。
+如果用户需要轮换其账户加密密钥，则将使用**用户密钥-已加密的公钥**。
 {% endtab %}
 
 {% tab title="登录" %}
@@ -358,11 +358,11 @@ Optimal Asymmetric Encryption Padding (OAEP) 模式采用 RSA 算法进行公钥
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/61SSa6ITlRaICIUoCzEiVp/746cf3ba3005b4118d20319e894c47c7/td-use.png?w=960&#x26;fm=avif" alt=""><figcaption><p>使用受信任设备</p></figcaption></figure></div>
 
-1. 用户的**公钥加密的用户密钥**（用于解密密码库数据的账户加密密钥的加密版本）从服务器发送到客户端。
-2. 用户的**设备密钥加密的私钥**（用于解密**公钥加密的用户密钥**的未加密版本）从服务器发送到客户端。
+1. 用户的**公钥-已加密的用户密钥**（用于解密密码库数据的账户加密密钥的加密版本）从服务器发送到客户端。
+2. 用户的**设备密钥-已加密的私钥**（用于解密**公钥-已加密的用户密钥**的未加密版本）从服务器发送到客户端。
 3. 客户端使用**设备密钥**解密**设备密钥加密的私钥**，该**设备密钥**永远不会离开客户端。
-4. 现在未加密的**设备私钥**用于解密**公钥加密的用户密钥**，从而产生用户的账户加密密钥。
-5. 用户的账户加密密钥解密密码库数据。
+4. 现在未加密的**设备私钥**用于解密**公钥-已加密的用户密钥**，从而得到用户的账户加密密钥。
+5. 用户的账户加密密钥用于解密密码库数据。
 {% endtab %}
 
 {% tab title="批准" %}
@@ -370,17 +370,17 @@ Optimal Asymmetric Encryption Padding (OAEP) 模式采用 RSA 算法进行公钥
 
 * **从其他设备批准：**
 
-1、触发[此处](https://help.ppgg.in/my-account/log-in-and-unlock/log-in-with-device#how-it-works)记录的流程后，客户端就获得并解密了账户加密密钥。
+1、触发[此处](../account/log-in-and-unlock/more-log-in-unlock-methods/log-in-with-device.md#how-it-works)记录的流程后，客户端就获得并解密了账户加密密钥。
 
 2、用户现在可以使用解密后的账户加密密钥解密其密码库数据。如果用户选择信任该设备，则会按照**入职**选项卡中的说明与客户端建立信任。
 
 * **请求管理员批准：**
 
-1、发起请求的客户端向 Bitwarden 数据库中的验证请求表 POST 一个请求，其中包括账户电子邮箱地址、唯一的**身份验证请求公钥**<mark style="color:red;">ª</mark> 和访问代码。
+1、发起请求的客户端向 Bitwarden 数据库中的验证请求表 POST 一个请求，其中包括账户电子邮箱地址、唯一的**身份验证请求公钥**<mark style="color:red;">ª</mark>。
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1CgwXVCrjssDwsz2Aie4mV/aac6c3975c9a8d225074268c093cadc3/2025-04-30_09-33-37.png?w=1113&#x26;fm=avif" alt=""><figcaption><p>用户请求管理员批准（步骤 1）</p></figcaption></figure></div>
 
-2、管理员可在设备批准页面上[批准或拒绝此请求](https://help.ppgg.in/admin-console/login-with-sso/trusted-devices/approve-a-trusted-device)。
+2、管理员可在设备批准页面上[批准或拒绝此请求](../admin-console/login-with-sso/trusted-devices/approve-a-trusted-device.md)。
 
 3、请求获得管理员批准后，被批准客户端会使用请求中包含的**身份验证请求公钥**对用户的账户加密密钥进行加密。
 
@@ -394,18 +394,18 @@ Optimal Asymmetric Encryption Padding (OAEP) 模式采用 RSA 算法进行公钥
 
 6、使用解密后的账户加密密钥，与客户端建立信任关系，详见**入职**选项卡。
 
-<mark style="color:red;">ª</mark> - **身份验证请求公钥**和**私钥**是为每一个无密码登录请求生成的唯一密钥，其存在时间与请求的存在时间相同。未被批准的请求，请求将在 1 周后过期。
+<mark style="color:red;">ª</mark> - **身份验证请求公钥**和**私钥**是为每一个无密码登录请求唯一生成的，其存在时间与请求的存在时间相同。未被批准的请求将在 1 周后过期。
 
 * **使用主密码批准：**
 
-1、按照安全白皮书中「[身份验证和解密](https://help.ppgg.in/security/bitwarden-security-whitepaper#authentication-and-decryption)」部分的说明，获取并解密用户的账户加密密钥。
+1、按照安全白皮书中身份验证和解密部分的说明，获取并解密用户的账户加密密钥。
 
 2、使用解密后的账户加密密钥，按照**入职**选项卡中的说明与客户建立信任。
 {% endtab %}
 
 {% tab title="密钥轮换" %}
 {% hint style="info" %}
-只有拥有主密码的用户才能轮换其[账户加密密钥](https://help.ppgg.in/security/account-encryption-key)。[了解更多](https://help.ppgg.in/admin-console/login-with-sso/trusted-devices/about-trusted-devices#impact-on-master-passwords)。
+只有拥有主密码的用户才能轮换其[账户加密密钥](encryption/encryption-key-rotation.md)。[了解更多](../admin-console/login-with-sso/trusted-devices/about-trusted-devices.md#impact-on-master-passwords)。
 {% endhint %}
 
 当用户轮换其[账户加密密钥](encryption/encryption-key-rotation.md)时，正常轮换过程如下：
@@ -420,6 +420,14 @@ Optimal Asymmetric Encryption Padding (OAEP) 模式采用 RSA 算法进行公钥
 {% endtabs %}
 
 ### 密码库项目加密 <a href="#vault-item-encryption" id="vault-item-encryption"></a>
+
+每个密码库项目都使用唯一的**对称密钥**进行加密。对于组织密码库中的项目，该密钥由组织的**对称密钥**保护。对于用户密码库中的项目，该密钥由用户的**账户对称密钥**保护。附件增加了一层额外的加密：**对称密钥**保护着每个附件的**附件密钥**，该密钥用于加密附件数据。
+
+这种分层加密结构可以确保：
+
+* 每个项目都可以独立于其他项目进行解密。
+* 泄露一个项目的密钥不会泄露其他项目。
+* 可以通过使用**组织对称密钥**重新加密**密码库项目密钥**来安全地共享项目，而无需重新加密项目数据本身。
 
 ### 在用户之间共享数据 <a href="#sharing-data-between-users" id="sharing-data-between-users"></a>
 
@@ -441,12 +449,12 @@ Bitwarden 不会将主密码本身存储在本地或 Bitwarden 客户端内存�
 
 密钥的生命周期和轮换因密钥类型而异：
 
-* 每个保管库项目的密钥在保管库项目的整个生命周期内保持不变。
-* 只要该组织存在，其对称密钥和 RSA 密钥对就会一直保留。这些密钥无法被更换。
-* 只要用户账户存在，用户的 RSA 密钥对和 ML-DSA-44 签名密钥对就会一直保留，且无法更换。
-* 用户对称密钥（账户加密密钥）可通过账户设置进行更换。
+* 密码库项目的**密码库项目密钥**在整个生命周期内一直保留。
+* 只要该组织存在，其**组织对称密钥**和 **RSA 密钥对**就会一直保留。这些密钥**无法**被轮换。
+* 只要用户账户存在，**用户 RSA 密钥对**和 ML-DSA-44 签名密钥对就会一直保留，且**无法**被轮换。
+* **用户对称密钥**（账户加密密钥）可以在账户设置中进行更换。
 
-Bitwarden 正在研究缩短这些密钥使用期限的方案。
+Bitwarden 正在研究缩短这些密钥生命周期的方案。
 
 ### 轮换账户加密密钥 <a href="#rotating-an-account-encryption-key" id="rotating-an-account-encryption-key"></a>
 
@@ -464,40 +472,34 @@ Bitwarden 组织使用共享文件夹、工程和群组对密码库数据和用�
 
 * **共享文件夹 & 工程**：将密码库数据以逻辑方式组织成离散的单元，以确保成员能访问所有资源，而且只能访问他们需要的资源。
 * **群组**：以逻辑方式将成员组织成离散单元，以确保每个人都能访问所有资源，而且只能访问他们需要的资源。
-* **成员角色**：为成员分配角色，让他们在组织范围内访问适当级别的工具。
-* **权限**：指定成员获准访问的密码库数据的操作权限。
+* **成员角色**：为成员分配角色，让为他们提供组织范围内适当级别的工具的访问权限。
+* **权限**：指定您的成员可以对他们已被授予访问权限的存储库数据执行哪些操作。
 
 #### 事件日志 <a href="#event-logs" id="event-logs"></a>
 
-事件日志包含带有时间戳的详细信息，说明组织内发生了哪些操作或变更。这些日志有助于研究凭据或配置的更改，对审计跟踪调查和故障排除非常有用。拥有 Password Manager 和 Secrets Manager的团队和企业组织均可使用事件日志。了解更多有关[事件日志](../admin-console/oversight-visibility/event-logging/event-logs.md)的信息。
+事件日志包含带有时间戳的详细信息，记录组织内发生了哪些操作或变更。这些日志有助于研究凭据或配置的变更，对于审计跟踪调查和故障排除非常有用。团队版和企业版组织均可使用 Password Manager 和 Secrets Manager 的事件日志。了解更多有关[事件日志](../admin-console/oversight-visibility/event-logging/event-logs.md)的信息。
 
 团队版组织和企业版组织也可以使用 [Bitwarden 公共 API ](../admin-console/bitwarden-public-api.md)为其事件日志收集更多数据。
 
 #### SIEM 集成 <a href="#siem-integrations" id="siem-integrations"></a>
 
-Bitwarden 提供多种安全信息与事件管理 (SIEM) 集成：
-
-* [Splunk](../admin-console/oversight-visibility/siem-integrations/splunk-siem.md)
-* [Panther](../admin-console/oversight-visibility/siem-integrations/panther-siem.md)
-* [Elastic](../admin-console/oversight-visibility/siem-integrations/elastic-siem.md)
-
-对于其他 SIEM 系统，可结合使用 API 和 CLI 来收集数据。[此处](../admin-console/oversight-visibility/event-logging/event-logs.md#siem-and-external-systems-integrations)概述了这一过程。
+Bitwarden 提供多种安全信息与事件管理 (SIEM) 集成方案。对于其他 SIEM 系统，可结合使用 API 和 CLI 来收集数据。[此处](../admin-console/oversight-visibility/event-logging/event-logs.md#siem-and-external-systems-integrations)了解具体流程。
 
 ## 数据保护 <a href="#data-protection" id="data-protection"></a>
 
-本节将介绍为确保数据安全而采取的措施：
+本章节将介绍为确保数据安全而采取的措施：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5hrNLuFuk9laua0zD0zSL/2f9a008c97f9bf98b969e96a85a0a32a/multifactor_encryption__2_.png?w=960&#x26;fm=avif" alt=""><figcaption><p>多因素加密</p></figcaption></figure></div>
 
 ### 密码库数据是如何加密的 <a href="#how-vault-data-is-encrypted" id="how-vault-data-is-encrypted"></a>
 
-所有密码库数据（登录、支付卡、身份、笔记和机密）都受到端到端加密保护。您选择存储在 Bitwarden 中的数据首先会被存储为一个称为 Cipher 的对象。在创建、编辑或导入密码库项目时，会使用唯一、随机、64 字节的 **Cipher 密钥**对 Cipher 进行本地加密。每个 **Cipher 密钥**在发送到 Bitwarden 服务器之前，会根据项目是个人所有还是组织所有，使用**用户对称密钥**或**组织对称密钥**进行加密。这些加密操作完全在 Bitwarden 客户端应用程序上执行。
+所有密码库数据（登录、通行密钥、支付卡、身份、笔记和机密）都受到端到端加密保护。您选择存储在 Bitwarden 中的数据首先会被存储为一个称为 Cipher 的对象。在创建、编辑或导入密码库项目时，会使用唯一、随机、64 字节的**密码库项目密钥**对 Cipher 进行本地加密。每个**密码库项目密钥**在发送到 Bitwarden 服务器之前，会根据项目是个人所有还是组织所有，使用**用户对称密钥**或**组织对称密钥**进行加密。这些加密操作完全在 Bitwarden 客户端应用程序上执行。
 
 > **\[译者注]**：**Cipher**：Cipher 是一个术语，指的是**加密数据对象**。在 Bitwarden 中它表示包含加密后的敏感信息（如密码、笔记或信用卡）及其元数据（如名称、文件夹、访问权限等）的结构化对象。
 
-当用户登录 Bitwarden 时，客户端通过使用**扩展的主密钥**对其**受保护的对称密钥**进行解密，从而获得其**用户对称密钥**。如果用户是某个组织的成员，则客户端会通过其 **RSA 私钥**获取**组织对称密钥**的访问权限。有了这些密钥中的一个，就可以在本地解密 **Cipher 密钥**，并将解密结果用于解密个人或组织的密码库数据。
+当用户登录 Bitwarden 时，客户端通过使用**扩展的主密钥**对其**受保护的对称密钥**进行解密，从而获得其**用户对称密钥**。如果用户是某个组织的成员，则客户端会通过其 **RSA 私钥**获取**组织对称密钥**的访问权限。使用这些密之一，就可以在本地解密**密码库项目密钥**，并将解密结果用于解密个人或组织的密码库数据。
 
-当用户轮换其账户加密密钥（这里称为**用户对称密钥**）时，每个现有的 **Cipher 密钥**都会使用新的**用户对称密钥**重新加密。
+当用户轮换其账户加密密钥（这里称为**用户对称密钥**）时，每个现有的**密码库项目密钥**都会使用新的**用户对称密钥**重新加密。
 
 {% hint style="info" %}
 对于附件，**Cipher 密钥**用于加密附件的元数据，特别是文件名和大小。**Cipher 密钥**还用于加密**附件密钥**，而**附件密钥**又用于加密附件数据本身。
@@ -507,9 +509,9 @@ Bitwarden 提供多种安全信息与事件管理 (SIEM) 集成：
 
 ### 密码库健康报告 <a href="#vault-health-reports" id="vault-health-reports"></a>
 
-密码库健康状况报告可用于评估 Bitwarden Password Manager中存储的数据的安全性。报告，例如重复使用密码和弱密码报告，可在 Bitwarden 客户端应用程序上本地运行。这样就可以在 Bitwarden 无法访问未加密版本数据的情况下识别出违规项目。进一步了解可用的[密码库健康报告](../password-manager/your-vault/security-tools/vault-health-reports.md)。
+密码库健康状况报告可用于评估 Bitwarden Password Manager中存储的数据的安全性。报告，例如重复使用密码和弱密码报告，可在 Bitwarden 客户端应用程序上本地运行。这样就可以在 Bitwarden 无需访问未加密版本数据的情况下识别出违规项目。进一步了解可用的[密码库健康报告](../password-manager/your-vault/security-tools/vault-health-reports.md)。
 
-### 传输过程中的数据保护 <a href="#data-protection-in-transit" id="data-protection-in-transit"></a>
+### ==传输过程中的数据保护 <a href="#data-protection-in-transit" id="data-protection-in-transit"></a>
 
 Bitwarden 使用 TLS/SSL 来确保 Bitwarden 客户端和用户设备与 Bitwarden 云之间的通信安全。Bitwarden 的 TLS 实现使用 X.509 证书进行服务器身份验证和密钥交换，并使用强大的 Cipher 套件进行批量加密。Bitwarden 服务器可配置为拒绝弱 Cipher 和协议。
 
