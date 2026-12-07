@@ -4,6 +4,8 @@
 对应的[官方文档地址](https://bitwarden.com/help/article/bitwarden-security-white-paper/)
 {% endhint %}
 
+> 原文中的 Cipher Key（Cipher 密钥）可能已更改为 per-vault item key（密码库项目密钥），部分备注中没有改过来。
+
 ## 概述 <a href="#overview" id="overview"></a>
 
 #### 人与人之间的联系比以往任何时候都更加紧密 <a href="#everyone-is-more-connected-than-ever" id="everyone-is-more-connected-than-ever"></a>
@@ -511,25 +513,25 @@ Bitwarden 提供多种安全信息与事件管理 (SIEM) 集成方案。对于�
 
 密码库健康状况报告可用于评估 Bitwarden Password Manager中存储的数据的安全性。报告，例如重复使用密码和弱密码报告，可在 Bitwarden 客户端应用程序上本地运行。这样就可以在 Bitwarden 无需访问未加密版本数据的情况下识别出违规项目。进一步了解可用的[密码库健康报告](../password-manager/your-vault/security-tools/vault-health-reports.md)。
 
-### ==传输过程中的数据保护 <a href="#data-protection-in-transit" id="data-protection-in-transit"></a>
+### 传输过程中的数据保护 <a href="#data-protection-in-transit" id="data-protection-in-transit"></a>
 
-Bitwarden 使用 TLS/SSL 来确保 Bitwarden 客户端和用户设备与 Bitwarden 云之间的通信安全。Bitwarden 的 TLS 实现使用 X.509 证书进行服务器身份验证和密钥交换，并使用强大的 Cipher 套件进行批量加密。Bitwarden 服务器可配置为拒绝弱 Cipher 和协议。
+Bitwarden 使用 TLS/SSL 来确保 Bitwarden 客户端与 Bitwarden 云端之间的通信安全。Bitwarden 的 TLS 实现使用 X.509 证书进行服务器身份验证和密钥交换，并使用强大的 Cipher 套件进行批量加密。Bitwarden 服务器可配置为拒绝弱 Cipher 和协议。
 
-Bitwarden 还实施了 HTTP 安全标头，如 HTTP 严格传输安全 (HSTS)，这将强制所有连接使用 TLS。 HSTS 的这一额外保护层可降低降级攻击和错误配置的风险。
+Bitwarden 还实现了 HTTP 安全标头，例如 HTTP 严格传输安全 (HSTS)，这将强制所有连接使用 TLS。 HSTS 的这一额外保护层可降低降级攻击和错误配置带来的风险。
 
 ### 空闲时的数据保护 <a href="#data-protection-at-rest" id="data-protection-at-rest"></a>
 
-在将您的数据发送到云服务器进行同步之前，Bitwarden 总是在您的本地设备上对数据进行加密和/或散列。Bitwarden 服务器仅用于存储和同步加密后的密码库数据，无法从 Bitwarden 云服务器中获取您的未加密数据。具体来说，Bitwarden 使用 AES 256 位加密以及 [PBKDF-SHA256](encryption/encryption-protocols.md#pbkdf2) 或 [Argon2id](encryption/encryption-protocols.md#argon2id) 来保护您的数据安全。存储在密码库中的通行密钥使用 ES256 算法生成。
+在将您的数据发送到云服务器进行同步之前，Bitwarden 总是在您的本地设备上对数据进行加密和/或哈希处理。Bitwarden 服务器仅用于存储和同步加密后的密码库数据，无法从 Bitwarden 云服务器中获取您的未加密数据。
 
-AES 是密码学的一个标准，被美国政府和世界各地的其他政府机构用于保护绝密数据。只要实施得当，加上强大的加密密钥（即您的主密码），AES 被认为是不可破解的。
+AES 是密码学的一个标准，被美国政府和世界各地的其他政府机构用于保护绝密数据。只要实施得当，加上强大的加密密钥，AES 被认为是无法破解的。
 
-基于密码的密钥派生函数用于从您的主密码派生中间密钥。然后对该密钥进行盐化和哈希处理，以便与 Bitwarden 服务器进行身份验证。PBKDF2 在客户端默认使用的迭代次数是 600,001 次（此客户端迭代次数可以从您的账户设置中进行配置）。
+基于密码的密钥派生函数用于从您的主密码派生出中间密钥。然后对该密钥进行盐化和哈希处理，以便与 Bitwarden 服务器进行身份验证。PBKDF2 在客户端默认使用的迭代次数是 600,000 次（此客户端迭代次数可以从您的账户设置中进行配置）。
 
 {% hint style="info" %}
-虽然用户账户是使用 PBKDF2 初始化的，但用户可以在账户创建后选择将密钥派生函数更改为 [Argon2id](encryption/encryption-protocols.md#argon2id)。了解[如何更改 KDF 算法](encryption/encryption-key-derivation.md#changing-kdf-algorithm)。
+虽然用户账户在初始时使用 PBKDF2，但用户可以选择在账户创建后将其密钥派生函数更改为 [Argon2id](encryption/encryption-protocols.md#pbkdf2)。了解如何[更改 KDF 算法](encryption/encryption-key-derivation.md#changing-kdf-algorithm)。
 {% endhint %}
 
-Bitwarden 云数据库存储您的已加密的密码库，并托管在安全的 Microsoft Azure 云基础设施中。它配置了 Azure 提供的一种名为透明数据加密 (TDE) 的静态加密技术。TDE 在整个 Bitwarden 云数据库、相关备份数据和事务日志文件不使用时对其进行实时加密和解密。Azure 处理 TDE 的加密密钥，只有经过授权的 Bitwarden 服务器组件才能访问这些密钥。[此处](https://learn.microsoft.com/zh-cn/azure/azure-sql/database/transparent-data-encryption-tde-overview?view=azuresql\&tabs=azure-portal)了解更多有关 Azure 透明数据加密的信息。
+Bitwarden 云端数据库存储您的已加密的密码库，并托管在安全的 Microsoft Azure 云基础设施中。它配置了 Azure 提供的一种名为透明数据加密 (TDE) 的静态加密技术。TDE 在整个 Bitwarden 云数据库、相关备份数据和事务日志文件不使用时对其进行实时加密和解密。Azure 处理 TDE 的加密密钥，只有经过授权的 Bitwarden 服务器组件才能访问这些密钥。[此处](https://learn.microsoft.com/zh-cn/azure/azure-sql/database/transparent-data-encryption-tde-overview?view=azuresql\&tabs=azure-portal)了解更多有关 Azure 透明数据加密的信息。
 
 此外，Bitwarden 服务器应用程序还会对与用户账户相关的敏感数据库列进行加密。主密码哈希值和受保护的用户密钥在进出 Bitwarden 云数据库时会被即时加密。这些列级加密操作是使用 Bitwarden 在严格控制的密钥管理服务 (KMS) 中管理的密钥执行的。
 
@@ -537,7 +539,7 @@ Bitwarden 云数据库存储您的已加密的密码库，并托管在安全的 
 
 ### 数据类型和数据保留 <a href="#data-types-and-data-retention" id="data-types-and-data-retention"></a>
 
-Bitwarden 处理两种用户数据以提供 Bitwarden 服务：(i) 密码库数据和 (II) 管理数据。
+Bitwarden 处理两种类型用户数据以提供 Bitwarden 服务：(i) 密码库数据和 (II) 管理数据。
 
 **(i) 密码库数据**
 
@@ -560,7 +562,7 @@ Bitwarden 会在您创建账户、使用 Bitwarden 服务和支持以及支付 B
 * 您在网站互动区提供的信息，如可填写表格或文本框、培训、网络研讨会或活动注册。
 * 您使用的设备信息，包括硬件型号、操作系统和版本、唯一设备标识符、网络信息、IP地址和/或与网站互动时的 Bitwarden 服务信息。
 * 如果您与 Bitwarden 社区或培训互动，或注册参加考试或活动，我们可能会收集您的履历信息和您分享的内容。
-* 通过 cookie、像素标签、日志或其他类似技术收集的信息。
+* 通过 Cookie、像素标签、日志或其他类似技术收集的信息。
 
 更多信息请参阅 [Bitwarden 隐私政策](https://bitwarden.com/privacy/)。
 
@@ -607,11 +609,11 @@ Bitwarden 平台本身使用的密钥和其他机密，包括 Bitwarden 云服�
 
 ### 日志记录、监控和警报通知 <a href="#logging-monitoring-and-alert-notification" id="logging-monitoring-and-alert-notification"></a>
 
-Bitwarden 为所有生产系统维护文档化的运行手册，涵盖部署、更新和故障排除流程。在出现问题时，系统会设置广泛的警报以进行通知和升级。Bitwarden 云基础设施的手动和自动监控相结合，可提供全面、详细的系统健康状况视图，并可对问题领域主动发出警报。问题会迅速浮出水面，这样 Bitwarden 基础设施团队就能有效应对并缓解问题，将中断时间降到最低。
+Bitwarden 为所有生产系统维护文档化的运行手册，涵盖部署、更新和故障排除流程。系统设置了完善的警报机制，以便在出现问题时及时通知并升级处理。通过人工和自动化相结合的方式监控 Bitwarden 云基础设施，可以全面、详细地了解系统运行状况，并针对潜在问题发出主动警报。问题能够被快速发现，从而使 Bitwarden 基础设施团队能够高效响应并尽可能减少对业务的干扰。
 
 ### 威胁预防和响应 <a href="#threat-prevention-and-response" id="threat-prevention-and-response"></a>
 
-Bitwarden 利用各种服务和工具对我们的网络、资产、数据和服务进行持续的安全监控，这些服务和工具包括但不限于安全信息与事件管理 (SIEM)、安全运营中心 (SOC)、漏洞管理、数据丢失防护 (DLP) 以及端点检测和响应 (EDR)。Bitwarden 制定了安全事件响应政策和计划，旨在将网络事件的整体影响降至最低，并将以下内容作为事件响应生命周期的一部分：
+Bitwarden 利用各种服务和工具对我们的网络、资产、数据和服务进行持续的安全监控，这些服务和工具包括但不限于安全信息与事件管理 (SIEM)、安全运营中心 (SOC)、漏洞管理、数据丢失防护 (DLP) 以及端点检测和响应 (EDR)。Bitwarden 制定了安全事件响应策略和计划，旨在将网络事件的整体影响降至最低，并将以下内容作为事件响应生命周期的一部分：
 
 * 准备和规划
 * 检测和分析
@@ -624,20 +626,19 @@ Bitwarden 使用内容分发网络 (CDN) 服务，以便在边缘提供网页应
 
 ### 代码评估 <a href="#code-assessments" id="code-assessments"></a>
 
-Bitwarden 是一款开源软件。我们所有的源代码都托管在 GitHub 上，任何人都可以免费审查。Bitwarden 源代码由信誉良好的第三方安全审计公司和独立安全研究人员进行审计。此外，Bitwarden 漏洞披露计划还寻求 HackerOne 黑客社区的帮助，以提高 Bitwarden 的安全性。
+Bitwarden 是一款开源软件。我们所有的源代码都托管在 GitHub 上，任何人都可以免费审查。Bitwarden 源代码由信誉良好的第三方安全审计公司和独立安全研究人员进行审计。此外，Bitwarden 漏洞披露计划还得到了 HackerOne 黑客社区的帮助，以进一步提高 Bitwarden 的安全性。
 
 ### 代码扫描 <a href="#code-scanning" id="code-scanning"></a>
 
 除了由信誉良好的第三方安全审计公司和独立安全研究人员对 Bitwarden 源代码进行审计之外，每当向任何 Bitwarden 存储库中的任何分支进行推送时，都会使用以下一组工具扫描 Bitwarden 源代码：
 
-* **Checkmarx One**：用于静态应用程序安全测试 (SAST)、动态应用程序安全测试 (DAST)、软件组合分析 (SCA)、恶意包检测、基础设施即代码 (IaC) 和容器扫描，以快速发现潜在漏洞并将其呈现给 Bitwarden 工程师。
-* **SonarQube**：用于代码质量分析，以确保遵循安全性、可靠性和可维护性的最佳实践。
+* **Aikido**：用于安全发现、软件成分分析和代码质量分析，以确保遵循安全性、可靠性和可维护性的最佳实践。
 * **Codecov**：用于测试覆盖率分析，以最大限度地增加自动化测试中包含的代码量。
 * **Linters**：还有多种专注于安全性的代码检查工具，用于检查所有的代码变更。
 
 ### 业务连续性和灾难恢复 <a href="#business-continuity-and-disaster-recovery" id="business-continuity-and-disaster-recovery"></a>
 
-Bitwarden 采用了 Microsoft Azure 的全套灾难恢复和业务连续性实践，这些实践已内置到 Bitwarden 云中。这包括为我们的应用程序和数据库层提供高可用性和备份服务。
+Bitwarden 采用来自 Microsoft Azure 的全套灾难恢复和业务连续性实践，这些实践已内置到 Bitwarden 云中。这包括为我们的应用程序和数据库层提供高可用性和备份服务。
 
 ### 软件生命周期和变更管理 <a href="#software-lifecycle-and-change-management" id="software-lifecycle-and-change-management"></a>
 
@@ -653,7 +654,7 @@ Bitwarden 会对平台、应用程序和生产基础设施的变更进行评估�
 * 作为 Bitwarden 持续集成 (CI) 管道的一部分，单元测试构建和静态应用程序安全测试 (SAST) 已实现自动化。
 * 客户成功团队也会进行一些测试。
 * 工程管理部门协助审查并帮助流程正规化，包括文档更新。
-* 首席技术官提供最终批准/否决批准。
+* 首席技术官 (CTO) 提供最终批准/否决批准。
 
 **出席会议**：为确保成功审查、批准实施和关闭变更请求，每个核心运营和 IT 服务人员都应派代表参加会议，审查和讨论变更请求。
 
@@ -683,7 +684,7 @@ Bitwarden 的认证包括:
 
 SOC 3 报告提供 SOC 2 报告的摘要，并公开发布。根据美国注册会计师协会 (AICPA) 的规定，SOC 3 是服务机构报告一般使用的信托服务标准的 SOC。Bitwarden [在此](https://cdn.bitwarden.com/misc/Bitwarden%202020%20SOC%203%20Report.pdf)提供 SOC 3 报告的副本，报告摘要表明了我们对安全和隐私标准的承诺。
 
-这些 SOC 认证代表了比特梵德致力于保护客户安全和隐私以及遵守严格标准的一个方面。Bitwarden 还定期对我们的网络安全和代码完整性进行审核。
+这些 SOC 认证体现了 Bitwarden 对保障客户安全和隐私以及遵守严格标准的承诺。Bitwarden 还会定期对我们的网络安全和代码完整性进行审计。
 
 了解更多：[Bitwarden 2020 安全审计完成](https://bitwarden.com/blog/bitwarden-network-security-assessment-2020/)以及[Bitwarden 完成第三方安全审计](https://bitwarden.com/blog/third-party-security-audit/)
 
@@ -699,13 +700,13 @@ Bitwarden 采用基于风险的方法设计安全服务和系统，其中包括�
 
 ### Bitwarden 客户端 <a href="#bitwarden-clients" id="bitwarden-clients"></a>
 
-用户主要通过客户端应用程序与 Bitwarden 进行交互，如移动、桌面、网页应用程序、浏览器和/或命令行界面。这些设备、工作站和网页浏览器的安全性至关重要，因为如果其中一个或多个设备受到攻击，攻击者就有可能安装键盘记录器等恶意软件，从而获取在这些设备上输入的所有信息，包括您的任何密码和机密。作为最终用户和/或设备所有者，您有责任确保您的设备安全，防止未经授权的访问。
+用户主要通过客户端应用程序（如移动、桌面、网页应用程序、浏览器和/或命令行界面）与 Bitwarden 进行交互。这些设备、工作站和网页浏览器的安全性至关重要，因为如果其中一个或多个设备受到攻击，攻击者就有可能安装键盘记录器等恶意软件，从而获取在这些设备上输入的所有信息，包括您的任何密码和机密。作为最终用户和/或设备所有者，您有责任确保您的设备安全，防止未经授权的访问。
 
 ### HTTPS TLS 和网页浏览器 **crypto** 端到端加密 <a href="#https-tls-and-web-browser-crypto-end-to-end-encryption" id="https-tls-and-web-browser-crypto-end-to-end-encryption"></a>
 
-Bitwarden 网页客户端在您的网页浏览器中运行。Bitwarden 网页客户端的真实性和完整性取决于 HTTPS TLS 连接的完整性。有能力篡改网页客户端传输流量的攻击者可能会向用户发送恶意客户端。
+Bitwarden 网页客户端运行在您的网页浏览器中。Bitwarden 网页客户端的真实性和完整性取决于 HTTPS TLS 连接的完整性。有能力篡改网页客户端传输流量的攻击者可能会向用户发送恶意客户端。
 
-网页浏览器攻击是攻击者和网络犯罪分子注入恶意软件或造成破坏的最常用方法之一。网页浏览器的攻击载体可能包括：
+网页浏览器攻击是攻击者和网络犯罪分子注入恶意软件或造成破坏的最常用方法之一。针对网络浏览器的攻击途径可能包括：
 
 * **社会工程学因素**：如网络钓鱼，诱骗和说服受害者采取任何行动，从而损害其用户机密和账户的安全。
 * **网页浏览器攻击和浏览器扩展/插件漏洞**：恶意扩展设计用于在键盘上输入用户秘密时捕获用户秘密。
@@ -715,9 +716,9 @@ Bitwarden 利用 [HTTP 安全标头](bitwarden-security-whitepaper.md#http-secur
 
 ## 结语 <a href="#conclusion" id="conclusion"></a>
 
-提供此 Bitwarden 安全与合规计划概述，以供您参考。Bitwarden 的解决方案、软件、基础设施和安全流程都是以多层次、深入防御的方式从头设计的。
+此 Bitwarden 安全与合规计划概述，以供您参考。Bitwarden 的解决方案、软件、基础设施和安全流程从一开始就采用多层纵深防御方法进行设计。
 
-Bitwarden 的安全与合规计划基于 ISO27001 信息安全管理体系 (ISMS)。Bitwarden 员工制定了安全和流程管理政策，并不断更新我们的安全计划，以符合适用的法律、行业和监管要求，以便为您提供符合我们[服务协议条款](https://bitwarden.com/terms/)的服务。
+Bitwarden 的安全与合规计划基于 ISO27001 信息安全管理体系 (ISMS)。Bitwarden 员工制定了安全和流程管理政策，并不断更新我们的安全计划，以确保其符合适用的法律、行业和监管要求，从而保障您根据我们的[服务条款协议](https://bitwarden.com/terms/)获得优质服务。
 
 如果您有任何疑问，请[联系我们](https://github.com/bitwarden/help/blob/master/_articles/security/www.bitwarden.com/contact)。
 
