@@ -17,4 +17,5 @@
 
 ## 其他 <a href="#others" id="others"></a>
 
-* 注释使用「<mark style="color:red;">**ª**</mark>」，注释的内容使用「<mark style="color:red;">**ª**</mark> - 后面跟随注释内容」
+* **注释**：使用「<mark style="color:red;">**ª**</mark>」，注释的内容使用「<mark style="color:red;">**ª**</mark> - 后面跟随注释内容」
+* **插入原文档中的 SVG 代码**：打开开发人员工具，右键点击对应的 `<svg>` 代码行，选择「复制」> 「复制元素」，将完整代码复制到文本编辑器中，然后保存为后缀为 `.svg` 的文件，GitBook 编辑器中插入图片，选择此 `.svg` 的文件。

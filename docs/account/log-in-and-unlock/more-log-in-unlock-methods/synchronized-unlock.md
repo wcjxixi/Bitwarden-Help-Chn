@@ -1,4 +1,4 @@
-# =同步解锁
+# 同步解锁
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/synchronized-unlock/)
@@ -41,7 +41,7 @@
 
 网页 App 和桌面 App 不直接连接，而是通过浏览器扩展保持同步。由于连接是链式的，因此计算机上所有已连接的 App 共享同一锁定状态。
 
-
+<div align="left" data-with-frame="true"><figure><img src="../../../../.gitbook/assets/Sync unlock flow diagram.svg" alt=""><figcaption><p>同步解锁流程图</p></figcaption></figure></div>
 
 同步解锁功能适用于登录到同一账户的 App 之间。如果您登录了多个账户，则每个账户会单独同步。
 
