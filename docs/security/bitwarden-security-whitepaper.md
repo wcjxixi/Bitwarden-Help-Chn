@@ -46,27 +46,27 @@ Bitwarden 遵循行业标准的应用程序安全准则，包括设立一个专�
 
 Bitwarden 采用以下关键的安全措施来保护存储在 Bitwarden 中的数据：
 
-**端到端加密**：通过端到端 AES-CBC 256 位加密，结合 HMAC 身份验证、加盐哈希和密钥派生函数（例如 [PBKDF2 SHA-256](encryption/encryption-protocols.md#pbkdf2) 或 [Argon2id](encryption/encryption-protocols.md#argon2id) ），保护您的密码和是吗信息。所有的加密密钥都由您设备上的客户端生成和管理，并且所有的加密都在本地完成。[这里](bitwarden-security-whitepaper.md#overview-of-the-master-password-hashing-key-derivation-and-encryption-process)查看更多详情。
+**端到端加密**：通过安全且先进的端到端加密来保护您的密码和私人信息。所有的加密密钥都由您设备上的客户端生成和管理，并且所有的加密都在本地完成。[这里](bitwarden-security-whitepaper.md#end-to-end-encryption)查看更多详情。
 
 **零知识加密**：Bitwarden 团队成员无法查看您的密码。您的数据使用您的个人电子邮箱和主密码进行端到端加密。Bitwarden 绝不会存储也无法访问您的主密码或加密密钥。
 
-**安全密码共享**：Bitwarden 支持在整个组织中与用户安全地共享和管理敏感数据。非对称加密和对称加密相结合，可在共享过程中保护敏感信息。
+**安全密码共享**：Bitwarden 能够让整个组织内的用户以安全的方式共享和管理敏感数据。这些敏感数据会通过经过严格审核的加密协议来加以保护。
 
-**开源和可用源代码**：所有 Bitwarden 软件产品的源代码都托管在 [GitHub](https://github.com/bitwarden) 上，我们欢迎大家对 Bitwarden 代码库进行审查、审计和贡献。Bitwarden 源代码由著名的第三方安全审计公司以及独立的安全研究人员进行审计。此外，[Bitwarden 漏洞披露计划](https://hackerone.com/bitwarden?type=team\&view_policy=true)还得到了 HackerOne 黑客社区的帮助，以进一步提升 Bitwarden 的安全性。
+**开源和可用源代码**：所有 Bitwarden 软件产品的源代码都托管在 [GitHub](https://github.com/bitwarden) 上，我们欢迎任何人对 Bitwarden 代码库进行审查、审计和作出贡献。Bitwarden 源代码由著名的第三方安全审计公司以及独立的安全研究人员进行审计。此外，[Bitwarden 漏洞披露计划](https://hackerone.com/bitwarden?type=team\&view_policy=true)还得到了 HackerOne 黑客社区的帮助，以进一步提升 Bitwarden 的安全性。
 
 **隐私设计**：Bitwarden 将您所有的登录信息存储在一个加密的密码库中，并在您所有的设备上同步。由于它在离开您的设备之前就已经完全加密了，因此只有您才能访问您的数据。即使是 Bitwarden 团队也无法读取您的数据（即使我们想读取）。
 
 **安全审计**：每年至少对应用程序和/或平台进行一次第三方安全审查和评估。
 
-**合规性：**&#x42;itwarden 遵守AICPA SOC2 Type 2 /数据隐私框架、GDPR 和 CCPA 法规。[了解更多](compliance-audits-and-certifications.md)。
+**合规性：**&#x42;itwarden 遵守 AICPA SOC2 Type 2 / 数据隐私框架、GDPR 和 CCPA 等相关法规。[了解更多](compliance-audits-and-certifications.md)。
 
 ### 用户安全工具 <a href="#security-tools-for-users" id="security-tools-for-users"></a>
 
-以下工具由 Bitwarden 提供，个人用户和企业必须采取行动，以优化账户保护和避免锁定：
+以下工具由 Bitwarden 提供，个人用户和企业必须采取行动，以优化账户保护和避免被锁定：
 
 #### 主密码 <a href="#master-password" id="master-password"></a>
 
-Bitwarden 的用户数据保护从用户创建账户和主密码的那一刻就开始了。主密码是用户访问其存储了敏感数据的密码库的令牌。用户应使用强密码创建账户，Bitwarden 提供了一个密码强度指示器，以帮助用户创建强大的主密码：
+在 Bitwarden 中，用户数据保护从用户创建账户和主密码的那一刻就开始了。主密码是用户访问其存储了敏感数据的密码库的令牌。用户应使用强密码创建账户，Bitwarden 提供了一个密码强度指示器，以帮助用户创建强大的主密码：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6Nopwp0Wbr6FmfQBfzhAGb/6a283e756b602969ab9aedfecc0056f6/Password_strength_meter.png?w=544&#x26;fm=avif" alt=""><figcaption><p>密码强度计</p></figcaption></figure></div>
 
@@ -74,7 +74,7 @@ Bitwarden 的用户数据保护从用户创建账户和主密码的那一刻就�
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2fc9uAmERxfK7QEkFzeeO0/3043cf3ec94b0c71396dc074134af413/Weak_or_exposed_master_password.png?w=553&#x26;fm=avif" alt=""><figcaption><p>弱或暴露的主密码</p></figcaption></figure></div>
 
-**用户永远不要忘记他们的主密码，这一点非常重要**。主密码是：
+**用户千万不要忘记他们的主密码，这一点非常重要**。主密码是：
 
 * 使用后会被清除或标记为从内存中被移除。
 * 绝不会通过互联网传输到 Bitwarden 服务器。
@@ -88,15 +88,15 @@ Bitwarden 的用户数据保护从用户创建账户和主密码的那一刻就�
 
 #### 替代登录方式 <a href="#alternative-log-in-methods" id="alternative-log-in-methods"></a>
 
-Bitwarden 客户端提供了以下几种替代身份验证方法。其中一些方法也可用于登录时的解密：
+Bitwarden 客户端提供了以下几种替代身份验证方式。其中一些方式也可用于登录时的解密：
 
-* **设备登录**：从 Bitwarden 客户端发起身份验证请求，并通过在您已登录的设备上批准该请求来完成身份验证。[了解它的工作原理](../account/log-in-and-unlock/more-log-in-unlock-methods/log-in-with-device.md)。
+* **设备登录**：从 Bitwarden 客户端发起身份验证请求，然后通过在您已登录的设备上批准该请求来完成身份验证。[了解它的工作原理](../account/log-in-and-unlock/more-log-in-unlock-methods/log-in-with-device.md)。
 * **通行密钥登录**：使用通行密钥登录 Bitwarden 客户端，如果该通行密钥支持 PRF，则使用它来解密您的密码库数据。[了解它的工作原理](../account/log-in-and-unlock/more-log-in-unlock-methods/log-in-with-passkeys.md)。
 * **受信任设备 SSO**：受信任设备 SSO 允许用户使用 SSO 进行身份验证并使用设备存储的加密密钥解密其密码库，从而无需输入主密码。[了解它的工作原理](../admin-console/login-with-sso/trusted-devices/about-trusted-devices.md)。
 
 #### 两步登录 <a href="#two-step-login" id="two-step-login"></a>
 
-两步登录（也称为「二因素认证」或「2FA」）是一种用于保护在线账户的额外的安全层，即使有人掌握了主密码，也能确保账户安全。当启用两步登录时，用户在登录 Bitwarden 时需要完成一个额外的步骤，比如使用 [FIDO2 安全密钥](../account/two-step-login/setup-two-step-login/two-step-login-via-fido.md)或[验证器 App](../account/two-step-login/setup-two-step-login/two-step-login-via-authenticator.md) 来确认登录尝试。作为最佳实践，**Bitwarden 推荐所有用户启用并使用两步登录**。
+两步登录（也称为「双重身份验证」或「2FA」）是一种用于保护在线账户的额外的安全层，即使有人掌握了主密码，也无法非法访问 Bitwarden。启用两步登录后，用户在登录 Bitwarden 时需要完成一个额外的步骤，比如使用 [FIDO2 安全密钥](../account/two-step-login/setup-two-step-login/two-step-login-via-fido.md)或[验证器 App](../account/two-step-login/setup-two-step-login/two-step-login-via-authenticator.md) 来确认登录尝试。作为最佳实践，**Bitwarden 推荐所有用户启用并使用两步登录**。
 
 Bitwarden 为用户提供了一个恢复代码，用于在丢失了辅助设备（例如丢失了 YubiKey）时关闭两步登录功能。**用户应该在启用此功能后立即获取并保存此恢复代码**，因为 Bitwarden 员工和系统无法代表用户禁用两步登录。此外，还没有构建任何工具来促进内部团队这样做。
 
@@ -106,27 +106,27 @@ Bitwarden 为用户提供了一个恢复代码，用于在丢失了辅助设备�
 
 高级版用户，包括付费版组织（家庭版、团队版或企业版）的成员，可以指定[可信的紧急联系人](../account/emergency-access/about-emergency-access.md)，以便在紧急情况下请求访问他们的密码库。可信的紧急联系人可以被分配为仅查看或接管账户的权限。
 
-紧急访问使用非对称加密，使用户能够在零知识环境中授权可信的紧急联系人访问密码库数据。
+紧急访问使用非对称加密，使用户能够在零知识环境中授权可信任的紧急联系人访问密码库数据。
 
 {% hint style="info" %}
-以下信息涉及到加密密钥名称和过程，其包含在[哈希、密钥派生和加密](bitwarden-security-whitepaper.md#hashing-key-derivation-and-encryption)章节中。请考虑先阅读那部分。
+以下信息涉及到加密密钥名称和过程，其包含在[哈希、密钥派生和加密](bitwarden-security-whitepaper.md#user-account-architecture)章节中。请考虑先阅读那部分。
 {% endhint %}
 
-1. 一个 Bitwarden 用户（授予人）邀请另一个 Bitwarden 用户成为其可信紧急联系人（受让人）。邀请（有效期仅 5 天）指定了用户访问级别，并包含对受让人的 **RSA 公共密钥**的请求。
+1. 一位 Bitwarden 用户（授予人）邀请另一位 Bitwarden 用户成为其可信紧急联系人（受让人）。邀请（有效期仅 5 天）指定了用户访问级别，并包含对受让人的 **RSA 公共密钥**的请求。
 2. 受让人将通过电子邮件收到邀请通知，并接受邀请成为可信紧急联系人。接受邀请后，受让人的 **RSA 公共密钥**将与邀请一起存储。
 3. 授予人将通过电子邮件收到接受通知，并确认受让人成为其可信紧急联系人。确认后，授予人的**用户对称密钥**将使用受让人的 **RSA 公共密钥**进行加密，并在加密后存储。受让人将收到确认通知。
 4. 发生紧急情况时，受让人可以提交紧急访问请求以要求进入授予人的密码库。
 5. 授予人将通过电子邮件收到请求通知。授予人可以随时手动批准请求，否则请求将受到授予人指定的等待时间的约束。当请求被批准或等待时间结束后，经**公钥加密的主密钥**将交付给受让人，并使用受让人的 **RSA 私钥**进行解密。
 6. 根据指定的用户访问级别，受让人可以：
    * 获得对授予人密码库中的项目的查看/读取权限。
-   * 提示为授予人的密码库创建新的主密码。
+   * 被要求为授予人的密码库创建新的主密码。
 
 #### 账户恢复 <a href="#account-recovery" id="account-recovery"></a>
 
 [账户恢复](../admin-console/manage-members/account-recovery/about-account-recovery.md)功能允许企业组织的指定管理员在员工忘记主密码的情况下恢复成员账户并恢复访问权限。企业也可能希望当员工离职时使用账户恢复功能来重新获得成员账户的所有权。
 
 {% hint style="info" %}
-以下信息涉及到加密密钥名称和过程，其包含在[哈希、密钥派生和加密](bitwarden-security-whitepaper.md#hashing-key-derivation-and-encryption)章节中。请考虑先阅读那部分。
+以下信息涉及到加密密钥名称和过程，其包含在[哈希、密钥派生和加密](bitwarden-security-whitepaper.md#user-account-architecture)章节中。请考虑先阅读那部分。
 {% endhint %}
 
 当组织成员注册账户恢复时，该用户的账户加密密钥（即**用户对称密钥**）将使用组织的 RSA 公钥进行加密。加密后的结果将存储为**账户恢复密钥**。
@@ -139,33 +139,73 @@ Bitwarden 为用户提供了一个恢复代码，用于在丢失了辅助设备�
 
 ## 端到端加密 <a href="#end-to-end-encryption" id="end-to-end-encryption"></a>
 
-### 密码学构建模块 <a href="#cryptographic-building-blocks" id="cryptographic-building-blocks"></a>
+### 加密构建模块 <a href="#cryptographic-building-blocks" id="cryptographic-building-blocks"></a>
 
-#### 验证加密 <a href="#authenticated-encryption" id="authenticated-encryption"></a>
+Bitwarden 的安全架构采用了成熟的加密技术，这些技术相互配合以实现端到端加密。
+
+#### 身份验证加密 <a href="#authenticated-encryption" id="authenticated-encryption"></a>
+
+对于给定的数据，Bitwarden 会采用两种对称加密方式中的一种来进行加密处理：
+
+* AES-256-CBC 结合 HMAC：采用密码块链接模式 (CBC) 的 AES 加密算法，并结合 HMAC（基于哈希的消息验证码）进行身份验证。
+* XAES-GCM：一种现代化的对称加密算法。
+
+AES 是一种加密标准，被美国政府以及世界各地的其他政府机构用于保护绝密数据。这两种加密方式都因其在防止网络攻击方面的有效性而受到安全研究人员的认可。
+
+AES-256-CBC 结合 HMAC 密钥包含两个子密钥：一个 256 位的 AES 加密密钥，以及一个 256 位的 HMAC 身份验证密钥。XAES-GCM 密钥也是 256 位，既用于加密也用于身份验证，其具体规格由 XAES-GCM 标准定义。
+
+{% hint style="info" %}
+应用于用户的密码库数据的加密方案取决于该账户的加密版本。目前，组织数据采用 AES-256-CBC-HMAC 进行加密保护。
+{% endhint %}
 
 #### 数字签名 <a href="#digital-signatures" id="digital-signatures"></a>
 
+数字签名通过 ML-DSA 进行签名与验证，该技术能够为数据提供加密级别的验证功能。ML-DSA 是一种获得 FIPS 认证的、具备后量子时代安全性的数字签名方案。
+
 #### 公钥加密 <a href="#public-key-encryption" id="public-key-encryption"></a>
 
-#### 密码随机性 <a href="#cryptographic-randomness" id="cryptographic-randomness"></a>
+Optimal Asymmetric Encryption Padding (OAEP) 模式采用 RSA 算法进行公钥加密，从而实现了用户之间的安全数据共享。Bitwarden 正在研究后量子混合加密方案，并会在这些技术成熟后加以应用。
+
+#### 加密随机性 <a href="#cryptographic-randomness" id="cryptographic-randomness"></a>
+
+在所有平台上，Bitwarden 都使用操作系统的加密 API 来生成随机数。Bitwarden 并未自行实现独立的、具有加密安全性的随机数生成器 (CSPRNG)。所有的密码、加密密钥以及用于加密的随机值，均来自操作系统的加密 API。
 
 ### 账户加密版本 <a href="#account-encryption-versions" id="account-encryption-versions"></a>
 
+目前，用户账户的加密方式有两种。这两种方式决定了用户数据的保护机制。
+
+* **版本 1**（2026 年 11 月之前创建的账户）使用 AES-256-CBC 结合 HMAC 对密码库中的数据及密钥进行加密，同时使用 RSA 密钥对来实现公钥加密。
+* **版本 2**（2026 年 11 月期间或之后创建的账户）使用 XAES-GCM 对密码库中的数据进行加密，使用 RSA 密钥对进行公钥加密，同时使用 ML-DSA-44 密钥对来实现数字签名。
+
+{% hint style="info" %}
+目前还无法实现从**版本 1** 自动迁移到**版本 2**。Bitwarden 计划在未来实现这一自动迁移功能。
+{% endhint %}
+
 ### 用户账户架构 <a href="#user-account-architecture" id="user-account-architecture"></a>
+
+用户账户可以通过多种方式解锁，例如使用主密码、通行密钥解锁、通过设备登录、紧急访问，以及账户恢复（由管理员重置主密码）。这些方式都能让客户端获取到已解密的**用户对称密钥**（即账户加密密钥）。
+
+该密钥是用于访问账户中加密数据的核心机密，其中包括存储在密码库中的数据以及账户的 RSA 密钥对。RSA 密钥对是一种非对称密钥对，是在用户注册账户时生成的。这种生成的 RSA 密钥对被用来在用户之间共享数据，比如当用户创建某个组织或需要使用紧急访问时。
+
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5b6NzJ0N7235qoKMCn20Sc/362aa101d098c20354a9a0992d9d08f4/user_account_key_hierarchy_brand.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>用户账户架构图</p></figcaption></figure></div>
+
+{% hint style="info" %}
+无论用户是否是某个组织成员，系统都会在创建账户时为其生成一个 **RSA 密钥对**，因此该密钥在组织创建之前就已经存在。**RSA 私钥**（其用途如下所述）使用用户的用**户对称密钥**进行加密存储，因此用户必须完全登录才能访问它。
+{% endhint %}
 
 ### 当您创建组织时 <a href="#when-you-create-an-organization" id="when-you-create-an-organization"></a>
 
-创建组织时，会使用加密安全的伪随机数生成器 (CSPRNG) 生成**组织对称密钥**。该密钥用于加密组织所拥有的密码库数据，因此与组织成员共享数据需要安全地提供**组织对称密钥**的访问权限。不受保护的**组织对称密钥**绝不会存储在 Bitwarden 服务器上。
+创建组织时，系统会使用加密安全的伪随机数生成器 (CSPRNG) 生成**组织对称密钥**。该密钥用于加密组织所拥有的密码库数据，因此与组织成员共享数据需要安全地提供**组织对称密钥**的访问权限。不受保护的**组织对称密钥**绝不会存储在 Bitwarden 服务器上。
 
 **组织对称密钥**一经创建，就会使用 RSA-OAEP 和组织创建者的 **RSA 公钥**对其进行加密。
 
 {% hint style="info" %}
-每个用户在创建账户时都会生成一个 **RSA 密钥对**，无论其是否为组织成员，因此该密钥在创建组织之前就已经存在。**RSA 私钥**（用途如下所述）与用户的用**户对称密钥**一起加密存储，因此用户必须完全登录后才能访问它。
+无论用户是否是某个组织成员，系统都会在创建账户时为其生成一个 **RSA 密钥对**，因此该密钥在组织创建之前就已经存在。**RSA 私钥**（其用途如下所述）使用用户的用**户对称密钥**进行加密存储，因此用户必须完全登录才能访问它。
 {% endhint %}
 
 此操作的结果值称为**受保护的组织对称密钥**，并被发送到 Bitwarden 服务器。
 
-当组织创建者或任何组织成员登录到他们的账户时，客户端应用程序使用已解密的 **RSA 私钥**来解密**受保护的组织对称密钥**，从而产生**组织对称密钥**。使用组织对称密钥，在本地解密组织拥有的密码库数据。
+当组织创建者或任何组织成员登录到他们的账户时，客户端应用程序使用解密后的 **RSA 私钥**来解密**受保护的组织对称密钥**，从而得到**组织对称密钥**。使用组织对称密钥，在本地解密组织拥有的密码库数据。
 
 > **\[译者注]**：
 >
@@ -184,65 +224,66 @@ Bitwarden 为用户提供了一个恢复代码，用于在丢失了辅助设备�
 每个**受保护的组织对称密钥**对于其用户来说都是唯一的，但是当使用特定用户的 **RSA 私钥**解密时，每个受保护的组织对称密钥都将解密为相同的要求的**组织对称密钥**。
 {% endhint %}
 
-新用户登录其账户时，客户端应用程序使用已解密的 **RSA 私钥**来解密**受保护的组织对称密钥**，从而产生**组织对称密钥**。使用组织对称密钥，在本地解密组织拥有的密码库数据。
+新用户登录其账户时，客户端应用程序使用解密后的 **RSA 私钥**来解密**受保护的组织对称密钥**，从而得到**组织对称密钥**。使用组织对称密钥，在本地解密组织拥有的密码库数据。
 
 ### 账户创建与密钥派生 <a href="#account-creation-and-key-derivation" id="account-creation-and-key-derivation"></a>
 
 #### 基于密码的密钥派生 (PBKDF) <a href="#password-based-key-derivation" id="password-based-key-derivation"></a>
 
+通过密钥派生函数 (KDF)，密码库数据能够免受暴力攻击的威胁；该函数可利用您的主密码来确保身份验证与解密的安全性。
+
+* **加密版本 1 账户**使用 PBKDF2，迭代次数为 600,000 次。
+* **加密版本 2 账户**使用 Argon2id，迭代次数为 6 次，内存使用量为 32 MiB。由于其基于内存消耗量的设计方式，因此能够提供更强的保护。
+
+这两种配置均符合 OWASP 的建议，并会随着标准的发展而进行更新。
+
 #### 账户创建流程 <a href="#account-creation-flow" id="account-creation-flow"></a>
 
-#### 主密码验证 <a href="#master-password-authentication" id="master-password-authentication"></a>
+当使用主密码创建账户时，会按照[用户账户架构](bitwarden-security-whitepaper.md#user-account-architecture)中的描述，生成**主密码哈希值**以及**受保护的对称密钥**。
 
-#### 使用密码创建账户 <a href="#account-creation-using-a-password" id="account-creation-using-a-password"></a>
+**版本 1 账户（2026 年之前创建）**
 
-#### 主密码解密 <a href="#master-password-decryption" id="master-password-decryption"></a>
+* 默认的 KDF：PBKDF2，迭代次数为 600,000 次。
+* 生成的密钥：用户对称密钥和 RSA 公钥加密密钥对。
+* 用户对称密钥用于保护 RSA 密钥对。
 
-### 账户创建 <a href="#account-creation" id="account-creation"></a>
+**版本 2 账户（2026 年之后创建）**
 
-创建账户时，Bitwarden 使用基于密码的密钥派生函数 2 (PBKDF2)，经过 600,000 次迭代，使用具有盐化的用户电子邮箱地址来扩展用户主密码。
+* 默认的 KDF：Argon2id，迭代次数为 6 次，内存使用量为 32 MiB。
+* 生成的密钥：一个用户对称密钥、一个 RSA 公钥加密密钥对，以及基于模块格的数字签名算法 (ML-DSA-44) 对应的数字签名密钥对。
+* 用户对称密钥用于保护这两个密钥对。
 
-{% hint style="info" %}
-虽然用户账户在初始时使用 PBKDF2，但用户可以选择在账户创建后将其密钥派生函数更改为 [Argon2id](encryption/encryption-protocols.md#pbkdf2)。了解如何[更改 KDF 算法](encryption/encryption-key-derivation.md#changing-kdf-algorithm)。
-{% endhint %}
+服务器存储身份验证数据、解锁数据、加密数据以及加密密钥对。
 
-盐化值的结果是 256 位**主密钥**。然后，使用基于 HMAC 的提取和扩展密钥派生函数 (HKDF)，将**主密钥**的长度再次扩展为 512 位，从而产生**扩展主密钥**。**主密钥**和**扩展主密钥**永远不会存储到 Bitwarden 服务器上，也不会传输到 Bitwarden 服务器。
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7F3CZGWb8yc0TcmtDz0JSO/53081e8bcb2b8a1948894160f8fce814/account_creation_flow_v1_vs_v2_brand.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>账户创建流程</p></figcaption></figure></div>
+
+#### 主密码身份验证 <a href="#master-password-authentication" id="master-password-authentication"></a>
+
+用户需要输入电子邮箱地址，通常还需要输入密码才能登录 Bitwarden 账户。登录时，Bitwarden 会使用基于密码的密钥派生函数 2 (PBKDF2)，默认迭代次数为 600,000 次，并结合账户电子邮箱地址作为盐值，从而对主密码进行扩展。最终得到的盐化值即为 256 位的**主密钥**。使用 **PBKDF2-SHA256**，以**主密钥**和主密码的盐值为输入，生成**主密码哈希值**，该哈希值会被发送到服务器，通过与服务器上存储的哈希值进行比对来完成身份验证。
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6nm36M2VAPwxdwlD8HoR2N/0b39079292cb7c80ac5147ffa5ab36eb/whitepaper-1.png?w=960&#x26;fm=avif" alt=""><figcaption><p>基于密码的密钥派生</p></figcaption></figure></div>
 
-接下来，使用加密安全伪随机数生成器 (CSPRNG) 创建 512 位**生成的对称密钥**和**初始化向量**。使用**扩展主密钥**和**初始化向量**，用 AES-256 位加密对**生成的对称密钥**进行加密。得到的密钥称为**受保护的对称密钥**，其是与用户相关联的主密钥，**受保护的对称密钥**在账户创建时被发送到 Bitwarden 服务器，并在同步时发送回 Bitwarden 客户端应用程序。
-
-当用户注册账户时，也会创建一个非对称密钥对。[当用户创建组织时](bitwarden-security-whitepaper.md#when-you-create-an-organization-1)，以及在可用于在用户之间共享数据（比如[紧急访问](../account/emergency-access/about-emergency-access.md)）等过程中，将使用这个**已生成的 RSA 密钥对**。
-
-最后，使用具有**主密钥**有效载荷和主密码盐化的 PBKDF-SHA256 生成**主密码哈希值**。**主密码哈希值**会在账户创建和登录时被发送到 Bitwarden 服务器，用于验证用户账户。到达服务器后，将使用随机盐化的 PBKDF2-SHA256 和 600,000 次迭代再次对**主密码哈希值**进行哈希：
-
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1rLMJoZFka4Per5lIyuMv9/33bc3f62358591bfe4cb86d3c3375535/whitepaper-acctcreate.png?w=960&#x26;fm=avif" alt=""><figcaption><p>Bitwarden 密码散列、密钥派生和加密</p></figcaption></figure></div>
-
-### 身份验证和解密 <a href="#authentication-and-decryption" id="authentication-and-decryption"></a>
-
-用户需要输入电子邮箱地址，通常还需要输入主密码才能[登录](https://vault.bitwarden.com/#/) Bitwarden 账户。
-
-接下来，Bitwarden 使用具有默认为 600,000 次迭代的基于密码的密钥衍生函数 2 (PBKDF2) 来扩展具有盐化的用户电子邮箱地址的主密码。所得的盐化值就是 256 位的**主密钥**。使用 PBKDF-SHA256 生成的**主密码哈希值**以及**主密钥**的有效载荷和主密码盐化，通过将哈希值与服务器端存储的哈希值进行比较，将其发送到服务器进行身份验证。
-
 {% hint style="info" %}
 虽然用户账户在初始时使用 PBKDF2，但用户可以选择在账户创建后将其密钥派生函数更改为 [Argon2id](encryption/encryption-protocols.md#pbkdf2)。了解如何[更改 KDF 算法](encryption/encryption-key-derivation.md#changing-kdf-algorithm)。
 {% endhint %}
 
-同时，使用基于 HMAC 的提取和扩展密钥派生函数 (HKDF)，将**主密钥**的长度扩展为 512 位，从而产生**扩展主密钥**。**受保护的对称密钥**存储在服务器端并由客户端检索，使用此**扩展主密钥**进行解密。客户端使用生成的**对称密钥**来解密密码库数据。此解密完全在 Bitwarden 客户端上完成。**主密码**和**扩展主密钥**永远不会存储到 Bitwarden 服务器或传输到 Bitwarden 服务器。
+#### 使用密码创建账户 <a href="#account-creation-using-a-password" id="account-creation-using-a-password"></a>
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/lrLsAOcvBsN1vaYAaZQKt/a73a6f46d55cf705423aa7a6a12b7f8a/whitepaper-login.png?w=960&#x26;fm=avif" alt=""><figcaption><p>用户登录概述</p></figcaption></figure></div>
+当使用主密码创建账户时，如前文所述，会创建**主密码哈希值**以及**受保护的对称密钥**。
 
-Bitwarden 不会将主密码本身存储在本地或 Bitwarden 客户端内存中。您的账户加密密钥（**用户对称密钥**）会保存在内存中，以用于密码库解密。
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1rLMJoZFka4Per5lIyuMv9/33bc3f62358591bfe4cb86d3c3375535/whitepaper-acctcreate.png?w=960&#x26;fm=avif" alt=""><figcaption><p>Bitwarden 密码散列、密钥派生和加密</p></figcaption></figure></div>
 
-当 Bitwarden 客户端被锁定时，您的加密密钥和密码库数据将从内存中清除。在锁屏一定时间内不活动后，我们会重新加载应用程序进程，以确保任何剩余的管理内存地址也被清除。我们尽最大努力确保任何用于应用程序运作的数据只在您需要的时候保留在内存中，并且每当应用程序被锁定时，内存都会被清理。我们认为 Bitwarden 应用程序在锁定状态下是完全安全的。
+对于版本 1（2026 年 11 月之前的账户）的用户加密，默认的 KDF 为 PBKDF2，迭代次数为 600,000 次。创建账户时会生成一个**用户对称密钥**以及一个 RSA 密钥对。此用户对称密钥用于保护 RSA 密钥对。
 
-### 轮换账户加密密钥 <a href="#rotating-the-account-encryption-key" id="rotating-the-account-encryption-key"></a>
+对于版本 2（2026 年 11 月期间或之后创建的账户）的用户加密，默认的 KDF 为 Argon2id，迭代次数为 6 次，内存使用量为 32 MiB。账户创建时会生成一个**用户对称密钥**、一个 RSA 密钥对以及一个数字签名密钥对。此用户对称密钥用于保护这两个密钥对。
 
-在进行密码更改操作期间，您还可以选择轮换（即更改）其**用户对称密钥**（在产品中称为「账户加密密钥」）。如果用户认为以前的主密码已被盗用，或者他们存储在 Bitwarden 密码库的数据已从其中一台设备上被窃取，则轮换此密钥是一个好主意。
+身份验证数据、解锁数据以及加密密钥对会被上传并存储在服务器上。
 
-{% hint style="warning" %}
-轮换账户加密密钥是一项敏感操作，因此在更改主密码时这不是默认选项。密钥轮换会为您的账户生成一个新的随机加密密钥，并使用此新密钥**重新加密所有密码库数据**。请参阅[本文](encryption/encryption-key-rotation.md)了解更多详情。
-{% endhint %}
+#### 主密码解密 <a href="#master-password-decryption" id="master-password-decryption"></a>
+
+为了解密您的密码库，Bitwarden 会使用您账户的 KDF 设置和用户盐值，从您的主密码派生出一个 256 位主密钥。然后，该主密钥会通过 HKDF 进行扩展，生成一个带有 HMAC 的 AES-256-CBC 密钥，该密钥用于解密您账户的对称密钥。
+
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3N0h9pjVuayF7zmV0vYKqi/ad2265d5bfdda07a39ee2ecd8daa06e7/Master_password_decryption_diagram?w=1400&#x26;fm=avif" alt=""><figcaption><p>主密码解密流程图</p></figcaption></figure></div>
 
 ### 变体 <a href="#variations" id="variations"></a>
 
@@ -250,18 +291,18 @@ Bitwarden 不会将主密码本身存储在本地或 Bitwarden 客户端内存�
 
 #### 通行密钥登录 <a href="#log-in-with-passkeys" id="log-in-with-passkeys"></a>
 
-下面将介绍当用户的通行密钥被设置为加密时使用通行密钥登录的机制。用户可以选择不使用通行密钥进行加密。
+以下介绍了当用户的通行密钥被设置为加密时使用通行密钥登录的机制。当然，用户也可以选择不使用通行密钥进行加密。
 
-当一个已注册的通行密钥用于登录 Bitwarden 时：
+当通行密钥被注册用于登录 Bitwarden 时：
 
-1. 身份验证器通过 WebAuthn API 生成**通行密钥公钥和私钥对**。根据定义，该密钥对构成了您的通行密钥。鉴权选项包括：使用的加密算法，由 Bitwarden 提供给验证者。
+1. 身份验证器通过 WebAuthn API 生成**通行密钥公钥和私钥对**。根据定义，该密钥对构成了您的通行密钥。鉴权选项，例如使用的加密算法，由 Bitwarden 提供给身份验证器。
 2. 身份验证器通过 WebAuthn API 的 PRF 扩展生成 **PRF 对称密钥**。该密钥源自您的通行密钥特有的**内部机密**和 Bitwarden 提供的**盐化**。
-3. Bitwarden 客户端生成 **PRF 公钥和私钥对**。PRF 公钥对您的**用户对称密钥**（在产品中称为“账户加密密钥”）进行加密，您的客户端可以通过登录和解锁来访问该密钥，并将生成的 **PRF 加密的用户对称密钥**发送到服务器。
+3. Bitwarden 客户端生成 **PRF 公钥和私钥对**。PRF 公钥对您的**用户对称密钥**（在产品中称为「账户加密密钥」）进行加密，您的客户端可以通过登录和解锁来访问该密钥，并将生成的 **PRF 加密的用户对称密钥**发送到服务器。
 4. 使用 **PRF 对称密钥**（请参阅步骤 2）加密 **PRF 私钥**，并将生成的 **PRF 加密的私钥**发送到服务器。
-5. 您的客户端将数据发送到 Bitwarden 服务器，为您的账户创建新的通行密钥凭据记录。如果您的通行密钥已注册并支持密码库加密和解密，则此记录包括：
+5. 您的客户端将数据发送到 Bitwarden 服务器，为您的账户创建新的通行密钥凭据记录。如果您的通行密钥被注册为支持密码库加密和解密，则此记录包括：
    * 通行密钥名称
    * 通行密钥公钥
-   * PRF 公钥
+   * 用户对称密钥加密的 PRF 公钥
    * PRF 加密的用户对称密钥
    * PRF 加密的私钥
 
@@ -275,7 +316,7 @@ Bitwarden 不会将主密码本身存储在本地或 Bitwarden 客户端内存�
 4. **PRF 对称密钥**用于解密您的**PRF 加密私钥**，从而生成您的 **PRF 私钥**。
 5. **PRF 私钥**用于解密您的 **PRF 加密的用户对称密钥**，从而生成您的**用户对称密钥**。这用于解密您的密码库数据。
 
-#### 设备登录 <a href="#log-in-with-device" id="log-in-with-device"></a>
+#### ===设备登录 <a href="#log-in-with-device" id="log-in-with-device"></a>
 
 当发起设备登录时：
 
@@ -382,7 +423,7 @@ Bitwarden 不会将主密码本身存储在本地或 Bitwarden 客户端内存�
 
 ### 在用户之间共享数据 <a href="#sharing-data-between-users" id="sharing-data-between-users"></a>
 
-协作是使用密码管理器的主要优势之一。要实现共享，首先需要创建一个[组织](../admin-console/organizations-overview.md)。Bitwarden 组织是一个实体，它将希望共享项目的用户联系在一起。组织可以是家庭、团队、公司或其他任何希望共享数据的群体。
+协作是使用密码管理器的核心优势之一。要实现共享，首先需要创建一个[组织](../admin-console/organizations-overview.md)。Bitwarden 组织是一个实体，它将希望共享项目的用户联系在一起。组织可以是家庭、团队、公司或其他任何希望共享数据的群体。
 
 本章节将介绍为确保安全、端到端、零知识共享数据加密方法而实施的加密过程，以及为确保数据控制而实施的其他安全措施：
 
@@ -390,17 +431,38 @@ Bitwarden 不会将主密码本身存储在本地或 Bitwarden 客户端内存�
 
 ### 内存清除 <a href="#memory-clearing" id="memory-clearing"></a>
 
+Bitwarden 不会将主密码本身存储在本地或 Bitwarden 客户端内存中。您的账户加密密钥（**用户对称密钥**）会在应用程序解锁时保留在内存中，以用于解密密码库数据。
+
+当 Bitwarden 客户端锁定时，我们会尽可能彻底地从内存中清除您的加密密钥和密码库数据。在锁定屏幕一段时间无操作后，我们会重新加载应用程序进程或执行其他清理操作，以确保清除所有剩余的托管内存；或者，我们会期望底层系统在不受我们控制的情况下清除这些内存。我们会尽力确保应用程序运行所需的任何内存数据仅在您需要时保留在内存中，并在应用程序锁定时及时清理这些内存。我们会定期检查 Bitwarden 应用程序的内存状态，并在锁定期间尽可能调整进程以清除敏感内容。
+
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/lrLsAOcvBsN1vaYAaZQKt/a73a6f46d55cf705423aa7a6a12b7f8a/whitepaper-login.png?w=960&#x26;fm=avif" alt=""><figcaption><p>用户登录概览</p></figcaption></figure></div>
+
 ### 密钥生命周期 <a href="#key-lifespan" id="key-lifespan"></a>
 
+密钥的生命周期和轮换因密钥类型而异：
+
+* 每个保管库项目的密钥在保管库项目的整个生命周期内保持不变。
+* 只要该组织存在，其对称密钥和 RSA 密钥对就会一直保留。这些密钥无法被更换。
+* 只要用户账户存在，用户的 RSA 密钥对和 ML-DSA-44 签名密钥对就会一直保留，且无法更换。
+* 用户对称密钥（账户加密密钥）可通过账户设置进行更换。
+
+Bitwarden 正在研究缩短这些密钥使用期限的方案。
+
 ### 轮换账户加密密钥 <a href="#rotating-an-account-encryption-key" id="rotating-an-account-encryption-key"></a>
+
+轮换账户加密密钥会替换该账户的**对称密钥**。此过程将重新加密所有直接使用此密钥加密的数据，包括密码库数据和密钥对。所有用于获取账户对称密钥的方法（例如主密码、通行密钥和设备登录）都将更新。在更改密码操作期间，用户可以选择轮换其用户对称密钥。如果用户认为其之前的主密码已泄露，或者其存储在 Bitwarden 中的数据已从其某个设备被盗，则轮换此密钥是一个不错的选择。
+
+{% hint style="warning" %}
+轮换账户加密密钥是一项敏感操作，因此在更改主密码时这不是默认选项。密钥轮换会为您的账户生成一个新的随机加密密钥，并使用此新密钥**重新加密所有密码库数据**。请参阅[本文](encryption/encryption-key-rotation.md)了解更多详情。
+{% endhint %}
 
 ### 额外的安全措施 <a href="#additional-security-measures" id="additional-security-measures"></a>
 
 #### 访问控制、权限和角色 <a href="#access-controls-permissions-and-roles" id="access-controls-permissions-and-roles"></a>
 
-Bitwarden 组织使用集合、工程和群组对密码库数据和用户进行逻辑分组：
+Bitwarden 组织使用共享文件夹、工程和群组对密码库数据和用户进行逻辑分组：
 
-* **集合和工程**：将密码库数据以逻辑方式组织成离散的单元，以确保成员能访问所有资源，而且只能访问他们需要的资源。
+* **共享文件夹 & 工程**：将密码库数据以逻辑方式组织成离散的单元，以确保成员能访问所有资源，而且只能访问他们需要的资源。
 * **群组**：以逻辑方式将成员组织成离散单元，以确保每个人都能访问所有资源，而且只能访问他们需要的资源。
 * **成员角色**：为成员分配角色，让他们在组织范围内访问适当级别的工具。
 * **权限**：指定成员获准访问的密码库数据的操作权限。

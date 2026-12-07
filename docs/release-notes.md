@@ -41,7 +41,7 @@ _（所列版本号为 Bitwarden 服务器的版本号，在此周期中发布�
 
 ### Password Manager
 
-* <i class="fa-star">:star:</i> Bitwarden App 重新设计：从 11 月 19 日开始，[重新设计的用户界面](https://bitwarden.com/blog/2026-design-update/)将逐步推送至云端用户的网页 App、桌面 App 和浏览器扩展。
+* <i class="fa-star">:star:</i> **Bitwarden App 重新设计**：从 11 月 19 日开始，[重新设计的用户界面](https://bitwarden.com/blog/2026-design-update/)将逐步推送至云端用户的网页 App、桌面 App 和浏览器扩展。
   * 对于云端客户，新版界面将在接下来几周内分阶段逐步推出。
   * 对于自托管客户，相关更新将在未来的自托管服务器版本中推出。
 * <i class="fa-star">:star:</i> **Android 自动填充身份**：Bitwarden Android App 现支持[自动填充身份信息](password-manager/autofill/more-autofill-options/auto-fill-cards-and-identities.md)，例如姓名、电子邮箱和地址。
@@ -56,7 +56,7 @@ _（所列版本号为 Bitwarden 服务器的版本号，在此周期中发布�
 
 ### 安全 <a href="#security" id="security"></a>
 
-* <i class="fa-star">:star:</i> **新用户加密更新**：从 2026.11.0 版本开始，新 Bitwarden 账户将采用更新后的加密算法，来加密密码库数据、公钥加密及数字签名。现有用户将在后续版本中完成迁移。**当此项更新开始向新用户推送时，将发布新版**[**白皮书**](security/bitwarden-security-whitepaper.md)**。**
+* <i class="fa-star">:star:</i> **新用户加密更新**：从 2026.11.0 版本开始，新 Bitwarden 账户将采用[更新后的加密算法](security/bitwarden-security-whitepaper.md#account-encryption-versions)，来加密密码库数据、公钥加密及数字签名。现有用户将在后续版本中完成迁移。**当此项更新开始向新用户推送时，将发布新版**[**白皮书**](security/bitwarden-security-whitepaper.md)**。**
 
 ## 2026.10.1
 
@@ -119,7 +119,7 @@ _（所列版本号为 Bitwarden 服务器的版本号，在此周期中发布�
 
 * <i class="fa-star">:star:</i> **填充辅助策略和自定义规则集**：现在可以通过[策略](admin-console/oversight-visibility/enterprise-policies.md#activate-fill-assist)在成员客户端上默认开启填充辅助。同一策略还可用于将 Bitwarden 精选的规则集替换为[由您的组织构建和维护的自定义规则集](admin-console/oversight-visibility/custom-fill-assist-rules.md)。
 * **iOS 上强制执行访问控制**：在[管理 Send 策略](admin-console/oversight-visibility/enterprise-policies.md#manage-send)中配置的现有访问控制策略现已在 iOS 应用程序上强制执行。
-* **面向移动用户的密码库横幅策略**：[密码库横幅](admin-console/oversight-visibility/enterprise-policies.md#vault-banner)策略的自定义横幅现在将应用于 iOS 和 Android 用户密码库。
+* **移动版用户的密码库横幅策略**：[密码库横幅](admin-console/oversight-visibility/enterprise-policies.md#vault-banner)策略的自定义横幅现在将应用于 iOS 和 Android 用户密码库。
 
 ## 2026.8.1
 
