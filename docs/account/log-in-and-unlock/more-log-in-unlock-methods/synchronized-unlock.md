@@ -7,7 +7,7 @@
 同步解锁功能可将同一设备上 Bitwarden 网页 App、浏览器扩展和桌面 App 的锁定状态关联起来。当您锁定或解锁其中一个已连接的 App 时，其他 App 也会同步锁定或解锁。
 
 {% hint style="info" %}
-同步解锁需要浏览器扩展、桌面 App 和网页 App 的 2026.11.0 或更高版本。
+同步解锁功能要求 2026.11.0 或更高版本的浏览器扩展、桌面 App 和网页 App。
 {% endhint %}
 
 ## 激活同步解锁 <a href="#activate-synchronized-unlock" id="activate-synchronized-unlock"></a>
