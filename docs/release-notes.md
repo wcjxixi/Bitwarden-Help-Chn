@@ -41,28 +41,28 @@ _（所列版本号为 Bitwarden 服务器的版本号，在此周期中发布�
 
 ### Password Manager
 
-* <i class="fa-star">:star:</i> **App 间解锁同步**：在同一设备上运行时，Bitwarden 网页 App、浏览器扩展和桌面 App 现在可以同步其锁定与解锁状态。
-* <i class="fa-star">:star:</i> **支持基本身份验证自动填充**：浏览器扩展现在支持基本身份验提示自动填充。此功能必须逐个项目启用。
-* **DuckDuckGo 浏览器扩展**：Bitwarden 浏览器扩展现在支持 Windows 和 macOS 版 DuckDuckGo 浏览器。其取代了 macOS 上的桌面 App 集成，因此**允许 DuckDuckGo 浏览器集成**这一设置已被移除。从 <a href="https://duckduckgo.com/duckduckgo-help-pages/passwords-autofill/adding-third-party-extensions" target="_blank">DuckDuckGo</a>了解更多，或开始使用该浏览器扩展。
-* **1Password 直接导入支持 SSO**：1Password 的直接导入器选项现在支持在桌面 App 和浏览器扩展上使用 SSO 进行身份验证。
+* <i class="fa-star">:star:</i> **App 间解锁同步**：在同一设备上运行时，Bitwarden 网页 App、浏览器扩展和桌面 App 现在可以[同步其锁定与解锁状态](account/log-in-and-unlock/more-log-in-unlock-methods/synchronized-unlock.md)。
+* <i class="fa-star">:star:</i> **支持基本验证自动填充**：浏览器扩展现在支持基本验提示自动填充。此功能必须[逐个项目启用](password-manager/autofill/more-autofill-options/basic-auth-prompts.md)。
+* **DuckDuckGo 浏览器扩展**：Bitwarden 浏览器扩展现在支持 Windows 和 macOS 版 DuckDuckGo 浏览器。其取代了 macOS 上的桌面 App 集成，因此**允许 DuckDuckGo 浏览器集成**这一设置已被移除。从 <a href="https://duckduckgo.com/duckduckgo-help-pages/passwords-autofill/adding-third-party-extensions" target="_blank">DuckDuckGo</a>了解更多，或开始使用[浏览器扩展](password-manager/getting-started/getting-started-browserext.md)。
+* **1Password 直接导入支持 SSO**：[1Password 的直接导入器选项](password-manager/import-and-export/import-guides/import-data-from-1password.md)现在支持在桌面 App 和浏览器扩展上使用 SSO 进行身份验证。
 
 ### Admin Console
 
-* <i class="fa-star">:star:</i> **Privileged Controls**（特权控制）：Privileged Controls 是面向企业版组织的全新附加组件，可为最敏感的共享凭据添加更严格的访问权限和自动密码轮换功能。访问规则控制成员何时以及使用共享文件夹项目的时长，密码轮换功能会在访问结束后更改 Microsoft Entra ID、Active Directory 和其他系统中的密码。
-* <i class="fa-star">:star:</i> **使用邀请链接自动确认**：通过链接邀请成员时，您可以选择是否需要管理员确认。此功能独立于电子邮箱邀请的自动确认机制，且不受相同前置条件的限制。
-* <i class="fa-star">:star:</i> **自动重新邀请**：当成员未接受电邮箱件邀请时，系统会在首次邀请发出后的第 5、第 10 天和第 15 天，自动发送新的邀请提醒。
+* <i class="fa-star">:star:</i> **Privileged Controls**：[Privileged Controls](privileged-controls/about-privileged-controls.md) 是面向企业版组织的全新附加组件，可为最敏感的共享凭据添加更严格的访问权限和自动密码轮换功能。[访问规则](privileged-controls/access-rules.md)控制成员何时以及使用共享文件夹项目的时长，[密码轮换](privileged-controls/password-rotation/password-rotation.md)功能会在访问结束后更改 Microsoft Entra ID、Active Directory 和其他系统中的密码。
+* <i class="fa-star">:star:</i> **使用邀请链接自动确认**：[通过链接](admin-console/manage-members/user-management.md#tong-guo-lian-jie-yao-qing)邀请成员时，您可以选择是否需要管理员[确认](admin-console/manage-members/user-management.md#confirm)。此功能**独立于**[电子邮箱邀请自动确认](admin-console/manage-members/automatic-confirmation.md)，且不受相同前置条件的限制。
+* <i class="fa-star">:star:</i> **自动重新邀请**：当成员未接受电子邮箱件邀请时，系统会在首次邀请发出后的第 5 天、第 10 天和第 15 天，自动发送新的邀请提醒。
 
 ### Secrets Manager
 
-* <i class="fa-star">:star:</i> **机密版本管理**：Secrets Manager 现在会保留每个机密的历史版本记录。用户可以查看机密的早期版本并进行恢复。了解更多有关管理机密的信息。
+* <i class="fa-star">:star:</i> **机密版本管理**：Secrets Manager 现在会保留每个机密的历史版本记录。用户可以查看机密的早期版本并进行恢复。了解更多有关管理[机密](secrets-manager/your-secrets/secrets.md)的信息。
 
 ### 自托管 <a href="#self-host" id="self-host"></a>
 
 {% hint style="warning" %}
-2026 年 12 月底，Microsoft 将自动为现有租户禁用 SMTP 基本身份验证。建议在此之前将配置迁移至 OAuth，但在 2027 年下半年之前，现有租户仍可暂时重新启用基本身份验证，以确保业务连续性。2026 年 12 月之后创建的新租户则必须使用 OAuth。
+2026 年 12 月底，Microsoft 将**自动为现有租户禁用 SMTP 基本身份验证**。建议在此之前将配置迁移至 OAuth，但在 2027 年下半年之前，现有租户仍可[临时重新启用基本身份验证](https://learn.microsoft.com/zh-cn/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission)，以确保业务连续性。2026 年 12 月之后创建的新租户则**必须**使用 OAuth。
 {% endhint %}
 
-* **针对 SMTP 配置的 OAuth**：从此版本开始，自托管服务器可以设置 OAuth 身份验证以连接至 SMTP 服务器。可以通过环境变量进行此项设置。了解更多有关 SMTP 配置的信息。
+* **SMTP 配置的 OAuth**：从此版本开始，自托管服务器可以设置 OAuth 身份验证以连接至 SMTP 服务器。可以[使用环境变量](self-hosting/deploy-and-configure/configuration-options/environment-variables.md)进行此项设置。了解更多有关 [SMTP 配置](self-hosting/deploy-and-configure/configuration-options/smtp-onfigurations.md)的信息。
 
 ## 2026.11.0
 
