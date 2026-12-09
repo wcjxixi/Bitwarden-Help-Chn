@@ -387,7 +387,7 @@
   * [\*云端设置清单](docs/self-hosting/cloud-setup-checklist.md)
   * [自托管 FAQ](docs/self-hosting/hosting-faqs.md)
 * [安全](docs/security/README.md)
-  * [=Bitwarden 安全白皮书](docs/security/bitwarden-security-whitepaper.md)
+  * [Bitwarden 安全白皮书](docs/security/bitwarden-security-whitepaper.md)
   * [数据](docs/security/data/README.md)
     * [加密的数据](docs/security/data/encrypted-data.md)
     * [管理数据](docs/security/data/administrative-data.md)
