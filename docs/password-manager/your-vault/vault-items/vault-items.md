@@ -264,7 +264,7 @@ Bitwarden 浏览器扩展提供了多种[自动填充](../../autofill/autofill-f
 
 ### 克隆 <a href="#clone" id="clone"></a>
 
-您可以克隆您拥有所有权的任何项目来创建重复项目。如果项目归组织所有，则只能由对项目的集合具有[**可以管理**](../../../admin-console/manage-shared-items/shared-folder/shared-folder-settings.md#list-of-settings)访问权限的成员进行克隆，并且只能通过网页 App 完成：
+您可以克隆您拥有所有权的任何项目来创建重复项目。如果项目归组织所有，则只能由对项目的共享文件夹具有[**可以管理**](../../../admin-console/manage-shared-items/shared-folder/shared-folder-settings.md#list-of-settings)访问权限的成员进行克隆，并且只能通过网页 App 完成：
 
 {% tabs %}
 {% tab title="网页 App" %}
@@ -298,7 +298,7 @@ Bitwarden 浏览器扩展提供了多种[自动填充](../../autofill/autofill-f
 
 ## 共享项目 <a href="#share-items" id="share-items"></a>
 
-如果您是[组织](../../../admin-console/organizations-overview.md)的成员，您可以[将密码库项目分配到组织的集合中](../../organization-members/sharing.md)，从而将密码库项目的所有权转移给该组织。要与其他组织成员共享，请使用操作栏：
+如果您是某个[共享密码库](../../../admin-console/organizations-overview.md)的成员，您可以[将密码库项目分配到组织的共享文件夹中](../../organization-members/sharing.md)，从而将密码库项目的所有权转移给该组织。要与其他组织成员共享，请使用操作栏：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/stm9byteqzZn9dvqonHrc/000099fa7e49dffd712f1c94b966fa09/assign_to_collections.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>分配到集合</p></figcaption></figure></div>
 
