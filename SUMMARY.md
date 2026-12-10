@@ -56,7 +56,7 @@
       * [文件附件](docs/password-manager/your-vault/vault-items/file-attachments.md)
       * [自定义字段](docs/password-manager/your-vault/vault-items/custom-fields.md)
     * [密码库导航](docs/password-manager/your-vault/vault-navigation/README.md)
-      * [检索密码库](docs/password-manager/your-vault/vault-navigation/search-vault.md)
+      * [=检索密码库](docs/password-manager/your-vault/vault-navigation/search-vault.md)
       * [筛选密码库](docs/password-manager/your-vault/vault-navigation/filter-vault.md)
       * [文件夹](docs/password-manager/your-vault/vault-navigation/folders.md)
       * [收藏](docs/password-manager/your-vault/vault-navigation/favorites.md)

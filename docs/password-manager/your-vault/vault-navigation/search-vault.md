@@ -1,10 +1,10 @@
-# 检索密码库
+# =检索密码库
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/article/searching-vault/)
 {% endhint %}
 
-通过检索 Bitwarden 密码库，可以快速找到相关项目。[基础检索](search-vault.md#applications-that-use-full-text-search)是每一个 Bitwarden App 的默认功能。在网页 App、浏览器扩展和桌面 App 中，您可以通过在查询前添加「大于号」(>) 来运行更高级的 [Lunr 检索](search-vault.md#lunr-search)。
+通过检索 Bitwarden 密码库，可以快速找到相关项目。[基础检索](search-vault.md#applications-that-use-full-text-search)是每一个 Bitwarden App 的默认功能。在网页 App、浏览器扩展和桌面 App 中，您可以通过在查询前加上「大于」( `>`) 字符来执行更高级的 [Lunr 检索](search-vault.md#lunr-search)。
 
 任何检索操作的结果都取决于当前通过筛选器菜单或导航打开的内容。例如：
 
