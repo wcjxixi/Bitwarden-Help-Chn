@@ -6,7 +6,7 @@
 
 对于组织而言，导出数据并存储在安全位置是确保备份访问的一种好方法。组织可以从网页 App 和 CLI 导出数据。在导出前，密码库数据在导出前会在客户端本地解密，这意味着在创建导出时，不会在互联网上传输未加密的数据。导出组织数据有两种方式：
 
-* 具有[管理集合权限](../collections/collection-permissions.md)的组织成员可以按照此流程导从他们拥有权限的集合中导出项目数据。
+* 具有[管理集合权限](../shared-folder/shared-folder-permissions.md)的组织成员可以按照此流程导从他们拥有权限的集合中导出项目数据。
 * 组织的[管理员、所有者和具有合适权限的自定义用户](../../manage-members/member-roles.md)可以按照本文中的说明导出所有组织项目数据。
 * 当用户在组织中处于活动状态时，已启用[强制组织数据所有权](../../oversight-visibility/enterprise-policies.md#enforce-organization-data-ownership)策略的组织无法导出组织成员的「我的项目」。
 

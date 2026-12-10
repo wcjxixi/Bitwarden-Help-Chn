@@ -129,7 +129,7 @@ Bitwarden 提供随您使用的无设备数量限制或登录数量限制的免�
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/327c0c24e09dce687540499a8eaa5aac/2024-12-02_15-47-21.png?w=800&#x26;fm=avif" alt=""><figcaption></figcaption></figure></div>
 
-说到[集合](../../../../docs/admin-console/manage-shared-items/collections/about-collections.md)，它们是一种重要的结构，用于将相关的登录、备注、支付卡和身份组合在一起，以便与组织安全地共享：
+说到[集合](../../../../docs/admin-console/manage-shared-items/shared-folder/about-shared-folder.md)，它们是一种重要的结构，用于将相关的登录、备注、支付卡和身份组合在一起，以便与组织安全地共享：
 
 * 组织可以定义对集合的访问权限，允许用户或群组只能访问他们需要的项目。
 * 存储在组织集合中的项目不属于任何个人用户，而是属于组织。

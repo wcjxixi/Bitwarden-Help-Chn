@@ -10,7 +10,7 @@
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/edcb03ce3d3071cea4f9afb6c7f8eca9/2024-12-03_13-46-09.png?w=1043&#x26;fm=avif" alt=""><figcaption><p>免费组织管理控制台</p></figcaption></figure></div>
 
-组织的成员可以在他们的**密码库**视图中找到已共享的项目，其与个人项目列在一起，以及使用多种方法将项目列表筛选为组织项目或特定[集合](manage-shared-items/collections/about-collections.md)中的项目：
+组织的成员可以在他们的**密码库**视图中找到已共享的项目，其与个人项目列在一起，以及使用多种方法将项目列表筛选为组织项目或特定[集合](manage-shared-items/shared-folder/about-shared-folder.md)中的项目：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/dff56b66549d29405b1af211860f698e/2024-12-03_14-07-28.png?w=1197&#x26;fm=avif" alt=""><figcaption><p>组织密码库</p></figcaption></figure></div>
 
@@ -18,7 +18,7 @@
 
 Bitwarden 提供了多种类型的组织，以满足您的企业或家庭的需求。关于每种组织类型的逐一功能细分，请参阅[关于 Bitwarden 方案](../plans-and-pricing/password-manager/about-bitwarden-plans.md)。
 
-<table><thead><tr><th width="146.17140415736606">类型</th><th>描述</th></tr></thead><tbody><tr><td>免费版组织</td><td>免费版组织允许 2 个用户在最多 2 个<a href="manage-shared-items/collections/about-collections.md">集合</a>中安全地共享。</td></tr><tr><td>家庭版组织</td><td>家庭版组织允许 6 个用户在无限的<a href="manage-shared-items/collections/about-collections.md">集合</a>中安全地共享。</td></tr><tr><td>团队版组织</td><td>团队版组织允许无限的用户（按每用户每月计费）在无限的<a href="manage-shared-items/collections/about-collections.md">集合</a>中安全地共享，并提供一套操作工具，如事件日志。</td></tr><tr><td>企业版组织</td><td>企业版组织允许无限的用户（按每用户每月计费）在无限的<a href="manage-shared-items/collections/about-collections.md">集合</a>中安全地共享，并在 Bitwarden 的操作工具套件中添加了仅针对企业的功能，例如 <a href="login-with-sso/about-sso.md">SSO 登录</a>和<a href="oversight-visibility/enterprise-policies.md">策略</a>。</td></tr></tbody></table>
+<table><thead><tr><th width="146.17140415736606">类型</th><th>描述</th></tr></thead><tbody><tr><td>免费版组织</td><td>免费版组织允许 2 个用户在最多 2 个<a href="manage-shared-items/shared-folder/about-shared-folder.md">集合</a>中安全地共享。</td></tr><tr><td>家庭版组织</td><td>家庭版组织允许 6 个用户在无限的<a href="manage-shared-items/shared-folder/about-shared-folder.md">集合</a>中安全地共享。</td></tr><tr><td>团队版组织</td><td>团队版组织允许无限的用户（按每用户每月计费）在无限的<a href="manage-shared-items/shared-folder/about-shared-folder.md">集合</a>中安全地共享，并提供一套操作工具，如事件日志。</td></tr><tr><td>企业版组织</td><td>企业版组织允许无限的用户（按每用户每月计费）在无限的<a href="manage-shared-items/shared-folder/about-shared-folder.md">集合</a>中安全地共享，并在 Bitwarden 的操作工具套件中添加了仅针对企业的功能，例如 <a href="login-with-sso/about-sso.md">SSO 登录</a>和<a href="oversight-visibility/enterprise-policies.md">策略</a>。</td></tr></tbody></table>
 
 ### 组织与高级版比较 <a href="#comparing-organizations-with-premium" id="comparing-organizations-with-premium"></a>
 
@@ -58,7 +58,7 @@ Bitwarden 提供了多种类型的组织，以满足您的企业或家庭的需�
 新的家庭版、团队版和企业版组织内置了 7 天免费试用！在您的试用期结束之前，我们不会向您收费，您可以随时从组织的**设置**选项卡中取消订阅。
 {% endhint %}
 
-创建您的组织后，就可以创建[集合](manage-shared-items/collections/about-collections.md)、[邀请用户](manage-members/user-management.md)，然后[开始共享](../password-manager/organization-members/sharing.md)。
+创建您的组织后，就可以创建[集合](manage-shared-items/shared-folder/about-shared-folder.md)、[邀请用户](manage-members/user-management.md)，然后[开始共享](../password-manager/organization-members/sharing.md)。
 
 ## 集合和群组 <a href="#collections-and-groups" id="collections-and-groups"></a>
 
@@ -72,7 +72,7 @@ Bitwarden 集合和群组是一种组织工具，可以让您安全地共享数�
 * 责任领域（社交媒体、软件开发）
 * 功能（合规报告、客户外联）
 
-要开始使用集合，请参阅[此处](manage-shared-items/collections/about-collections.md)。
+要开始使用集合，请参阅[此处](manage-shared-items/shared-folder/about-shared-folder.md)。
 
 ### 群组 <a href="#groups" id="groups"></a>
 

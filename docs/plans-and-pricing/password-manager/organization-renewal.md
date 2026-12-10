@@ -15,7 +15,7 @@
 
 #### 组织拥有的密码库项目 <a href="#organization-owned-vault-items" id="organization-owned-vault-items"></a>
 
-[所有者](../../admin-console/manage-members/member-roles.md)将继续拥有对[共享密码库项目](../../password-manager/organization-members/sharing.md)的访问权限，但所有其他用户将失去对这些项目的访问权限。组织密码库项目和现有[集合](../../admin-console/manage-shared-items/collections/about-collections.md)**不会被删除**。
+[所有者](../../admin-console/manage-members/member-roles.md)将继续拥有对[共享密码库项目](../../password-manager/organization-members/sharing.md)的访问权限，但所有其他用户将失去对这些项目的访问权限。组织密码库项目和现有[集合](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)**不会被删除**。
 
 #### 组织成员 <a href="#organization-members" id="organization-members"></a>
 

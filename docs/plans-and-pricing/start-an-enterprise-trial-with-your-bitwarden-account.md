@@ -52,6 +52,6 @@
 现在，您已经创建好了您的试用版企业版组织。我们建议您：
 
 * [将用户添加到您的组织](../admin-console/manage-members/user-management.md)
-* [创建集合](../admin-console/manage-shared-items/collections/about-collections.md#create-a-collection)
+* [创建集合](../admin-console/manage-shared-items/shared-folder/about-shared-folder.md#create-a-collection)
 * 设置 [SSO 登录](../admin-console/login-with-sso/about-sso.md)
 * 查看[自托管组织](../self-hosting/plan-for-deployment/self-host-an-organization.md)

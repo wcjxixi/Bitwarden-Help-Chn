@@ -171,7 +171,7 @@ bw import <format> /Users/myaccount/Documents/mydata.csv
 
 免费 Bitwarden 组织最多可以拥有两个集合来组织项目。导入数据时，Bitwarden 会将 LastPass  `grouping` 值视为集合。如果您的 LastPass 导出包含 3 个或更多 `grouping` 值，并且您是免费 Bitwarden 组织的一部分，您将收到 「This organization can only have a maximum of two collections（该组织最多只能拥有两个集合）」的导入错误。
 
-当 Lastpass 导出包含 3 个或更多 `grouping` 值时，就会发生该错误。`grouping` 字段中的值被 Bitwarden 解释为[集合](../../../admin-console/manage-shared-items/collections/about-collections.md)，但[免费组织](../../../plans-and-pricing/password-manager/about-bitwarden-plans.md)限制为仅两个集合。例如，下面的 `.csv` 将导致该错误：
+当 Lastpass 导出包含 3 个或更多 `grouping` 值时，就会发生该错误。`grouping` 字段中的值被 Bitwarden 解释为[集合](../../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)，但[免费组织](../../../plans-and-pricing/password-manager/about-bitwarden-plans.md)限制为仅两个集合。例如，下面的 `.csv` 将导致该错误：
 
 ```
 url,username,password,totp,extra,name,grouping,fav

@@ -7,7 +7,7 @@
 直接将数据导入您的组织，以便轻松地从任何密码管理解决方案迁移到 Bitwarden。Bitwarden 支持多种[导入文件格式](../../../password-manager/import-and-export/import-and-export-faqs.md#q-what-file-formats-does-bitwarden-support-for-import)，如果您的文件格式不受支持，您可以手动创建[兼容的 .csv 或 .json 文件](../../../password-manager/import-and-export/condition-bitwarden-import.md)。有两种方法可将数据直接导入到您的组织：
 
 * 组织[所有者、管理员和具有合适权限的自定义角色用户](../../manage-members/member-roles.md)可以通过本文中的说明使用组织的管理控制台导入项目。
-* 具有[管理集合权限](../collections/collection-permissions.md)的组织成员可以通过[此流程](../../../password-manager/import-and-export/import-data.md)直接将数据导入他们具有权限的任何集合。
+* 具有[管理集合权限](../shared-folder/shared-folder-permissions.md)的组织成员可以通过[此流程](../../../password-manager/import-and-export/import-data.md)直接将数据导入他们具有权限的任何集合。
 
 ## 导入到组织密码库 <a href="#import-to-an-organization-vault" id="import-to-an-organization-vault"></a>
 
@@ -53,7 +53,7 @@
 * **文件包含未分配的项目**：在尝试重新上传文件之前，确保所有[项目至少分配给一个集合](../../../password-manager/import-and-export/import-data.md#https-bitwarden.com-help-import-data-file-contains-unassigned-items)。
 
 {% hint style="success" icon="lightbulb" %}
-为减少此错误，请打开[限制为仅所有者和管理员可以创建集合](../collections/collection-settings.md#restrict-collection-creation-to-owners-and-admins)设置，以阻止用户创建集合。
+为减少此错误，请打开[限制为仅所有者和管理员可以创建集合](../shared-folder/shared-folder-settings.md#restrict-collection-creation-to-owners-and-admins)设置，以阻止用户创建集合。
 {% endhint %}
 
 * **组织最多只能有两个集合**：免费组织支持最多两个集合。如果您的导入文件超过此限制，[减少文件中的集合数量](../../../password-manager/import-and-export/import-data.md#organization-can-only-have-a-maximum-of-two-collections)或升级以导入更多。

@@ -44,8 +44,8 @@
 
 ## 已移除成员的数据会怎样 <a href="#what-happens-to-removed-members-data" id="what-happens-to-removed-members-data"></a>
 
-所有[集合](../../manage-shared-items/collections/about-collections.md)均归组织所有。当您移除对集合中唯一拥有完整的[管理集合权限](../../manage-shared-items/collections/collection-permissions.md)的成员时，所有者和管理员可以授予现有成员对[该集合的访问权限](../../manage-shared-items/collections/assign-users-to-collections.md#assign-access-to-un-managed-collections)。
+所有[集合](../../manage-shared-items/shared-folder/about-shared-folder.md)均归组织所有。当您移除对集合中唯一拥有完整的[管理集合权限](../../manage-shared-items/shared-folder/shared-folder-permissions.md)的成员时，所有者和管理员可以授予现有成员对[该集合的访问权限](../../manage-shared-items/shared-folder/assign-users-to-shared-folder.md#assign-access-to-un-managed-collections)。
 
 「我的密码库」中保存的项目归个人用户所有。当成员从组织中移除时，该用户仍保留其「我的密码库」中的所有项目。
 
-相比之下，使用[强制组织所有权策略](../../oversight-visibility/enterprise-policies.md#enforce-organization-data-ownership)的组织在成员移除后仍可访问数据。此策略会将个人拥有的「我的密码库」替换为组织拥有的「[我的项目](../../../password-manager/organization-members/my-items.md)」。当「我的项目」中包含数据的成员被移除时，其「我的项目」会自动转换为以该用户电子邮件地址命名的集合。然后，所有者和管理员可以[分配对该集合的访问权限](../../manage-shared-items/collections/assign-users-to-collections.md#assign-access-to-un-managed-collections)。现有成员获得[管理集合权限](../../manage-shared-items/collections/collection-permissions.md)后，即可像访问标准 Bitwarden 集合一样访问、编辑和重新分配项目。
+相比之下，使用[强制组织所有权策略](../../oversight-visibility/enterprise-policies.md#enforce-organization-data-ownership)的组织在成员移除后仍可访问数据。此策略会将个人拥有的「我的密码库」替换为组织拥有的「[我的项目](../../../password-manager/organization-members/my-items.md)」。当「我的项目」中包含数据的成员被移除时，其「我的项目」会自动转换为以该用户电子邮件地址命名的集合。然后，所有者和管理员可以[分配对该集合的访问权限](../../manage-shared-items/shared-folder/assign-users-to-shared-folder.md#assign-access-to-un-managed-collections)。现有成员获得[管理集合权限](../../manage-shared-items/shared-folder/shared-folder-permissions.md)后，即可像访问标准 Bitwarden 集合一样访问、编辑和重新分配项目。

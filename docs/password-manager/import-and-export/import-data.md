@@ -52,7 +52,7 @@ Bitwarden 兼容来自其他密码管理器的[其他文件类型](import-and-ex
 如果您的数据文件包含您之前密码管理器中的文件夹，并且您从下拉菜单中选择了一个目标文件夹，则导入的文件夹将被嵌套在您选择的文件夹内。
 {% endhint %}
 
-* 要将数据保存到某个组织密码库中，请选择组织的名称。（可选）选择一个[集合](../../admin-console/manage-shared-items/collections/create-collections.md)来组织导入的项目并与其他成员共享。（您只能选择您具有[**可以管理**](../../admin-console/manage-shared-items/collections/collection-permissions.md#permissions)权限的集合。）
+* 要将数据保存到某个组织密码库中，请选择组织的名称。（可选）选择一个[集合](../../admin-console/manage-shared-items/shared-folder/add-shared-folder.md)来组织导入的项目并与其他成员共享。（您只能选择您具有[**可以管理**](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md#permissions)权限的集合。）
 
 4、从**文件格式**下拉菜单中，选择您的导出数据的[文件格式](import-and-export-faqs.md#q-what-file-formats-does-bitwarden-support-for-import)。
 
@@ -87,7 +87,7 @@ Bitwarden 兼容来自其他密码管理器的[其他文件类型](import-and-ex
 如果您的数据文件包含您之前密码管理器中的文件夹，并且您从下拉菜单中选择了一个目标文件夹，则导入的文件夹将被嵌套在您选择的文件夹内。
 {% endhint %}
 
-* 要将数据保存到某个组织密码库中，请选择组织的名称。（可选）选择一个[集合](../../admin-console/manage-shared-items/collections/create-collections.md)来组织导入的项目并与其他成员共享。（您只能选择您具有[**可以管理**](../../admin-console/manage-shared-items/collections/collection-permissions.md#permissions)权限的集合。）
+* 要将数据保存到某个组织密码库中，请选择组织的名称。（可选）选择一个[集合](../../admin-console/manage-shared-items/shared-folder/add-shared-folder.md)来组织导入的项目并与其他成员共享。（您只能选择您具有[**可以管理**](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md#permissions)权限的集合。）
 
 5、从**文件格式**下拉菜单中，选择[导入文件的格式](import-and-export-faqs.md#q-what-file-formats-does-bitwarden-support-for-import)。
 
@@ -177,7 +177,7 @@ Bitwarden 支持 [FIDO 凭据交换协议 (CXP)](https://fidoalliance.org/specif
 如果您的数据文件包含您之前密码管理器中的文件夹，并且您从下拉菜单中选择了一个目标文件夹，则导入的文件夹将被嵌套在您选择的文件夹内。
 {% endhint %}
 
-* 要将数据保存到某个组织密码库中，请选择组织的名称。（可选）选择一个[集合](../../admin-console/manage-shared-items/collections/create-collections.md)来组织导入的项目并与其他成员共享。（您只能选择您具有[**可以管理**](../../admin-console/manage-shared-items/collections/collection-permissions.md#permissions)权限的集合。）
+* 要将数据保存到某个组织密码库中，请选择组织的名称。（可选）选择一个[集合](../../admin-console/manage-shared-items/shared-folder/add-shared-folder.md)来组织导入的项目并与其他成员共享。（您只能选择您具有[**可以管理**](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md#permissions)权限的集合。）
 
 3、从**文件格式**下拉菜单中，选择[导入文件的格式](import-and-export-faqs.md#q-what-file-formats-does-bitwarden-support-for-import)。
 
@@ -211,7 +211,7 @@ bw import <format> /Users/myaccount/Documents/mydata.csv
 
 ## 导入到集合 <a href="#import-to-a-collection" id="import-to-a-collection"></a>
 
-将数据导入[集合](../../admin-console/manage-shared-items/collections/create-collections.md)以组织项目，以及与您的直接队友或家人共享项目。如果您正在管理 Bitwarden 组织，请考虑[将数据导入组织](../../admin-console/manage-shared-items/import-organization-items/import-to-organization.md)中。
+将数据导入[集合](../../admin-console/manage-shared-items/shared-folder/add-shared-folder.md)以组织项目，以及与您的直接队友或家人共享项目。如果您正在管理 Bitwarden 组织，请考虑[将数据导入组织](../../admin-console/manage-shared-items/import-organization-items/import-to-organization.md)中。
 
 在**导入**页面，选择您组织的**密码库**然后选择**集合**：
 
@@ -263,12 +263,12 @@ bw import <format> /Users/myaccount/Documents/mydata.csv
 * 为未指定的项目创建一个新的集合。通过输入一个新的集合名称来[自定义导入文件](condition-bitwarden-import.md)。这将自动创建该集合并将项目添加到其中。
 
 {% hint style="success" icon="lightbulb" %}
-要尽量减少此错误，请启用[限制为所有者和管理员可以创建集合](../../admin-console/manage-shared-items/collections/collection-settings.md#restrict-collection-creation-to-owners-and-admins)设置以阻止用户创建集合。
+要尽量减少此错误，请启用[限制为所有者和管理员可以创建集合](../../admin-console/manage-shared-items/shared-folder/shared-folder-settings.md#restrict-collection-creation-to-owners-and-admins)设置以阻止用户创建集合。
 {% endhint %}
 
 ### 组织最多只能拥有两个集合 <a href="#organization-can-only-have-a-maximum-of-two-collections" id="organization-can-only-have-a-maximum-of-two-collections"></a>
 
-免费组织最多可以拥有两个[集合](../../admin-console/manage-shared-items/collections/about-collections.md)。如果您尝试导入的文件中指定了两个以上的集合，则会出现导入错误。有几个选项可以解决此问题：
+免费组织最多可以拥有两个[集合](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)。如果您尝试导入的文件中指定了两个以上的集合，则会出现导入错误。有几个选项可以解决此问题：
 
 * 如果您尝试导入 `.csv` 或 `.json`，请[编辑该文件](condition-bitwarden-import.md)以删除附加的集合。
 * 升级您的方案，以便您可以创建更多集合并按原样导入文件。

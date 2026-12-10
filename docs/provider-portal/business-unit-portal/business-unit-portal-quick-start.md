@@ -64,7 +64,7 @@
 
 使用您新创建的业务单元组织，开始为您的用户构建完美的解决方案。具体的设置将根据您的需求而有所不同，但通常包括：
 
-1、**创建集合**。第一步是[创建一组集合](../../admin-console/manage-shared-items/collections/about-collections.md#create-a-collection)，这将为您在下一步添加到密码库的项目提供一个组织结构。
+1、**创建集合**。第一步是[创建一组集合](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md#create-a-collection)，这将为您在下一步添加到密码库的项目提供一个组织结构。
 
 常见的集合形式包括**按部门的集合** （例如，客户的营销团队用户被分配到**营销**集合）或**按功能的集合** （例如，客户的营销团队用户被分配到**社交媒体**集合）：
 

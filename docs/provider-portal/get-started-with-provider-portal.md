@@ -63,7 +63,7 @@
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5fXREt9aHmnVgLLRPBs8yg/dbecd580231e8ea2f4eec2be224a1e64/2025-02-25_15-20-08.png?w=1050&#x26;fm=avif" alt=""><figcaption><p>客户组织密码库</p></figcaption></figure></div>
 
-客户组织的成员（即您客户的最终用户）将在他们的**密码库**视图中找到已共享的项目，以及个人拥有的项目，还可以使用多种方式筛选项目列表，以只显示组织项目或特定[集合](../admin-console/manage-shared-items/collections/about-collections.md)中的项目：
+客户组织的成员（即您客户的最终用户）将在他们的**密码库**视图中找到已共享的项目，以及个人拥有的项目，还可以使用多种方式筛选项目列表，以只显示组织项目或特定[集合](../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)中的项目：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/dff56b66549d29405b1af211860f698e/2024-12-03_14-07-28.png?w=1197&#x26;fm=avif" alt=""><figcaption><p>启用了组织的密码库</p></figcaption></figure></div>
 
@@ -95,7 +95,7 @@
 
 使用您新创建的客户组织，开始为您的客户构建完美的解决方案。每个客户组织的具体设置将根据客户需求而有所不同，但通常包括：
 
-1、**创建集合**。一个好的第一步是[创建一组集合](../admin-console/manage-shared-items/collections/about-collections.md#create-a-collection)，它为您在下一步中添加到密码库的项目提供组织结构。
+1、**创建集合**。一个好的第一步是[创建一组集合](../admin-console/manage-shared-items/shared-folder/about-shared-folder.md#create-a-collection)，它为您在下一步中添加到密码库的项目提供组织结构。
 
 常见的集合模式包括**按部门的集合**（例如，客户营销团队中的用户被分配到**营销**集合）或**按功能的集合**（例如，自客户营销团队的用户被分配到**社交媒体**集合）：
 

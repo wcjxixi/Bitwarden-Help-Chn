@@ -31,19 +31,19 @@
 
 ### 项目和集合 <a href="#items-and-collections" id="items-and-collections"></a>
 
-虽然每个成员角色都可以将新项目保存到「**我的密码库**」或「[我的项目](../../password-manager/organization-members/my-items.md)」中，但对[集合](../manage-shared-items/collections/about-collections.md)的访问权限由三种相互作用的权限类型决定。
+虽然每个成员角色都可以将新项目保存到「**我的密码库**」或「[我的项目](../../password-manager/organization-members/my-items.md)」中，但对[集合](../manage-shared-items/shared-folder/about-shared-folder.md)的访问权限由三种相互作用的权限类型决定。
 
 {% hint style="info" %}
 这些成员权限共同决定了集合访问权限：
 
 * [成员角色](member-roles.md)定义了哪些成员可以执行组织级别的操作。
-* [集合设置](../manage-shared-items/collections/collection-settings.md)指定了哪些成员角色可以**在整个组织中**创建、管理或删除集合。
-* [集合权限](../manage-shared-items/collections/collection-permissions.md)控制了特定用户或群组可以**在单个集合中**执行哪些操作。
+* [集合设置](../manage-shared-items/shared-folder/shared-folder-settings.md)指定了哪些成员角色可以**在整个组织中**创建、管理或删除集合。
+* [集合权限](../manage-shared-items/shared-folder/shared-folder-permissions.md)控制了特定用户或群组可以**在单个集合中**执行哪些操作。
 {% endhint %}
 
 下面的表格列出了每个成员角色默认可以执行的操作，以及集合设置或集合权限何时会影响这些权限。首次设置组织时，所有集合设置均处于关闭状态，受邀请的用户或群组将获得**查看项目**集合权限。
 
-<table data-search="false"><thead><tr><th>可执行的操作</th><th>所有者</th><th>管理员</th><th>用户</th></tr></thead><tbody><tr><td>在<strong>我的密码库</strong>或<strong>我的项目</strong>中添加、编辑或移除项目</td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td></tr><tr><td>创建集合</td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i> 如果关闭了<strong>限制为所有者和管理员可以创建集合</strong><a href="../manage-shared-items/collections/collection-settings.md#restrict-collection-creation-to-owners-and-admins">设置</a></td></tr><tr><td>访问已分配的集合中的共享项目</td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td></tr><tr><td>从已分配的集合中添加、编辑、删除和导出项目<br><br>*成员的<a href="../manage-shared-items/collections/collection-permissions.md">集合权限</a>决定了他们可以在该集合中执行哪些操作</td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td></tr><tr><td>删除已分配的集合</td><td><i class="fa-check">:check:</i> 如果分配了<strong>管理集合</strong><a href="../manage-shared-items/collections/collection-permissions.md">权限</a></td><td><i class="fa-check">:check:</i> 如果分配了<strong>管理集合</strong><a href="../manage-shared-items/collections/collection-permissions.md">权限</a></td><td><i class="fa-check">:check:</i> 如果关闭了<strong>限制为所有者和管理员可以删除集合</strong><a href="../manage-shared-items/collections/collection-settings.md#restrict-collection-deletion-to-owners-and-admins">设置</a>，并且分配了<strong>管理集合</strong><a href="../manage-shared-items/collections/collection-permissions.md">权限</a></td></tr><tr><td>访问和管理组织内的所有集合</td><td><i class="fa-xmark">:xmark:</i> 如果关闭了<strong>允许所有者和管理员从 Admin Console 管理所有集合和项目</strong><a href="../manage-shared-items/collections/collection-settings.md#allow-owners-and-admins-to-manage-all-collections-and-items-from-the-admin-console">设置</a></td><td><i class="fa-xmark">:xmark:</i> 如果关闭了<strong>允许所有者和管理员从 Admin Console 管理所有集合和项目</strong><a href="../manage-shared-items/collections/collection-settings.md#allow-owners-and-admins-to-manage-all-collections-and-items-from-the-admin-console">设置</a></td><td><i class="fa-xmark">:xmark:</i></td></tr><tr><td><a href="../manage-shared-items/export-organization-items/export-organization-items.md">导出组织密码库数据</a></td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td><td><i class="fa-xmark">:xmark:</i></td></tr><tr><td>管理<a href="../manage-shared-items/collections/collection-settings.md">集合设置</a></td><td><i class="fa-check">:check:</i></td><td><i class="fa-xmark">:xmark:</i></td><td><i class="fa-xmark">:xmark:</i></td></tr></tbody></table>
+<table data-search="false"><thead><tr><th>可执行的操作</th><th>所有者</th><th>管理员</th><th>用户</th></tr></thead><tbody><tr><td>在<strong>我的密码库</strong>或<strong>我的项目</strong>中添加、编辑或移除项目</td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td></tr><tr><td>创建集合</td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i> 如果关闭了<strong>限制为所有者和管理员可以创建集合</strong><a href="../manage-shared-items/shared-folder/shared-folder-settings.md#restrict-collection-creation-to-owners-and-admins">设置</a></td></tr><tr><td>访问已分配的集合中的共享项目</td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td></tr><tr><td>从已分配的集合中添加、编辑、删除和导出项目<br><br>*成员的<a href="../manage-shared-items/shared-folder/shared-folder-permissions.md">集合权限</a>决定了他们可以在该集合中执行哪些操作</td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td></tr><tr><td>删除已分配的集合</td><td><i class="fa-check">:check:</i> 如果分配了<strong>管理集合</strong><a href="../manage-shared-items/shared-folder/shared-folder-permissions.md">权限</a></td><td><i class="fa-check">:check:</i> 如果分配了<strong>管理集合</strong><a href="../manage-shared-items/shared-folder/shared-folder-permissions.md">权限</a></td><td><i class="fa-check">:check:</i> 如果关闭了<strong>限制为所有者和管理员可以删除集合</strong><a href="../manage-shared-items/shared-folder/shared-folder-settings.md#restrict-collection-deletion-to-owners-and-admins">设置</a>，并且分配了<strong>管理集合</strong><a href="../manage-shared-items/shared-folder/shared-folder-permissions.md">权限</a></td></tr><tr><td>访问和管理组织内的所有集合</td><td><i class="fa-xmark">:xmark:</i> 如果关闭了<strong>允许所有者和管理员从 Admin Console 管理所有集合和项目</strong><a href="../manage-shared-items/shared-folder/shared-folder-settings.md#allow-owners-and-admins-to-manage-all-collections-and-items-from-the-admin-console">设置</a></td><td><i class="fa-xmark">:xmark:</i> 如果关闭了<strong>允许所有者和管理员从 Admin Console 管理所有集合和项目</strong><a href="../manage-shared-items/shared-folder/shared-folder-settings.md#allow-owners-and-admins-to-manage-all-collections-and-items-from-the-admin-console">设置</a></td><td><i class="fa-xmark">:xmark:</i></td></tr><tr><td><a href="../manage-shared-items/export-organization-items/export-organization-items.md">导出组织密码库数据</a></td><td><i class="fa-check">:check:</i></td><td><i class="fa-check">:check:</i></td><td><i class="fa-xmark">:xmark:</i></td></tr><tr><td>管理<a href="../manage-shared-items/shared-folder/shared-folder-settings.md">集合设置</a></td><td><i class="fa-check">:check:</i></td><td><i class="fa-xmark">:xmark:</i></td><td><i class="fa-xmark">:xmark:</i></td></tr></tbody></table>
 
 ### 成员和活动 <a href="#members-and-activity" id="members-and-activity"></a>
 
@@ -61,7 +61,7 @@
 
 企业团队可以根据自身需求构建自定义角色，这非常适合最小权限安全模型。使用自定义角色可以委派组织管理任务或授予用户对特定功能的访问权限。常见的自定义角色包括：
 
-<table><thead><tr><th width="368.39996337890625">用例</th><th>自定义角色权限</th></tr></thead><tbody><tr><td>负责处理登录问题和受信任设备请求<strong>的 IT 服务台</strong></td><td>管理账户恢复</td></tr><tr><td>负责审查安全事件和合规性的<strong>审计员</strong></td><td>访问事件日志和访问报告</td></tr><tr><td>负责跟踪密码健康状况和管理<a href="../manage-shared-items/collections/assign-users-to-collections.md">基于群组的集合访问权限</a>的<strong>团队经理</strong></td><td>访问报告和管理群组</td></tr></tbody></table>
+<table><thead><tr><th width="368.39996337890625">用例</th><th>自定义角色权限</th></tr></thead><tbody><tr><td>负责处理登录问题和受信任设备请求<strong>的 IT 服务台</strong></td><td>管理账户恢复</td></tr><tr><td>负责审查安全事件和合规性的<strong>审计员</strong></td><td>访问事件日志和访问报告</td></tr><tr><td>负责跟踪密码健康状况和管理<a href="../manage-shared-items/shared-folder/assign-users-to-shared-folder.md">基于群组的集合访问权限</a>的<strong>团队经理</strong></td><td>访问报告和管理群组</td></tr></tbody></table>
 
 {% hint style="info" %}
 如果需要管理订阅信息或更新付款详细信息，请分配**所有者**角色。无法通过自定义角色授予组织计费访问权限。
@@ -79,7 +79,7 @@
 * 创建新的集合
 * 删除任何集合
 * 编辑任何集合
-  * 此权限允许成员更改任何集合的[集合权限](../manage-shared-items/collections/collection-permissions.md)，这可用于向本不应拥有该访问级别的组织成员提供对密码库项目的完全访问权限。
+  * 此权限允许成员更改任何集合的[集合权限](../manage-shared-items/shared-folder/shared-folder-permissions.md)，这可用于向本不应拥有该访问级别的组织成员提供对密码库项目的完全访问权限。
 * 管理群组
 * 管理 SSO
 * 管理[策略](../oversight-visibility/enterprise-policies.md)
@@ -90,7 +90,7 @@
   * 此权限还允许自定义用户管理[受信任的设备请求](../login-with-sso/trusted-devices/approve-a-trusted-device.md)。
 
 {% hint style="info" %}
-~~从 2024 年 03 月 07 日开始，尚未开启~~[~~集合管理~~](../manage-shared-items/collections/collection-settings.md)~~的组织将开始批量迁移到一个更新了的权限结构。如果尚未迁移，您的组织将在接下来的几周内迁移，或者如果您手动打开集合管理。~~
+~~从 2024 年 03 月 07 日开始，尚未开启~~[~~集合管理~~](../manage-shared-items/shared-folder/shared-folder-settings.md)~~的组织将开始批量迁移到一个更新了的权限结构。如果尚未迁移，您的组织将在接下来的几周内迁移，或者如果您手动打开集合管理。~~
 
 ~~在迁移期间，所有**经理**都会被迁移到具有**用户**角色的成员，并自动提供新的「**可以管理**」已分配的集合的权限。他们将保留完全管理这些馆集合的能力，包括分配新成员或群组访问权限的能力。这也将：~~
 

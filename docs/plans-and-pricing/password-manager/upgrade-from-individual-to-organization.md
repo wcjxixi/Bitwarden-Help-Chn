@@ -76,5 +76,5 @@ Bitwarden 提供**在订阅创建后 30 天内**取消高级版订阅的退款�
 现在您已经创建了您的组织。我们建议您：
 
 * [邀请用户加入您的组织](../../admin-console/manage-members/user-management.md)
-* [创建一个集合](../../admin-console/manage-shared-items/collections/about-collections.md#create-a-collection)
+* [创建一个集合](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md#create-a-collection)
 * [共享项目到集合](../../password-manager/organization-members/sharing.md)

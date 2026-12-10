@@ -169,7 +169,7 @@ _（所列版本号为 Bitwarden 服务器的版本号，在此周期中发布�
 
 ### Password Manager
 
-* <i class="fa-star">:star:</i> **桌面端操作栏**：Bitwarden 桌面 App 中添加了新的批量操作栏。使用该操作栏，可以执行诸如[共享项目](password-manager/organization-members/sharing.md)到[集合](admin-console/manage-shared-items/collections/about-collections.md)或[文件夹](password-manager/your-vault/vault-navigation/folders.md)、以及[归档](password-manager/your-vault/vault-items/vault-items.md#archive)密码库项目等操作。
+* <i class="fa-star">:star:</i> **桌面端操作栏**：Bitwarden 桌面 App 中添加了新的批量操作栏。使用该操作栏，可以执行诸如[共享项目](password-manager/organization-members/sharing.md)到[集合](admin-console/manage-shared-items/shared-folder/about-shared-folder.md)或[文件夹](password-manager/your-vault/vault-navigation/folders.md)、以及[归档](password-manager/your-vault/vault-items/vault-items.md#archive)密码库项目等操作。
 * <i class="fa-star">:star:</i> **移动 App 的填充辅助**：激活[填充辅助](password-manager/autofill/more-autofill-options/fill-assist.md)功能，可在 Bitwarden 精选的、已知会经常导致自动填充问题的网站上提高自动填充的准确性。
 * **iOS 现已支持设备列表**：iOS 现已支持[设备列表](password-manager/your-vault/security-tools/manage-devices.md)功能，用于显示您账户曾经登录过的设备。
 * **从 Delinea 导入**：您现在可以从 Delinea 导入 `.csv` 和 `.xml` 文件，以将数据快速传输到 Bitwarden。
@@ -570,7 +570,7 @@ _（所列版本号为 Bitwarden 服务器的版本号，在此周期中发布�
 
 ### Admin Console
 
-* **集合设置更新**：某些集合管理设置已重新命名，现在打开或关闭时将记录更详细的事件。[了解更多](admin-console/manage-shared-items/collections/collection-settings.md)。
+* **集合设置更新**：某些集合管理设置已重新命名，现在打开或关闭时将记录更详细的事件。[了解更多](admin-console/manage-shared-items/shared-folder/shared-folder-settings.md)。
 * **组织 SSH 密钥**：使用 Bitwarden SSH 代理创建的 SSH 密钥现在可以在组织集合中存储和共享。[了解更多](password-manager/developer-tools/ssh/ssh-agent.md)有关 Bitwarden SSH 代理的信息。
 
 ## 2025.8.1
@@ -723,8 +723,8 @@ Bitwarden 客户端即将迎来重要变更！请注意：若长期未更新，�
 ### Admin Console
 
 * **组织赞助的家庭方案**：组织可以直接为员工个人电子邮箱账户（包括非当前组织成员的员工）发放赞助版家庭方案。[了解更多](admin-console/manage-members/sponsored-families/sponsored-families-for-non-members.md)有关赞助版家庭方案的信息。
-* **集合权限调整**：「可以编辑」和「可以编辑，隐藏密码」权限现默认允许用户删除集合项目，除非启用了新增的「限制为具有「管理集合」权限的成员可以删项目」选项。[了解更多](admin-console/manage-shared-items/collections/about-collections.md#collections-permissions)有关集合权限的信息。
-* **新的集合管理设置**：为了增加权限定制，添加了一个新的集合管理设置：「限制为具有「管理集合」权限的成员可以删项目」选项。[了解更多](admin-console/manage-shared-items/collections/collection-settings.md)有关集合管理设置的信息。
+* **集合权限调整**：「可以编辑」和「可以编辑，隐藏密码」权限现默认允许用户删除集合项目，除非启用了新增的「限制为具有「管理集合」权限的成员可以删项目」选项。[了解更多](admin-console/manage-shared-items/shared-folder/about-shared-folder.md#collections-permissions)有关集合权限的信息。
+* **新的集合管理设置**：为了增加权限定制，添加了一个新的集合管理设置：「限制为具有「管理集合」权限的成员可以删项目」选项。[了解更多](admin-console/manage-shared-items/shared-folder/shared-folder-settings.md)有关集合管理设置的信息。
 
 ## 2025.5.0
 
@@ -734,7 +734,7 @@ _（所列版本号为 Bitwarden 服务器的版本号，在此周期中发布�
 
 * **增强的 PIN 要求**：在浏览器扩展中，用于解锁的 PIN 现在必须至少为 4 个字符。这将在未来的版本中逐步更新到其他客户端。
 * **从网页和浏览器导出附件**：在网页 App 和浏览器扩展中，现在可以创建包含文件附件的 `.zip` 导出。这将在未来的版本中逐步添加到其他客户端。[了解更多](password-manager/your-vault/vault-items/file-attachments.md)。
-* **搜索结果中的嵌套集合**：嵌套集合现在包含在搜索结果中，使查找相关项目变得更容易。[了解更多](admin-console/manage-shared-items/collections/about-collections.md)有关集合的信息。
+* **搜索结果中的嵌套集合**：嵌套集合现在包含在搜索结果中，使查找相关项目变得更容易。[了解更多](admin-console/manage-shared-items/shared-folder/about-shared-folder.md)有关集合的信息。
 
 ### Admin Console
 
@@ -956,7 +956,7 @@ _（版本号为 Bitwarden 网页 App 的版本号，本周期发布的其他版
 
 ### Admin Console
 
-* **集合管理设置更新**：限制所有者和管理员创建和删除集合的设置已被分离为两个单独的设置，分别用于每种操作。[了解更多](admin-console/manage-shared-items/collections/collection-settings.md#collection-management-settings)有关集合管理的信息。
+* **集合管理设置更新**：限制所有者和管理员创建和删除集合的设置已被分离为两个单独的设置，分别用于每种操作。[了解更多](admin-console/manage-shared-items/shared-folder/shared-folder-settings.md#collection-management-settings)有关集合管理的信息。
 * **删除集合项目需要「可以管理」权限**：现在删除集合项目需要「可以管理」权限。具有「可以编辑」权限的用户不再具有该权限。[了解更多](admin-console/manage-members/member-roles.md#permissions)有关成员权限的信息。
 
 ## 2024.10.4
@@ -1123,7 +1123,7 @@ _（版本号为 Bitwarden 网页 App 的版本号，本周期发布的其他版
 
 ### 自托管 <a href="#self-hosting" id="self-hosting"></a>
 
-* **支持更多集合管理选项**：自托管 Bitwarden 服务器现在支持**所有者和管理员可以管理所有集合和项目**集合管理选项。[了解更多](admin-console/manage-shared-items/collections/collection-settings.md)。
+* **支持更多集合管理选项**：自托管 Bitwarden 服务器现在支持**所有者和管理员可以管理所有集合和项目**集合管理选项。[了解更多](admin-console/manage-shared-items/shared-folder/shared-folder-settings.md)。
 
 ## 2024.6.1
 
@@ -1131,7 +1131,7 @@ _（版本号为 Bitwarden 网页 App 的版本号，本周期发布的其他版
 
 ### Password Manager
 
-* **集合管理更新**：添加了集合管理选项，允许您决定是否自动向管理员和所有者提供对组织中所有集合及其项目的管理权限。[了解更多](admin-console/manage-shared-items/collections/collection-settings.md)。
+* **集合管理更新**：添加了集合管理选项，允许您决定是否自动向管理员和所有者提供对组织中所有集合及其项目的管理权限。[了解更多](admin-console/manage-shared-items/shared-folder/shared-folder-settings.md)。
 
 ## 2024.6.0
 
@@ -1157,7 +1157,7 @@ _（版本号为 Bitwarden 网页 App 的版本号，本周期发布的其他版
 
 ### Admin Console
 
-* **集合管理更新**：添加了一个集合管理选项，允许您决定是否自动向管理员和所有者提供对组织中所有集合及其中的项目的管理权限。[了解更多](admin-console/manage-shared-items/collections/collection-settings.md)。
+* **集合管理更新**：添加了一个集合管理选项，允许您决定是否自动向管理员和所有者提供对组织中所有集合及其中的项目的管理权限。[了解更多](admin-console/manage-shared-items/shared-folder/shared-folder-settings.md)。
 * **通过 API 配置自定义用户**：现在可以通过公共 API 配置组织成员的自定义角色权限。[了解更多](https://bitwarden.com/help/api/)。
 
 ## 2024.5.0
@@ -1175,10 +1175,10 @@ _（版本号为 Bitwarden 网页 App 的版本号，本周期发布的其他版
 
 ### 自托管 <a href="#self-hosting" id="self-hosting"></a>
 
-* **集合管理和弃用经理角色**：自托管服务器现在可以访问集合管理功能，具有「经理」角色的用户将迁移到具有新的「可以管理」权限的「用户」角色。[了解更多](admin-console/manage-shared-items/collections/collection-settings.md)。
+* **集合管理和弃用经理角色**：自托管服务器现在可以访问集合管理功能，具有「经理」角色的用户将迁移到具有新的「可以管理」权限的「用户」角色。[了解更多](admin-console/manage-shared-items/shared-folder/shared-folder-settings.md)。
 
 {% hint style="info" %}
-如果是自托管，请在云端组织中设置[集合管理设置](admin-console/manage-shared-items/collections/collection-settings.md)，然后[更新自托管服务器的许可证](self-hosting/licensing-on-premise.md#update-organization-license)以将这些设置转移到您的自托管组织。
+如果是自托管，请在云端组织中设置[集合管理设置](admin-console/manage-shared-items/shared-folder/shared-folder-settings.md)，然后[更新自托管服务器的许可证](self-hosting/licensing-on-premise.md#update-organization-license)以将这些设置转移到您的自托管组织。
 {% endhint %}
 
 ## 2024.4.2
@@ -1214,7 +1214,7 @@ _（版本号为 Bitwarden 网页 App 的版本号，本周期发布的其他版
 ## 2024.3.1
 
 {% hint style="success" %}
-[最近迁移到新的权限结构](admin-console/manage-shared-items/collections/collection-settings.md#collection-management-settings)，为您的组织带来了更大的集合管理灵活性，未分配给[集合](admin-console/manage-shared-items/collections/about-collections.md)的密码库项目现在不再显示在您的 Password Manager 的**所有密码库**视图中了。[了解如何访问这些项目](miscellaneous/unassigned-vault-items-moved-to-admin-console.md)。
+[最近迁移到新的权限结构](admin-console/manage-shared-items/shared-folder/shared-folder-settings.md#collection-management-settings)，为您的组织带来了更大的集合管理灵活性，未分配给[集合](admin-console/manage-shared-items/shared-folder/about-shared-folder.md)的密码库项目现在不再显示在您的 Password Manager 的**所有密码库**视图中了。[了解如何访问这些项目](miscellaneous/unassigned-vault-items-moved-to-admin-console.md)。
 {% endhint %}
 
 此次发布包含：
@@ -1226,7 +1226,7 @@ _（版本号为 Bitwarden 网页 App 的版本号，本周期发布的其他版
 
 ### Admin Console
 
-* **批量将项目分配到集合**：从 Admin Console 可以将组织项目批量分配到集合。[了解更多](admin-console/manage-shared-items/collections/about-collections.md#collections-ji-he-storing-passkeys-cun-chu-mi-ma-vault-administration-import-export-autofill-bitward)。
+* **批量将项目分配到集合**：从 Admin Console 可以将组织项目批量分配到集合。[了解更多](admin-console/manage-shared-items/shared-folder/about-shared-folder.md#collections-ji-he-storing-passkeys-cun-chu-mi-ma-vault-administration-import-export-autofill-bitward)。
 
 ## 2024.3.0
 
@@ -1255,7 +1255,7 @@ _（版本号为 Bitwarden 网页 App 的版本号，本周期发布的其他版
 
 ### Admin Console
 
-* **适用于终端用户的集合管理**：组织现在可以选择允许所有用户创建和管理他们自己的集合。此选项位于 **组织信息**界面，现有组织可选择加入，2024.2.2 之后创建的组织可选择退出（参阅[这里](admin-console/manage-shared-items/collections/collection-settings.md)）。
+* **适用于终端用户的集合管理**：组织现在可以选择允许所有用户创建和管理他们自己的集合。此选项位于 **组织信息**界面，现有组织可选择加入，2024.2.2 之后创建的组织可选择退出（参阅[这里](admin-console/manage-shared-items/shared-folder/shared-folder-settings.md)）。
 * **弃用经理角色**：开启集合管理后，具有**经理**角色的组织用户将被迁移到**用户**角色，并获得对其分配的集合进行管理的新权限（参阅[这里](admin-console/manage-members/member-roles.md)）。
 
 ### Secrets Manager

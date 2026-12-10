@@ -38,7 +38,7 @@
 7、还是在自托管的网页密码库中，将数据导入您的[个人密码库](../../password-manager/import-and-export/import-data.md)或[组织密码库](../../admin-console/manage-shared-items/import-organization-items/import-to-organization.md)。
 
 {% hint style="info" %}
-导入数据到组织将自动重新创建[集合](../../admin-console/manage-shared-items/collections/about-collections.md)，并将相关的密码库项目添加到其中。
+导入数据到组织将自动重新创建[集合](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)，并将相关的密码库项目添加到其中。
 {% endhint %}
 
 ### 下一步（仅针对组织）
@@ -72,7 +72,7 @@
 4、还是在云端网页密码库中，将数据导入您的[个人密码库](../../password-manager/import-and-export/import-data.md)或[组织密码库](../../admin-console/manage-shared-items/import-organization-items/import-to-organization.md)。
 
 {% hint style="info" %}
-导入数据到组织将自动重新创建您的[集合](../../admin-console/manage-shared-items/collections/about-collections.md)，并将相关的密码库项目添加到其中。
+导入数据到组织将自动重新创建您的[集合](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)，并将相关的密码库项目添加到其中。
 {% endhint %}
 
 5、手动将[文件附件](../../password-manager/your-vault/vault-items/file-attachments.md)上传到您的个人或组织密码库。

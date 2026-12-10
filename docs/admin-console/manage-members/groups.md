@@ -6,7 +6,7 @@
 
 ## 什么是群组？ <a href="#what-are-groups" id="what-are-groups"></a>
 
-群组将个人成员关联在一起，并提供了一种可扩展的方式来分配特定[集合](../manage-shared-items/collections/about-collections.md)的访问权限和[权限](member-roles.md)。当[入职新用户](user-management.md)时，将他们添加到群组中，他们将自动继承该群组配置的权限。
+群组将个人成员关联在一起，并提供了一种可扩展的方式来分配特定[集合](../manage-shared-items/shared-folder/about-shared-folder.md)的访问权限和[权限](member-roles.md)。当[入职新用户](user-management.md)时，将他们添加到群组中，他们将自动继承该群组配置的权限。
 
 {% hint style="info" %}
 群组适用于[团队版和企业版组织](../organizations-overview.md#types-of-organizations)。
@@ -14,7 +14,7 @@
 
 ### 使用群组 <a href="#using-groups" id="using-groups"></a>
 
-组织可以基于成员群组而不是个人成员来指定对[集合](../manage-shared-items/collections/about-collections.md)的访问权限。群组 - 集合的关联，为共享资源提供了深层次的访问控制和可扩展性。一种常见的群组 - 集合方法是创建**按部门的群组**、**按功能的集合**，例如：
+组织可以基于成员群组而不是个人成员来指定对[集合](../manage-shared-items/shared-folder/about-shared-folder.md)的访问权限。群组 - 集合的关联，为共享资源提供了深层次的访问控制和可扩展性。一种常见的群组 - 集合方法是创建**按部门的群组**、**按功能的集合**，例如：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1WzkMkukq1i1mueOQP81JC/e6ba38466c2612b64b15344040fea1dd/collections-graphic-2.png?w=449&#x26;fm=avif" alt=""><figcaption><p>群组 - 集合的使用</p></figcaption></figure></div>
 
@@ -59,12 +59,12 @@
 3、从群组中添加或移除成员，然后选择**保存**。
 
 {% hint style="info" %}
-如果**所有者和管理员可以管理所有集合和项目**选项被禁用，管理员将无法将自己添加到群组中。不过，他们可以将其他管理员添加到群组。更多信息请参阅[集合管理设置](../manage-shared-items/collections/collection-settings.md)。
+如果**所有者和管理员可以管理所有集合和项目**选项被禁用，管理员将无法将自己添加到群组中。不过，他们可以将其他管理员添加到群组。更多信息请参阅[集合管理设置](../manage-shared-items/shared-folder/shared-folder-settings.md)。
 {% endhint %}
 
 ### 编辑集合分配 <a href="#edit-collections-assignments" id="edit-collections-assignments"></a>
 
-如果您要更改已分配给群组的[集合](../manage-shared-items/collections/about-collections.md)或[权限](member-roles.md)：
+如果您要更改已分配给群组的[集合](../manage-shared-items/shared-folder/about-shared-folder.md)或[权限](member-roles.md)：
 
 1. 在 Admin Console 中，打开**群组**视图。
 2. 对于您想要编辑的群组，使用 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> 选项菜单选择**集合**。

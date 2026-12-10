@@ -51,7 +51,7 @@ SSH 密钥项目支持与其他密码库项目相同的 Bitwarden 功能，包�
 
 ### 组织 SSH 密钥 <a href="#organization-ssh-keys" id="organization-ssh-keys"></a>
 
-SSH 密钥可以创建并存储在组织集合中。具有适当权限的组织成员可以创建、管理和访问组织拥有的 SSH 密钥。解更多有关[集合权限](../../../admin-console/manage-shared-items/collections/collection-permissions.md)的信息。
+SSH 密钥可以创建并存储在组织集合中。具有适当权限的组织成员可以创建、管理和访问组织拥有的 SSH 密钥。解更多有关[集合权限](../../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的信息。
 
 要将新的共享 SSH 密钥添加到组织密码库：
 

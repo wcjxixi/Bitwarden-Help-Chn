@@ -69,7 +69,7 @@ Bitwarden 组织使用的某些功能未通过上述文章中记录的标准安�
 
 ### 建立群组和集合 <a href="#build-groups-and-collections" id="build-groups-and-collections"></a>
 
-您的密码库中有了项目后，就可以设置集合和群组以确保合适的用户具有对合适的凭据的访问权限。每个组织的情况都不尽相同，但这里有一些提示可以帮助您开始使用[集合入门](../../admin-console/manage-shared-items/collections/about-collections.md#using-collections)和[群组入门](../../admin-console/manage-members/groups.md#using-groups)。
+您的密码库中有了项目后，就可以设置集合和群组以确保合适的用户具有对合适的凭据的访问权限。每个组织的情况都不尽相同，但这里有一些提示可以帮助您开始使用[集合入门](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md#using-collections)和[群组入门](../../admin-console/manage-members/groups.md#using-groups)。
 
 ### 邀请您的团队 <a href="#invite-your-team" id="invite-your-team"></a>
 

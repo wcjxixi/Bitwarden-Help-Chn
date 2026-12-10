@@ -121,7 +121,7 @@ URI（URL 或移动 App 标识符）验证用于自动填充的页面：
 
 附加的事件日志记录和更清晰的命名，使您可以更轻松地了解设置如何影响组织。此外，新选项允许所有者选择是否允许具有「管理集合」权限的成员从组织保管库中彻底删除项目。
 
-了解更多：[集合设置](../manage-shared-items/collections/collection-settings.md)
+了解更多：[集合设置](../manage-shared-items/shared-folder/shared-folder-settings.md)
 
 ### 新增企业策略 <a href="#new-enterprise-policies" id="new-enterprise-policies"></a>
 

@@ -16,7 +16,7 @@
 
 * 「**我的项目**」中的项目归组织拥有。这些项目除该成员外，任何人无法直接访问，但会记录[事件日志](../../admin-console/oversight-visibility/event-logging/event-logs.md)和组织[健康报告](../your-vault/security-tools/vault-health-reports.md)。
 * 成员不能在[将项目分配到集合](sharing.md)之前，与其它成员共享「**我的项目**」中的项目。
-* 通过[集合](../../admin-console/manage-shared-items/collections/about-collections.md)共享给成员的项目无法移动或添加到「**我的项目**」。
+* 通过[集合](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)共享给成员的项目无法移动或添加到「**我的项目**」。
 * 当成员账户从组织中被[移除](../../admin-console/manage-members/revoke-remove/permanently-remove-access.md)或[删除](../../admin-console/manage-members/revoke-remove/delete-member-accounts.md)后，「**我的项目**」中的项目将转移给组织管理员。
 
 ## 定位「我的项目」 <a href="#locating-my-items" id="locating-my-items"></a>

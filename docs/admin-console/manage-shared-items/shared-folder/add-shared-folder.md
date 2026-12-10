@@ -1,10 +1,10 @@
-# 创建集合
+# =添加共享文件夹
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/create-collections/)
 {% endhint %}
 
-从 Password Manager 网页 App 或 Admin Console 创建集合。您是否可以创建集合取决于您的角色以及组织的[集合管理设置](collection-settings.md)。
+从 Password Manager 网页 App 或 Admin Console 创建集合。您是否可以创建集合取决于您的角色以及组织的[集合管理设置](shared-folder-settings.md)。
 
 要创建集合：
 
@@ -20,7 +20,7 @@
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7EXnVptHEKQkSfKY1FsOmI/7ffee8ed6f5712cc9fa4419c4eb88b11/Nested_collections_in_filter_column.png?w=250&#x26;fm=avif" alt=""><figcaption><p>筛选器列中的嵌套集合</p></figcaption></figure></div>
 
-3、在**访问权限**选项卡中，[为现有的成员或群组分配访问权限](assign-users-to-collections.md)。对于每个选择，分配适当的[权限](collection-permissions.md)级别。作为集合的创建者，您将拥有**管理集合**权限。
+3、在**访问权限**选项卡中，[为现有的成员或群组分配访问权限](assign-users-to-shared-folder.md)。对于每个选择，分配适当的[权限](shared-folder-permissions.md)级别。作为集合的创建者，您将拥有**管理集合**权限。
 
 4、选择**保存**以完成集合的创建。
 
@@ -36,8 +36,8 @@
 
 ## 下一步 <a href="#next-steps" id="next-steps"></a>
 
-* [进一步了解集合](about-collections.md)。
+* [进一步了解集合](about-shared-folder.md)。
 * [与组织成员共享项目](../../../password-manager/organization-members/sharing.md)。
-* [将群组和成员分配到集合](assign-users-to-collections.md)。
-* [配置集合权限](collection-permissions.md)。
-* [配置集合管理设置](collection-settings.md)。
+* [将群组和成员分配到集合](assign-users-to-shared-folder.md)。
+* [配置集合权限](shared-folder-permissions.md)。
+* [配置集合管理设置](shared-folder-settings.md)。

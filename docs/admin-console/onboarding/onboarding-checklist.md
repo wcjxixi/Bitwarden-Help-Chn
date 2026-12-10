@@ -69,7 +69,7 @@
 
 **支持链接：**
 
-* [理解集合](../manage-shared-items/collections/about-collections.md)
+* [理解集合](../manage-shared-items/shared-folder/about-shared-folder.md)
 * [集合访问权限管理](../more/teams-and-enterprise-migration-guide.md#step-5-configure-access-to-collections-and-items)
 
 ## 密码管理之外的特性 <a href="#features-beyond-password-management" id="features-beyond-password-management"></a>

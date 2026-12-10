@@ -264,7 +264,7 @@ Bitwarden 浏览器扩展提供了多种[自动填充](../../autofill/autofill-f
 
 ### 克隆 <a href="#clone" id="clone"></a>
 
-您可以克隆您拥有所有权的任何项目来创建重复项目。如果项目归组织所有，则只能由对项目的集合具有[**可以管理**](../../../admin-console/manage-shared-items/collections/collection-settings.md#list-of-settings)访问权限的成员进行克隆，并且只能通过网页 App 完成：
+您可以克隆您拥有所有权的任何项目来创建重复项目。如果项目归组织所有，则只能由对项目的集合具有[**可以管理**](../../../admin-console/manage-shared-items/shared-folder/shared-folder-settings.md#list-of-settings)访问权限的成员进行克隆，并且只能通过网页 App 完成：
 
 {% tabs %}
 {% tab title="网页 App" %}

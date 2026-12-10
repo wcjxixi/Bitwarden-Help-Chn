@@ -135,7 +135,7 @@ Bitwarden 使团队和组织能够以一种可扩展的方式轻松、安全地�
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6urMdzaW8jsmnGIXB4L1o2/681eccdc161cae3d944c4b2a658e814b/bw-import.png?w=701&#x26;fm=avif" alt=""><figcaption><p>迁移导入示例</p></figcaption></figure></div>
 
-集合既可以与群组共享，也可以与个人用户共享。限制可访问集合的个人用户数量将提高管理员的管理效率。[此处了解更多](../manage-shared-items/collections/about-collections.md)。
+集合既可以与群组共享，也可以与个人用户共享。限制可访问集合的个人用户数量将提高管理员的管理效率。[此处了解更多](../manage-shared-items/shared-folder/about-shared-folder.md)。
 
 ### 群组 <a href="#groups" id="groups"></a>
 

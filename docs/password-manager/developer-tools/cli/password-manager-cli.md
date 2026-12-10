@@ -540,7 +540,7 @@ bw receive --password passwordforaccess https://vault.bitwarden.com/#/send/yawoi
 
 ### 组织 ID <a href="#organization-ids" id="organization-ids"></a>
 
-从 CLI 访问组织经常需要知道组织的 ID 以及单个[成员](../../../admin-console/manage-members/user-management.md)的 ID 和[集合](../../../admin-console/manage-shared-items/collections/about-collections.md)的 ID。
+从 CLI 访问组织经常需要知道组织的 ID 以及单个[成员](../../../admin-console/manage-members/user-management.md)的 ID 和[集合](../../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)的 ID。
 
 使用 `bw list` 命令从 CLI 直接检索这些信息，例如：
 

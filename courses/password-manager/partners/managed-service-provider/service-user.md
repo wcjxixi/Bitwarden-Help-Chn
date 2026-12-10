@@ -37,7 +37,7 @@
 
 <summary>入职客户</summary>
 
-作为一名提供商管理员​​，您可以代表客户全面管理客户组织的各个方面，包括设置[集合](../../../../docs/admin-console/manage-shared-items/collections/about-collections.md)和[群组](../../../../docs/admin-console/manage-members/groups.md)结构、[导入数据](../../../../docs/admin-console/manage-shared-items/import-organization-items/import-to-organization.md)以及设置[策略](../../../../docs/admin-console/oversight-visibility/enterprise-policies.md)和 [SSO](../../../../docs/admin-console/login-with-sso/about-sso.md)。了解如何迈出配置[成功客户组织](../../../../docs/provider-portal/start-a-client-organization.md#initial-setup-procedure)的第一步。
+作为一名提供商管理员​​，您可以代表客户全面管理客户组织的各个方面，包括设置[集合](../../../../docs/admin-console/manage-shared-items/shared-folder/about-shared-folder.md)和[群组](../../../../docs/admin-console/manage-members/groups.md)结构、[导入数据](../../../../docs/admin-console/manage-shared-items/import-organization-items/import-to-organization.md)以及设置[策略](../../../../docs/admin-console/oversight-visibility/enterprise-policies.md)和 [SSO](../../../../docs/admin-console/login-with-sso/about-sso.md)。了解如何迈出配置[成功客户组织](../../../../docs/provider-portal/start-a-client-organization.md#initial-setup-procedure)的第一步。
 
 </details>
 

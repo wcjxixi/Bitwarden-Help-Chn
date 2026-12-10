@@ -14,13 +14,13 @@ Bitwarden 提供了两种共享密码库项目的方式：将其添加到组织�
 使用集合共享要求[组织](../../admin-console/organizations-overview.md)成员资格。使用 Bitwarden，共享项目意味着两件事：
 
 * 将项目添加到一个[组织](../../admin-console/organizations-overview.md)。这将把项目的所有权转移给与您共享项目的组织。
-* 将项目添加到一个或多个[集合](../../admin-console/manage-shared-items/collections/about-collections.md)。这些集合的**访问权限**设置决定了谁可以访问它。
+* 将项目添加到一个或多个[集合](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)。这些集合的**访问权限**设置决定了谁可以访问它。
 
 使用集合共享要求组织成员资格。
 
 ### 共享新项目 <a href="#share-new-items" id="share-new-items"></a>
 
-无论是向组织**添加项目**，还是向组织**导入项目**，您都可以从一开始就指定共享对象。您可以将项目添加或导入到任何拥有合适[权限](../../admin-console/manage-shared-items/collections/collection-permissions.md)的集合中：
+无论是向组织**添加项目**，还是向组织**导入项目**，您都可以从一开始就指定共享对象。您可以将项目添加或导入到任何拥有合适[权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的集合中：
 
 {% tabs %}
 {% tab title="添加项目" %}
@@ -39,7 +39,7 @@ Bitwarden 提供了两种共享密码库项目的方式：将其添加到组织�
 4、填写项目的其他相关信息，然后选择**保存**完成共享。
 
 {% hint style="info" %}
-**提醒**：共享某个项目涉及将其所有权交给组织。管理团队应妥善管理[集合的权限](../../admin-console/manage-shared-items/collections/collection-permissions.md)，因为拥有正确权限级别的成员有能力更改或删除已共享的项目。您可以通过项目名称旁边的徽标来判断该项目是否为共享项目：
+**提醒**：共享某个项目涉及将其所有权交给组织。管理团队应妥善管理[集合的权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)，因为拥有正确权限级别的成员有能力更改或删除已共享的项目。您可以通过项目名称旁边的徽标来判断该项目是否为共享项目：
 
 <img src="https://bitwarden.com/assets/6tnBV4hUxUNtWvGNAp8eua/215f54e0a26f5a1b2d41e18119fdcd71/2024-12-02_15-31-38.png?w=604&#x26;fm=avif&#x26;q=80" alt="" data-size="original">
 {% endhint %}
@@ -63,7 +63,7 @@ Bitwarden 提供了两种共享密码库项目的方式：将其添加到组织�
 5、选择**导入数据**以完成共享。
 
 {% hint style="info" %}
-**提醒**：共享某个项目涉及将其所有权交给组织。管理团队应妥善管理[集合的权限](../../admin-console/manage-shared-items/collections/collection-permissions.md)，因为拥有正确权限级别的成员有能力更改或删除已共享的项目。您可以通过项目名称旁边的徽标来判断该项目是否为共享项目：
+**提醒**：共享某个项目涉及将其所有权交给组织。管理团队应妥善管理[集合的权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)，因为拥有正确权限级别的成员有能力更改或删除已共享的项目。您可以通过项目名称旁边的徽标来判断该项目是否为共享项目：
 
 <img src="https://bitwarden.com/assets/6tnBV4hUxUNtWvGNAp8eua/215f54e0a26f5a1b2d41e18119fdcd71/2024-12-02_15-31-38.png?w=604&#x26;fm=avif&#x26;q=80" alt="" data-size="original">
 {% endhint %}
@@ -72,7 +72,7 @@ Bitwarden 提供了两种共享密码库项目的方式：将其添加到组织�
 
 ### 共享现有项目 <a href="#share-existing-items" id="share-existing-items"></a>
 
-您可能会发现，您当前拥有的项目需要与您组织中的其他成员共享。您可以在任何 Bitwarden App 中，与任何拥有合适[权限](../../admin-console/manage-shared-items/collections/collection-permissions.md)的集合共享项目：
+您可能会发现，您当前拥有的项目需要与您组织中的其他成员共享。您可以在任何 Bitwarden App 中，与任何拥有合适[权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的集合共享项目：
 
 {% tabs %}
 {% tab title="网页 App" %}
@@ -190,14 +190,14 @@ bw move <itemid> <organizationid> [encodedJson]
 ### 项目共享后 <a href="#after-items-are-shared" id="after-items-are-shared"></a>
 
 {% hint style="info" %}
-**提醒**：共享某个项目涉及将其所有权交给组织。管理团队应妥善管理[集合的权限](../../admin-console/manage-shared-items/collections/collection-permissions.md)，因为拥有正确权限级别的成员有能力更改或删除已共享的项目。您可以通过项目名称旁边的徽标来判断该项目是否为共享项目：
+**提醒**：共享某个项目涉及将其所有权交给组织。管理团队应妥善管理[集合的权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)，因为拥有正确权限级别的成员有能力更改或删除已共享的项目。您可以通过项目名称旁边的徽标来判断该项目是否为共享项目：
 
 <img src="https://bitwarden.com/assets/6tnBV4hUxUNtWvGNAp8eua/215f54e0a26f5a1b2d41e18119fdcd71/2024-12-02_15-31-38.png?w=604&#x26;fm=avif" alt="" data-size="original">
 {% endhint %}
 
 ### 收回共享项目的所有权 <a href="#reclaimed-shared-item-ownership" id="reclaimed-shared-item-ownership"></a>
 
-拥有项目所存储的集合的[管理集合权限](../../admin-console/manage-shared-items/collections/collection-permissions.md)的用户可以选择停止与组织共享项目：
+拥有项目所存储的集合的[管理集合权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的用户可以选择停止与组织共享项目：
 
 1. 使用项目的 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> 选项菜单然后选择**克隆**，以克隆该项目。
 2. 在**添加项目**面板上，使用**所有者**下拉菜单选择您的账户电子邮箱。这将确保项目被克隆到非共享上下文中。

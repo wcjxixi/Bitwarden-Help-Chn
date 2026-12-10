@@ -6,7 +6,7 @@
 
 文件夹是用于通过将登录、支付卡、身份和安全笔记集中在一起来组织您的个人密码库的结构。使用文件夹可以方便您查找密码库项目，并且在 Bitwarden App 中，文件夹会按字母顺序排列。
 
-任何密码库项目都可以添加到文件夹中，包括[组织已与您共享的项目](../../organization-members/sharing.md)。如果您通过组织共享项目，请务必注意，文件夹仅为您个人组织密码库项目；其他组织成员可以设置不同的文件夹布局。详细了解[文件夹与集合有何不同](../../../admin-console/manage-shared-items/collections/about-collections.md)。
+任何密码库项目都可以添加到文件夹中，包括[组织已与您共享的项目](../../organization-members/sharing.md)。如果您通过组织共享项目，请务必注意，文件夹仅为您个人组织密码库项目；其他组织成员可以设置不同的文件夹布局。详细了解[文件夹与集合有何不同](../../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)。
 
 {% hint style="success" icon="lightbulb" %}
 当从筛选器菜单中选择**所有密码库**时，添加到某个文件夹的项目仍会出现在您的密码库中，删除文件夹并**不会**删除该文件夹中的项目。删除文件夹是永久性的，删除后，文件夹将无法恢复。

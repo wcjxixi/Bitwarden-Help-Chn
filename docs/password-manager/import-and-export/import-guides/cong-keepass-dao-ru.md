@@ -51,10 +51,10 @@
 当您将 KeePass 数据导入到「我的密码库」时，您已设置的任何 KeePass 群组都将迁移为 Bitwarden [文件夹](../../your-vault/vault-navigation/folders.md)。如果您在导入文件时还选择了**文件夹**，则导入的文件夹将被嵌套在您选择的文件夹内。
 {% endhint %}
 
-* 要将数据保存到某个组织密码库中，请选择组织的名称。（可选）选择一个[集合](../../../admin-console/manage-shared-items/collections/create-collections.md)来组织导入的项目并与其他成员共享。（您只能选择您具有[**管理集合**](../../../admin-console/manage-shared-items/collections/collection-permissions.md#permissions)权限的集合。）
+* 要将数据保存到某个组织密码库中，请选择组织的名称。（可选）选择一个[集合](../../../admin-console/manage-shared-items/shared-folder/add-shared-folder.md)来组织导入的项目并与其他成员共享。（您只能选择您具有[**管理集合**](../../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md#permissions)权限的集合。）
 
 {% hint style="info" %}
-当您将 KeePass 数据导入到组织密码库时，您已设置的任何 KeePass 群组都将迁移为 Bitwarden [集合](../../../admin-console/manage-shared-items/collections/about-collections.md)，并嵌套在您选择的导入目标集合中。
+当您将 KeePass 数据导入到组织密码库时，您已设置的任何 KeePass 群组都将迁移为 Bitwarden [集合](../../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)，并嵌套在您选择的导入目标集合中。
 {% endhint %}
 
 3、从**文件格式**下拉菜单中选择 **KeePass (kdbx)**。
@@ -96,10 +96,10 @@
 当您将 KeePass 数据导入到「我的密码库」时，您已设置的任何 KeePass 群组都将迁移为 Bitwarden [文件夹](../../your-vault/vault-navigation/folders.md)。如果您在导入文件时还选择了**文件夹**，则导入的文件夹将被嵌套在您选择的文件夹内。
 {% endhint %}
 
-* 要将数据保存到某个组织密码库中，请选择组织的名称。（可选）选择一个[集合](../../../admin-console/manage-shared-items/collections/create-collections.md)来组织导入的项目并与其他成员共享。（您只能选择您具有[**管理集合**](../../../admin-console/manage-shared-items/collections/collection-permissions.md#permissions)权限的集合。）
+* 要将数据保存到某个组织密码库中，请选择组织的名称。（可选）选择一个[集合](../../../admin-console/manage-shared-items/shared-folder/add-shared-folder.md)来组织导入的项目并与其他成员共享。（您只能选择您具有[**管理集合**](../../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md#permissions)权限的集合。）
 
 {% hint style="info" %}
-当您将 KeePass 数据导入到组织密码库时，您已设置的任何 KeePass 群组都将迁移为 Bitwarden [集合](../../../admin-console/manage-shared-items/collections/about-collections.md)，并嵌套在您选择的导入目标集合中。
+当您将 KeePass 数据导入到组织密码库时，您已设置的任何 KeePass 群组都将迁移为 Bitwarden [集合](../../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)，并嵌套在您选择的导入目标集合中。
 {% endhint %}
 
 3、从**文件格式**下拉菜单中选择 **KeePass (csv)** 或 **KeePass (xml)**。

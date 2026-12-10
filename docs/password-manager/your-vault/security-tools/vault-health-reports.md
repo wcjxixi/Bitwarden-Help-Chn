@@ -93,7 +93,7 @@
 
 * 基本账户详细信息，包括其**名称**以及是否启用了**两步登录**或**账户恢复**
 * 他们的**群组**分配情况
-* 他们可以访问哪些**集合**以及拥有的[**集合权限**](../../../admin-console/manage-shared-items/collections/collection-permissions.md)级别
+* 他们可以访问哪些**集合**以及拥有的[**集合权限**](../../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)级别
 * 成员可以访问的**总计项目**数量
 
 {% hint style="success" icon="lightbulb" %}
