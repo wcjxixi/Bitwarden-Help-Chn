@@ -47,7 +47,7 @@
 
 ### 支持的 App <a href="#supported-apps" id="supported-apps"></a>
 
-Windows、macOS 和 Linux 系统均支持同步解锁：
+Windows、macOS 和 Linux 上支持同步解锁：
 
 | 浏览器     | 与桌面 App 同步 | 与网页 App 同步 |
 | ------- | ---------- | ---------- |
@@ -59,7 +59,6 @@ Windows、macOS 和 Linux 系统均支持同步解锁：
 以下平台目前不受支持：
 
 * Linux 上以 Snap 格式安装的浏览器
-* 从 Microsoft Store 安装的桌面 App
 * Safari
 * Bitwarden CLI
 * 移动 App
