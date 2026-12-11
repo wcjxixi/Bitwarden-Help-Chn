@@ -46,7 +46,7 @@
 ## 导出个人密码库 <a href="#export-a-personal-vault" id="export-a-personal-vault"></a>
 
 {% hint style="info" %}
-个人密码库导出不包括组织拥有的数据。只有管理员、所有者和某些自定义角色可以通过网页 App 或命令行工具[导出组织项目](../../admin-console/manage-shared-items/export-organization-items/export-organization-items.md)。但是，具有**管理集合**[权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的成员可以导出他们可以访问的集合中的数据。
+个人密码库导出不包括组织拥有的数据。只有管理员、所有者和某些自定义角色可以通过网页 App 或命令行工具[导出组织项目](../../admin-console/manage-shared-items/export-organization-items/export-shared-vaults.md)。但是，具有**管理集合**[权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的成员可以导出他们可以访问的集合中的数据。
 {% endhint %}
 
 {% tabs %}

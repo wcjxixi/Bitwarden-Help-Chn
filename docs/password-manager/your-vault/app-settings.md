@@ -72,7 +72,7 @@
 
 * **文件夹**：添加或编辑[文件夹](vault-navigation/folders.md)。
 * **导入项目**：将数据[导入您的密码库](../import-and-export/import-data.md)或[导入组织](../../admin-console/manage-shared-items/import-organization-items/import-to-organization.md)。
-* **导出密码库**：[从您的密码库导出](../import-and-export/export-vault-data.md)或[从您的组织中导出](../../admin-console/manage-shared-items/export-organization-items/export-organization-items.md)数据。
+* **导出密码库**：[从您的密码库导出](../import-and-export/export-vault-data.md)或[从您的组织中导出](../../admin-console/manage-shared-items/export-organization-items/export-shared-vaults.md)数据。
 * **回收站**：查看[最近删除](vault-items/vault-items.md#delete)的项目。
 * **立即同步**：手动触发[密码库同步](syncing-your-vault.md)。
 
@@ -152,7 +152,7 @@
 <summary><strong>密码库</strong></summary>
 
 * **文件夹**：添加或编辑[文件夹](vault-navigation/folders.md)。
-* **导出密码库**：[从您的密码库导出](../import-and-export/export-vault-data.md)或[从您的组织中导出](../../admin-console/manage-shared-items/export-organization-items/export-organization-items.md)数据。
+* **导出密码库**：[从您的密码库导出](../import-and-export/export-vault-data.md)或[从您的组织中导出](../../admin-console/manage-shared-items/export-organization-items/export-shared-vaults.md)数据。
 * **导入项目**：打开网页 App 将数据[导入您的密码库](../import-and-export/import-data.md)或[导入组织](../../admin-console/manage-shared-items/import-organization-items/import-to-organization.md)。
 
 </details>

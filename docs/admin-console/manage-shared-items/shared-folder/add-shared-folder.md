@@ -8,7 +8,7 @@
 
 要创建共享文件夹：
 
-1、登录到 Bitwarden 网页 App，选择 <i class="fa-plus">:plus:</i>**新增**按钮，然后从下拉菜单选择**共享文件夹**：
+1、登录到 Bitwarden 网页 App，选择 <i class="fa-plus">:plus:</i>**添加**按钮，然后从下拉菜单选择**共享文件夹**：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3rq5lVSQlvNT9gu2M2bCbk/259ead107d2318e22cb2d767d0683200/2026-10-05_15-37-37.png?w=1290&#x26;fm=avif" alt=""><figcaption><p>添加共享文件夹</p></figcaption></figure></div>
 
@@ -36,8 +36,8 @@
 
 ## 下一步 <a href="#next-steps" id="next-steps"></a>
 
-* [进一步了解集合](about-shared-folder.md)。
-* [与组织成员共享项目](../../../password-manager/organization-members/sharing.md)。
-* [将群组和成员分配到集合](assign-users-to-shared-folder.md)。
-* [配置集合权限](shared-folder-permissions.md)。
-* [配置集合管理设置](shared-folder-settings.md)。
+* [了解共享文件夹的基本工作原理](about-shared-folder.md)。
+* [通过新的共享文件夹与成员共享项目](../../../password-manager/organization-members/sharing.md)。
+* [为群组和成员分配对新的共享文件夹的访问权限](assign-users-to-shared-folder.md)。
+* [配置您的群组和成员对共享文件夹的权限](shared-folder-permissions.md)。
+* [配置组织的共享文件夹设置](shared-folder-settings.md)。

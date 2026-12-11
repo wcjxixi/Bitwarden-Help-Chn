@@ -1,7 +1,7 @@
-# 导出组织项目
+# =导出共享密码库
 
 {% hint style="success" %}
-对应的[官方文档地址](https://bitwarden.com/help/encrypted-export/)
+对应的[官方文档地址](https://bitwarden.com/help/export-shared-vaults/)
 {% endhint %}
 
 对于组织而言，导出数据并存储在安全位置是确保备份访问的一种好方法。组织可以从网页 App 和 CLI 导出数据。在导出前，密码库数据在导出前会在客户端本地解密，这意味着在创建导出时，不会在互联网上传输未加密的数据。导出组织数据有两种方式：

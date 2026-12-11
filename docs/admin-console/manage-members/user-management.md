@@ -236,5 +236,5 @@ https://vault.bitwarden.com/#/join/{inviteLinkCode}?key={inviteKey}
 删除账户或组织是**永久性的，无法撤销或恢复，并将删除所有相关的密码库数据**。在执行账户或组织删除之前，您可能需要先导出数据：
 
 * [导出个人密码库数据](../../password-manager/import-and-export/export-vault-data.md)
-* [导出组织密码库数据](../manage-shared-items/export-organization-items/export-organization-items.md)
+* [导出组织密码库数据](../manage-shared-items/export-organization-items/export-shared-vaults.md)
 {% endhint %}
