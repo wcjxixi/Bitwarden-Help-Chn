@@ -18,6 +18,12 @@ App
 
 ## 获取特权项目访问权限 <a href="#get-access-to-a-privileged-item" id="get-access-to-a-privileged-item"></a>
 
+### 1、请求访问权限 <a href="#id-1-request-access" id="id-1-request-access"></a>
+
+### 2、批准访问权限 <a href="#id-2-approve-access" id="id-2-approve-access"></a>
+
+### 3、发起访问 <a href="#id-3-start-access" id="id-3-start-access"></a>
+
 ## 管理活动访问会话 <a href="#manage-an-active-access-session" id="manage-an-active-access-session"></a>
 
 ### 延期访问权限 <a href="#extend-access" id="extend-access"></a>
