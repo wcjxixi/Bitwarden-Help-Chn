@@ -19,18 +19,18 @@ Bitwarden 的数据区域是相互独立的，您的账户或组织仅存在于�
 
 {% tabs %}
 {% tab title="网页 App" %}
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/30W3B0aJy0dzO0pKTaBr7h/ed4fa669856dc3b13dbd80a1e0b237b5/2024-12-04_10-09-00.png" alt=""><figcaption><p>网页 App 上的区域选择器</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/30W3B0aJy0dzO0pKTaBr7h/c69941715cb8b65d9d63b055e4e158fb/Region_selector_on_web.png?w=1200&#x26;fm=avif" alt=""><figcaption><p>网页 App 上的区域选择器</p></figcaption></figure></div>
 {% endtab %}
 
 {% tab title="浏览器扩展" %}
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/4Kas8J6TjKZWMdaTo7pZMX/7d33be1c411bcf7eaf0816842beb824b/2025-02-18_14-09-00.png" alt=""><figcaption><p>浏览器扩展上的区域选择器</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/4Kas8J6TjKZWMdaTo7pZMX/a1facc917b55255fdb2720199a4a3f3e/Region_selector_on_browser_extensions.png?w=482&#x26;fm=avif" alt=""><figcaption><p>浏览器扩展上的区域选择器</p></figcaption></figure></div>
 {% endtab %}
 
 {% tab title="移动 App" %}
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/753jtQ6dg9u6Rln2A7TF4R/01b3d12d193d8f00432b925c29999d91/2025-02-18_14-18-33.png" alt=""><figcaption><p>移动 App 上的区域选择器</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/753jtQ6dg9u6Rln2A7TF4R/01b3d12d193d8f00432b925c29999d91/2025-02-18_14-18-33.png" alt=""><figcaption><p>移动 App 上的区域选择器</p></figcaption></figure></div>
 {% endtab %}
 
 {% tab title="桌面 App" %}
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3FlU02971dqGGkp86WJJc5/e5c40a136a11ee48c5e74a068bda2405/2026-04-23_09-17-05.png?w=958&#x26;fm=avif" alt=""><figcaption><p>桌面 App 上的区域选择器</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3FlU02971dqGGkp86WJJc5/ebb0f04d87ae562aacbbac32e8652288/Region_selector_desktop.png?w=950&#x26;fm=avif" alt=""><figcaption><p>桌面 App 上的区域选择器</p></figcaption></figure></div>
 {% endtab %}
 {% endtabs %}

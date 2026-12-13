@@ -42,7 +42,7 @@ _（所列版本号为 Bitwarden 服务器的版本号，在此周期中发布�
 ### Password Manager
 
 * <i class="fa-star">:star:</i> **App 间解锁同步**：在同一设备上运行时，Bitwarden 网页 App、浏览器扩展和桌面 App 现在可以[同步其锁定与解锁状态](account/log-in-and-unlock/more-log-in-unlock-methods/synchronized-unlock.md)。
-* <i class="fa-star">:star:</i> **支持基本验证自动填充**：浏览器扩展现在支持基本验提示自动填充。此功能必须[逐个项目启用](password-manager/autofill/more-autofill-options/basic-auth-prompts.md)。
+* <i class="fa-star">:star:</i> **支持基本身份验证自动填充**：浏览器扩展现在支持基本身份验证提示自动填充。此功能必须[逐个项目启用](password-manager/autofill/more-autofill-options/basic-auth-prompts.md)。
 * **DuckDuckGo 浏览器扩展**：Bitwarden 浏览器扩展现在支持 Windows 和 macOS 版 DuckDuckGo 浏览器。其取代了 macOS 上的桌面 App 集成，因此**允许 DuckDuckGo 浏览器集成**这一设置已被移除。从 <a href="https://duckduckgo.com/duckduckgo-help-pages/passwords-autofill/adding-third-party-extensions" target="_blank">DuckDuckGo</a>了解更多，或开始使用[浏览器扩展](password-manager/getting-started/getting-started-browserext.md)。
 * **1Password 直接导入支持 SSO**：[1Password 的直接导入器选项](password-manager/import-and-export/import-guides/import-data-from-1password.md)现在支持在桌面 App 和浏览器扩展上使用 SSO 进行身份验证。
 

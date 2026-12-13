@@ -134,7 +134,7 @@
 {% endtab %}
 {% endtabs %}
 
-### 同步解锁时的会话超时 <a href="#session-timeout-with-synchronized-unlock" id="session-timeout-with-synchronized-unlock"></a>
+### 同步解锁的会话超时 <a href="#session-timeout-with-synchronized-unlock" id="session-timeout-with-synchronized-unlock"></a>
 
 如果开启了[同步解锁](more-log-in-unlock-methods/synchronized-unlock.md)，则一个 App 的会话超时将应用于所有已连接的 App，其他 App 中的超时设置将不可用：
 

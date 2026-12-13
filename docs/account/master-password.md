@@ -30,7 +30,7 @@
 
 2、选择**主密码**选项卡：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2Svv0PwlH9i7SSK73dlv9A/e451afb190346e492110a7bf1bd3a518/Master_password_settings.png?w=1200&#x26;fm=avif" alt=""><figcaption><p>在网页 App 上更改主密码</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2Svv0PwlH9i7SSK73dlv9A/75702ba4cc9902baa61c0914167c28de/2026-11-11_16-04-24.png?w=1131&#x26;fm=avif" alt=""><figcaption><p>在网页 App 上更改主密码</p></figcaption></figure></div>
 
 3、输入您的**当前主密码**。
 
@@ -56,7 +56,7 @@
 
 2、滚动到**其他选项**部分，然后选择**更改主密码**：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/13NQDBUne0d99ssQlhxnTy/5320be0c494c351f808db48db48105ba/2026-04-21_09-58-31.png?w=800&#x26;fm=avif" alt=""><figcaption><p>在浏览器扩展上更改主密码</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/13NQDBUne0d99ssQlhxnTy/0af6f17d2b941f3c89b9a9564057fff1/Change_master_password_on_browser_extension.png?w=958&#x26;fm=avif" alt=""><figcaption><p>在浏览器扩展上更改主密码</p></figcaption></figure></div>
 
 3、输入您的**当前主密码**。
 
@@ -76,7 +76,7 @@
 
 1、从菜单栏中选择**账户** → **更改主密码**：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5X1HjOgjvRg0ewMD30zYaY/4d9dfb5f92429b3b42d5111e0b759ca5/2026-04-21_09-00-24.png?w=800&#x26;fm=avif" alt=""><figcaption><p>在桌面 App 上更改主密码</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5X1HjOgjvRg0ewMD30zYaY/9da21937add1f55272380feaec2a51b2/Change_master_password_on_desktop.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>在桌面 App 上更改主密码</p></figcaption></figure></div>
 
 2、输入您的**当前主密码**。
 
