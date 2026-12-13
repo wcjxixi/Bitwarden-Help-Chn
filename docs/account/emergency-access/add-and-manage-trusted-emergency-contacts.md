@@ -56,7 +56,7 @@
 
 1、在 Bitwarden 网页 App 中，转到**设置** → **紧急访问**。
 
-2、当受邀请的用户显示 `需要确认` 状态时，选择 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i>**菜单图标**。
+2、当受邀请的用户显示 `需要确认` 状态时，选择 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> **菜单图标**。
 
 3、从下拉菜单中选择**确认**：
 

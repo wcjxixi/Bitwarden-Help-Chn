@@ -16,11 +16,11 @@
 
 1、在 Bitwarden 网页 App 中，转到**设置** → **紧急访问**。
 
-2、在**被指定为紧急联系人**部分，选择您要访问的账户旁边的 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i>**菜单图标**：
+2、在**被指定为紧急联系人**部分，选择您要访问的账户旁边的 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> **菜单图标**：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6x38VldDaEOAqpuCQ4htRJ/7946735436fd16b660aad5d7969dba8d/2025-12-31_09-54-39.png?w=966&#x26;fm=avif" alt=""><figcaption><p>请求紧急访问</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6x38VldDaEOAqpuCQ4htRJ/706145a525b26f8c325b13e15894b11d/2026-10-22_13-30-50.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>请求紧急访问</p></figcaption></figure></div>
 
-3、从出现的确认信息中，选择**请求访问**。系统将向账户持有人发送一封电子邮件，告知他们有人请求访问其账户。
+3、从出现的确认信息中，选择**请求访问权限**。系统将向账户持有人发送一封电子邮件，告知他们有人请求访问其账户。
 
 ### 2. 受信任的紧急联系人的请求被批准或拒绝 <a href="#id-2-the-trusted-emergency-contacts-request-is-approved-or-denied" id="id-2-the-trusted-emergency-contacts-request-is-approved-or-denied"></a>
 
@@ -34,30 +34,30 @@
 
 1、在 Bitwarden 网页 App 中，转到**设置** → **紧急访问**。
 
-2、在**被指定为紧急联系人**部分，选择 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i>**菜单图标**，然后从下拉列表中选择为您[分配的访问权限](add-and-manage-trusted-emergency-contacts.md#user-access)相对应的选项：
+2、在**被指定为紧急联系人**部分，选择 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> **菜单图标**，然后从下拉列表中选择为您[分配的访问权限](add-and-manage-trusted-emergency-contacts.md#user-access)相对应的选项：
 
-* **查看**：选择此选项将显示账户持有人的密码库项目。
-* **接管**：选择此选项将允许您输入并确认账户持有人的新主密码。选择**保存**，然后使用账户持有人的电子邮箱地址和新主密码登录。
+* **查看**：这显示账户持有人的密码库项目。
+* **接管**：这将允许您输入并确认账户持有人的新主密码。选择**保存**，然后使用账户持有人的电子邮箱地址和新主密码登录。
 
 ## 管理受信任的紧急联系人的访问权限 <a href="#manage-a-trusted-emergency-contacts-access" id="manage-a-trusted-emergency-contacts-access"></a>
 
 作为账户持有人，您可以在三个环节控制受信任紧急联系人对您账户的访问权限：
 
-* 将其从受信任的紧急联系人列表中[移除](add-and-manage-trusted-emergency-contacts.md#remove-a-trusted-emergency-contact)。
-* 为紧急访问[批准或拒绝其待处理的请求](request-and-grant-emergency-access.md#approve-or-deny-an-emergency-access-request)。
+* 将其他们从受信任的紧急联系人列表中[移除](add-and-manage-trusted-emergency-contacts.md#remove-a-trusted-emergency-contact)。
+* 为紧急访问[批准或拒绝其他们待处理的请求](request-and-grant-emergency-access.md#approve-or-deny-an-emergency-access-request)。
 * 撤销已授予的紧急访问权限。具体操作步骤取决于授予的是[查看](request-and-grant-emergency-access.md#revoke-view-access)还是[接管](request-and-grant-emergency-access.md#revoke-takeover-access)权限。
 
 ### 批准或拒绝紧急访问请求 <a href="#approve-or-deny-an-emergency-access-request" id="approve-or-deny-an-emergency-access-request"></a>
 
-如果您在受信任的紧急联系人请求访问权限时仍能登录账户，您可以在[等待时间](add-and-manage-trusted-emergency-contacts.md#wait-time)到期之前批准或拒绝该请求。要批准或拒绝紧急访问请求：
+如果您在受信任的紧急联系人请求访问权限时仍可以登录您的账户，您可以在[等待时间](add-and-manage-trusted-emergency-contacts.md#wait-time)到期之前批准或拒绝该请求。要批准或拒绝紧急访问请求：
 
 1、在 Bitwarden 网页 App 中，转到**设置** → **紧急访问**。
 
-2、在**已信任的紧急联系人**部分，选择请求访问的账户旁边的 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i>**菜单图标**。
+2、在**已信任的紧急联系人**部分，选择请求访问的账户旁边的 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> **菜单图标**。
 
 3、选择**批准**或**拒绝**：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7iPFwb2NfsjeVywrwlZxSx/8ff35e1f5d8e2febf34089528ecea5ff/2025-12-31_09-55-14.png?w=966&#x26;fm=avif" alt=""><figcaption><p>批准或拒绝紧急访问</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7iPFwb2NfsjeVywrwlZxSx/09fa2944cddfcf3ca5898b54dfee417c/2026-10-22_14-42-33.png?w=1133&#x26;fm=avif" alt=""><figcaption><p>批准或拒绝紧急访问</p></figcaption></figure></div>
 
 ### 撤销查看访问权限 <a href="#revoke-view-access" id="revoke-view-access"></a>
 
@@ -67,11 +67,11 @@
 
 1、在 Bitwarden 网页 App 中，转到**设置** → **紧急访问**。
 
-2、在**已信任的紧急联系人**部分，选择激活了紧急访问权限的账户旁的 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i>**菜单图标**。
+2、在**已信任的紧急联系人**部分，选择激活了紧急访问权限的账户旁的 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> **菜单图标**。
 
 3、选择**拒绝**：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7dhQEDLZNKCwwspstJnhj0/543dd12da8a8d64952763027678cf15a/2025-12-31_09-55-33.png?w=966&#x26;fm=avif" alt=""><figcaption><p>拒绝紧急访问</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7dhQEDLZNKCwwspstJnhj0/41482c556e105386e0921a6d67ba51f1/2026-10-23_11-19-49.png?w=1150&#x26;fm=avif" alt=""><figcaption><p>拒绝紧急访问</p></figcaption></figure></div>
 
 ### 撤销接管访问权限 <a href="#revoke-takeover-access" id="revoke-takeover-access"></a>
 

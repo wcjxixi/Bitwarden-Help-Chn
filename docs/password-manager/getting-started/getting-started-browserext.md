@@ -1,13 +1,13 @@
-# Password Manager 浏览器扩展
+# =Password Manager 浏览器扩展
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/article/getting-started-browserext/)
 {% endhint %}
 
-Bitwarden 浏览器扩展将密码管理直接集成到您最喜爱的浏览器中。从您的浏览器市场或应用商店，或从 [Bitwarden 下载](https://bitwarden.com/download)页面下载 Bitwarden 浏览器扩展。
+Bitwarden 浏览器扩展将密码管理功能直接集成到您最喜爱的浏览器中。从您的浏览器市场或应用商店，或从 [Bitwarden 下载](https://bitwarden.com/download)页面下载 Bitwarden 浏览器扩展。
 
 {% hint style="success" icon="lightbulb" %}
-Safari 浏览器扩展与桌面 App 打包在一起，其可从 App Store 下载。[了解更多](../more/more-platforms/safari-web-extension.md)。
+Safari 浏览器扩展与桌面 App 打包在一起，其可从 App Store、[Bitwarden 下载页面](https://bitwarden.com/download/)以及 Homebrew 下载。[了解更多](../more/more-platforms/safari-web-extension.md)。
 {% endhint %}
 
 ## 第一步 <a href="#first-steps" id="first-steps"></a>
@@ -38,7 +38,7 @@ Safari 浏览器扩展与桌面 App 打包在一起，其可从 App Store 下载
 
 6、很好！选择**保存**以继续。
 
-### 生成一个强密码 <a href="#generate-a-strong-password" id="generate-a-strong-password"></a>
+### 生成强大的密码 <a href="#generate-a-strong-password" id="generate-a-strong-password"></a>
 
 现在，您已经保存了一个新的登录，让我们使用一个强密码替换您的密码来提高它的安全性：
 

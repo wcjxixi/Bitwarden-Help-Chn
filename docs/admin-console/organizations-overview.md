@@ -1,7 +1,7 @@
-# 组织概览
+# 组织和共享密码库
 
 {% hint style="success" %}
-对应的[官方文档地址](https://bitwarden.com/help/article/about-organizations/)
+对应的[官方文档地址](https://bitwarden.com/help/about-organizations/)
 {% endhint %}
 
 ## 什么是组织？ <a href="#what-are-organizations" id="what-are-organizations"></a>
