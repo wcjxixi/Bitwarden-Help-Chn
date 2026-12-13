@@ -1,4 +1,4 @@
-# 登录到多个账户
+# =登录到多个账户
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/account-switching/)
@@ -6,7 +6,27 @@
 
 您知道吗？您可以在 Bitwarden 浏览器扩展、桌面 App 和移动 App 中同时登录**最多 5 个** Bitwarden 账户。使用账户切换功能，在个人账户和工作账户等 Bitwarden 账户之间无缝切换。
 
+{% hint style="info" %}
+登录多个账户不会在账户之间转移项目。如果您想将保存的项目从一个 Bitwarden 账户移动到另一个账户，请[导入您的数据](../../password-manager/import-and-export/import-data.md)。
+{% endhint %}
+
 {% tabs %}
+{% tab title="浏览器扩展" %}
+要登录更多账户，请从顶部菜单栏中选择当前已登录的账户：
+
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7xbbMZ89zcTHz6ee0cA1MK/8d8972a6b995b3fd7367f248c9c60d69/screenshot_3.png?w=440&#x26;fm=avif" alt=""><figcaption><p>浏览器扩展账户切换</p></figcaption></figure></div>
+
+选择账户图标后，从账户切换菜单中选择 <i class="fa-plus">:plus:</i>**添加账户**：
+
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/343trVk3zLCF7Z12uA5wjO/ac2f56fc907372335f30d1dbf68116a1/screenshot_4.png?w=438&#x26;fm=avif" alt=""><figcaption><p>浏览器扩展添加账户</p></figcaption></figure></div>
+
+登录第二个账户后，您可以从同一菜单中快速切换它们，该菜单还将显示每个账户的密码库的当前状态（已锁定或已解锁）。如果您注销其中一个账户，它将从列表中移除。
+
+## 自动填充 <a href="#auto-fill" id="auto-fill"></a>
+
+如果您正使用账户切换，浏览器扩展将默认自动填充当前活动账户账户的凭据。
+{% endtab %}
+
 {% tab title="移动端" %}
 要登录更多账户，请从顶部菜单栏中选择当前已登录的账户，然后选择 <i class="fa-plus">:plus:</i>**添加账户**。
 
@@ -64,24 +84,4 @@
 <img src="https://bitwarden.com/assets/4tZUuuDPHnHQh5RNihx0TB/e20745ac076e7274ec0652692159c4e1/2026-04-23_09-34-58.png?w=800&#x26;fm=avif" alt="" data-size="original">
 {% endhint %}
 {% endtab %}
-
-{% tab title="浏览器扩展" %}
-要登录更多账户，请从顶部菜单栏中选择当前已登录的账户：
-
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7xbbMZ89zcTHz6ee0cA1MK/8d8972a6b995b3fd7367f248c9c60d69/screenshot_3.png?w=440&#x26;fm=avif" alt=""><figcaption><p>浏览器扩展账户切换</p></figcaption></figure></div>
-
-选择账户图标后，从账户切换菜单中选择 <i class="fa-plus">:plus:</i>**添加账户**：
-
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/343trVk3zLCF7Z12uA5wjO/ac2f56fc907372335f30d1dbf68116a1/screenshot_4.png?w=438&#x26;fm=avif" alt=""><figcaption><p>浏览器扩展添加账户</p></figcaption></figure></div>
-
-登录第二个账户后，您可以从同一菜单中快速切换它们，该菜单还将显示每个账户的密码库的当前状态（已锁定或已解锁）。如果您注销其中一个账户，它将从列表中移除。
-
-## 自动填充 <a href="#auto-fill" id="auto-fill"></a>
-
-如果您正使用账户切换，浏览器扩展将默认自动填充当前活动账户账户的凭据。
-{% endtab %}
 {% endtabs %}
-
-{% hint style="info" %}
-登录多个账户不会在账户之间转移项目。如果您想将保存的项目从一个 Bitwarden 账户移动到另一个账户，请[导入您的数据](../../password-manager/import-and-export/import-data.md)。
-{% endhint %}

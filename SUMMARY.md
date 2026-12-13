@@ -6,7 +6,7 @@
 
 * [首页](docs/home.md)
 * [发行记录](docs/release-notes.md)
-* [账户访问](docs/account/README.md)
+* [=账户访问](docs/account/README.md)
   * [创建 Bitwarden 账户](docs/account/create-bitwarden-account.md)
   * [选择服务器](docs/account/choose-my-server.md)
   * [主密码](docs/account/master-password.md)
