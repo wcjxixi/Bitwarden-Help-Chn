@@ -15,20 +15,6 @@
 
 使用两步登录（也称为双重身份验证或 2FA）可以在有人获取了您的主密码时保护你的 Bitwarden 密码库。它的工作原理是在您登录时要求从另一个来源进行身份验证。如果您不熟悉 2FA 的基础知识，请查看我们的[现场指南](../field-guide-for-two-step-login.md)。
 
-{% embed url="https://vimeo.com/1060246387?fe=cm&fl=pl" %}
-
-默认启用基于电子邮箱的两步登录。探索其他方式，例如验证器 App 和硬件密钥，以找到最适合您的方式。
-
-在[此处](two-step-login-methods.md)了解更多有关两步登录选项多信息。
-
-* **00:40**：使用电子邮箱设置两步登录
-* **00:57**：使用验证器 App 设置两步登录
-* **01:25**：使用通行密钥设置两步登录
-* **01:54**：使用 Yubico OTP 设置两步登录
-* **02:14**：使用 Duo 设置两步登录
-* **02:27**：获取您的恢复代码
-* **03:00**：使用多种方式
-
 有许多不同的方式可用于两步登录。您可以根据自己的喜好使用多种方式。重要的是，任何形式的两步登录都需要激活，才能确保您的账户受到保护。
 
 ## 适用于个人的两步登录 <a href="#two-step-login-for-individuals" id="two-step-login-for-individuals"></a>
@@ -65,10 +51,10 @@
 6. 电子邮箱
 
 {% hint style="warning" %}
-如果您[使用 SSO 登录](../../log-in-and-unlock/using-single-sign-on/using-login-with-sso.md)，则不建议使用电子邮箱方式的两步登录，因为使用多种方式会导致错误。可以考虑改为使用[免费的验证器方式的两步登录](two-step-login-via-authenticator.md)。
+如果您[使用 SSO 登录](../../log-in-and-unlock/using-single-sign-on/using-login-with-sso.md)，则**不建议**使用电子邮箱方式的两步登录，因为使用多种方式会导致错误。可以考虑改为设置使用[免费的验证器方式的两步登录](two-step-login-via-authenticator.md)。
 {% endhint %}
 
-不过，任何方式都可以使用。通过选择**使用其他两步登录方式**按钮，以使用较低优先级的方式进行验证：
+要选择其他已配置的两步登录方式，请在登录界面点击**选择其他方式**或**使用其他两步登录方式**。然后，选择您喜欢的两步登录方式并按照步骤操作。
 
 {% tabs %}
 {% tab title="网页 App" %}

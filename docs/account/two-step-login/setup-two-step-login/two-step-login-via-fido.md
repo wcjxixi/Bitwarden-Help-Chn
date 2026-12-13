@@ -1,4 +1,4 @@
-# 两步登录 - 通行密钥
+# =两步登录 - 通行密钥
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/setup-two-step-login-fido/)
@@ -74,7 +74,7 @@ FIDO2 WebAuthn 与大多数 Bitwarden 应用程序兼容。如果您想要使用
 重复此过程以向您的账户中添加最多 5 个 FIDO2 WebAuthn 安全钥匙。Bitwarden 高级版账户最多可以向账户添加 10 个 FIDO2 WebAuthn 安全钥匙。了解更多有关 [Password Manager 方案](../../../plans-and-pricing/password-manager/about-bitwarden-plans.md)的信息。
 
 {% hint style="info" %}
-我们建议在继续测试两步登录之前，将活动的网页密码库选项卡保持为打开状态，以防配置错误。确认其正常工作后，请注销所有的 Bitwarden App，以要求每个 App 使用两步登录。您最终会被自动注销。
+我们建议在继续测试两步登录之前，将活动的网页密码库选项卡保持为打开状态，以避免配置错误。确认其正常工作后，请注销所有的 Bitwarden App，以要求每个 App 使用两步登录。如果您不手动注销，App 最终会自动将您注销。
 {% endhint %}
 
 ## 使用 FIDO2 WebAuthn <a href="#use-fido-2-webauthn" id="use-fido-2-webauthn"></a>

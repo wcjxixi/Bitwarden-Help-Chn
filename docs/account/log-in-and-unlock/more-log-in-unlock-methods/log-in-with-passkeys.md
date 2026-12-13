@@ -14,7 +14,7 @@ Bitwarden 提供三种通行密钥功能：
 <mark style="color:red;">**ª**</mark> - 某些身份验证器，尤其是 Windows Hello，不允许您使用通行密钥同时进行登录和 2FA。
 {% endhint %}
 
-通行密钥为您的 Bitwarden 账户提供安全身份验证。使用它们登录，并通过[支持 PRF 的设置](log-in-with-passkeys.md#unlock-vault-requirements)自动[解锁您的密码库](../understand-log-in-vs-unlock.md)，而无需输入主密码。通行密钥绕过两步登录，为传统的基于密码的身份验证提供了简化的替代方案。
+通行密钥为您的 Bitwarden 账户提供安全身份验证。使用它们登录，以及通过[支持 PRF 的设置](log-in-with-passkeys.md#unlock-vault-requirements)自动[解锁您的密码库](../understand-log-in-vs-unlock.md)，而无需输入主密码。通行密钥绕过两步登录，为传统的基于密码的身份验证提供了一种简化的替代方案。
 
 ## 要求 <a href="#requirements" id="requirements"></a>
 
@@ -37,9 +37,11 @@ Bitwarden 提供三种通行密钥功能：
 
 ### 通行密钥限制 <a href="#passkey-restrictions" id="passkey-restrictions"></a>
 
-如果您所在的组织使用了[要求 SSO](../../../admin-console/oversight-visibility/enterprise-policies.md#require-single-sign-on-authentication) 策略、使用[受信任设备 SSO](../../../admin-console/login-with-sso/trusted-devices/about-trusted-devices.md) 或 [Key Connector](../../../self-hosting/key-connector/about-key-connector.md)，则无法在 Bitwarden 中使用通行密钥。
+如果您所在的组织使用了[要求 SSO](../../../admin-console/oversight-visibility/enterprise-policies.md#require-single-sign-on-authentication) 策略、使用[受信任设备](../../../admin-console/login-with-sso/trusted-devices/about-trusted-devices.md) SSO 或 [Key Connector](../../../self-hosting/key-connector/about-key-connector.md)，则无法在 Bitwarden 中使用通行密钥。
 
+{% hint style="info" %}
 Bitwarden 不会提示或允许您保存用于登录任何 Bitwarden 账户的通行密钥。这避免了需要访问您的密码库才能登录到同一个密码库的循环问题。
+{% endhint %}
 
 ## 管理通行密钥 <a href="#manage-passkeys" id="manage-passkeys"></a>
 
@@ -53,21 +55,21 @@ Bitwarden 不会提示或允许您保存用于登录任何 Bitwarden 账户的�
 
 2、选择**主密码**。
 
-3、在**使用通行密钥登录**部分，选择**启用**，或者如果您已经设置了通行密钥，则选择**新增通行密钥**。系统将提示您输入主密码。
+3、在**使用通行密钥登录**部分，选择**启用**，或者如果您已经设置了通行密钥，则选择**新增通行密钥**。
 
-4、按照浏览器的提示创建 FIDO2 通行密钥。您可以使用生物识别等因素或通过创建 PIN 码来完成用户验证。
+4、输入您的主密码，然后选择**继续**。
 
-{% hint style="success" %}
-您可能需要取消浏览器希望您使用的默认验证器，例如，如果您想在 macOS 设备上使用硬件安全钥匙，它会优先使用 Touch ID。
+5、按照浏览器的提示创建 FIDO2 通行密钥。您可以使用生物识别等因素或通过创建 PIN 码来完成用户验证。
+
+{% hint style="success" icon="lightbulb" %}
+您可能需要取消浏览器希望您使用的默认验证器，例如，如果您想在 macOS 设备上使用硬件安全密钥，则浏览器会优先使用 Touch ID。
 {% endhint %}
 
-5、输入您的通行密钥的**名称**。
+6、输入您的通行密钥的**名称**。
 
-6、（可选）如果您的[浏览器和身份验证器支持 PRF](log-in-with-passkeys.md#unlock-vault-requirements)，则**用于密码库加密**设置默认会被选中。这允许使用您的通行密钥解密和解锁您的密码库。如果不想将通行密钥用于密码库解锁，请取消选中此选项：
+7、（可选）如果您的[浏览器和身份验证器支持 PRF](log-in-with-passkeys.md#unlock-vault-requirements)，则**用于密码库加密**设置默认会被选中。这允许使用您的通行密钥解密和解锁您的密码库。如果不想将通行密钥用于密码库解锁，请取消选中此选项。
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2gsO1o5tDU7s7LXvcpaL7w/56a8a797155760fe6fbd1d2e2d92b59b/2025-12-31_11-19-58.png?w=999&#x26;fm=avif" alt=""><figcaption><p>使用通行密钥用于密码库加密</p></figcaption></figure></div>
-
-7、选择**启用**。
+8、选择**启用**。
 
 ### 设置加密用于解锁 <a href="#set-up-encryption-for-unlock" id="set-up-encryption-for-unlock"></a>
 
@@ -75,8 +77,6 @@ Bitwarden 不会提示或允许您保存用于登录任何 Bitwarden 账户的�
 
 * 创建通行密钥时，请选中**用于密码库加密**设置（[步骤 6](log-in-with-passkeys.md#create-a-passkey)）。
 * 对于现有的通行密钥，请转至**设置** → **安全** → **主密码**，然后选择通行密钥旁边的**设置加密**：
-
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/TpXTFNlF2hzRaUaLmxAXr/6710e5ab7c98efcb11547dc6038fdf7d/Passkeys_list.png?w=832&#x26;fm=avif" alt=""><figcaption><p>通行密钥列表</p></figcaption></figure></div>
 
 您的通行密钥列表显示了每个通行密钥的加密状态：**已用于加密**、支持但未激活（**设置加密**）或**不支持加密**。
 
@@ -95,7 +95,7 @@ Bitwarden 不会提示或允许您保存用于登录任何 Bitwarden 账户的�
 {% hint style="info" %}
 如果您要登录 **Linux** 上的浏览​​器扩展，则需要先弹出该扩展，然后再尝试使用通行密钥登录或解锁：
 
-<img src="https://bitwarden.com/assets/1cbJy0jLBmSQmRumvYzVwp/a9e43f4c154686249056924eb3e56323/pop_out_screenshot.png?w=407&#x26;fm=avif" alt="" data-size="original">
+<img src="https://bitwarden.com/assets/1cbJy0jLBmSQmRumvYzVwp/5bb7fac0c199da85edb83a8a635c05b6/2026-10-13_10-44-45.png?w=1213&#x26;fm=avif" alt="浏览器扩展弹出窗口" data-size="original">
 {% endhint %}
 
 要使用通行密钥登录和解锁您的密码库：
@@ -113,7 +113,7 @@ Bitwarden 不会提示或允许您保存用于登录任何 Bitwarden 账户的�
 使用通行密钥登录的机制取决于您的通行密钥是否[设置为用于加密](log-in-with-passkeys.md#set-up-encryption)。
 
 {% tabs %}
-{% tab title="加密的通行密钥" %}
+{% tab title="带加密的通行密钥" %}
 ### 创建通行密钥 <a href="#create-a-passkey" id="create-a-passkey"></a>
 
 当与 PRF 兼容的通行密钥被注册用于登录 Bitwarden 并且加密启用时：
@@ -144,7 +144,7 @@ Bitwarden 不会提示或允许您保存用于登录任何 Bitwarden 账户的�
 如果您已经登录，随后使用通行密钥解锁您的密码库，由于您的加密密钥在登录时就已存在于您的设备上，因此将跳过身份验证和密钥获取步骤。
 {% endtab %}
 
-{% tab title="未加密的通行密钥" %}
+{% tab title="不带加密的通行密钥" %}
 ### 创建通行密钥 <a href="#create-a-passkey" id="create-a-passkey"></a>
 
 当通行密钥被注册用于登录 Bitwarden 并且加密保持停用时：

@@ -4,7 +4,7 @@
 对应的[官方文档地址](https://bitwarden.com/help/article/setup-two-step-login-yubikey/)
 {% endhint %}
 
-YubiKey OTP 方式的两步登录适用于高级用户，包括付费组织（家庭版、团队版或企业版）的成员。可以使用任何[支持 OTP 功能的 YubiKey](https://www.yubico.com/products/yubikey-hardware/compare-yubikeys/)，包括所有 YubiKey 4 和 5 系列设备以及 YubiKey NEO 和 YubiKey NFC。您最多可以将 5 个 YubiKey 添加到您的账户中。Bitwarden 还支持[通行密钥方式的两步登录](two-step-login-via-fido.md)。
+YubiKey OTP（一次性密码）方式的两步登录适用于高级用户，包括家庭版、团队版和企业版的成员。可以使用任何[支持 OTP 功能的 YubiKey](https://www.yubico.com/products/yubikey-hardware/compare-yubikeys/)，包括所有 YubiKey 4 和 5 系列设备以及 YubiKey NEO 和 YubiKey NFC。您最多可以将 5 个 YubiKey 添加到您的账户中。Bitwarden 还支持[通行密钥方式的两步登录](two-step-login-via-fido.md)。
 
 {% hint style="success" icon="lightbulb" %}
 大多数现代 YubiKey，包括 5 系列钥匙，都支持 FIDO2 WebAuthn 协议。如果您的钥匙支持（可以使用 [Yubico Authenticator](https://www.yubico.com/products/yubico-authenticator/) 桌面应用程序来检测），我们建议按照[这些说明](two-step-login-via-fido.md)将您的钥匙设置为 FIDO2 WebAuthn 设备。
@@ -24,11 +24,13 @@ YubiKey OTP 方式的两步登录适用于高级用户，包括付费组织（�
 
 2、从导航选择**设置** → **安全** → **两步登录**：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2IjxRoQwl1powHRhah6Bq/39067a5fe6c53732054f323e4afb431b/Screenshot_2025-12-31_at_1.52.00%C3%A2__PM.png?w=1259&#x26;fm=avif" alt=""><figcaption><p>两步登录设置</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2IjxRoQwl1powHRhah6Bq/d6fa71f708e99ea901a3042e1875c2be/2026-11-02_09-36-01.png?w=1116&#x26;fm=avif" alt=""><figcaption><p>两步登录设置</p></figcaption></figure></div>
 
-3、在 **YubiKey OTP 安全密钥**旁边，选择**管理**。将提示您输入您的主密码以继续。
+3、定位到 **YubiKey OTP 安全密钥**选项，然后选择**管理**。
 
-4、将 YubiKey 插入计算机的 USB 端口。
+4、输入您的主密码然后选择**继续**。
+
+5、将 YubiKey 插入计算机的 USB 端口。
 
 5、在您的网页密码库对话框中，选择第一个空白的 YubiKey 输入字段。
 
@@ -36,19 +38,19 @@ YubiKey OTP 方式的两步登录适用于高级用户，包括付费组织（�
 
 7、（可选）如果您要在支持 NFC 的移动设备上使用 YubiKey，请勾选**我的某个密钥支持 NFC**。
 
-8、选择**保存**。一个绿色的 `已启用` 消息表明 YubiKey 方式的两步登录已被启用。
+8、选择**保存**。一个绿色的 `已启用` 消息表明 YubiKey 方式的两步登录已保存。
 
-9、选择**关闭**，然后确认 **YubiKey OPT 安全密钥**选项现在已被启用（通过一个绿色的勾号 (<i class="fa-check">:check:</i>) 指示）。
+9、选择**关闭**。一个绿色勾号 <i class="fa-check">:check:</i>  **检查图标**表明 Duo 方式的两步登录已开启。
 
 重复此过程以向您的账户中添加最多 5 个 YubiKey。
 
 {% hint style="info" %}
-我们建议在继续测试两步登录之前，将活动的网页密码库选项卡保持为打开状态，以防配置错误。确认其正常工作后，请注销所有的 Bitwarden App，以要求每个 App 使用两步登录。您最终会被自动注销。
+我们建议在继续测试两步登录之前，将活动的网页密码库选项卡保持为打开状态，以避免配置错误。确认其正常工作后，请注销所有的 Bitwarden App，以要求每个 App 使用两步登录。如果您不手动注销，App 最终会自动将您注销。
 {% endhint %}
 
 ## 自托管设置 <a href="#self-hosted-setup" id="self-hosted-setup"></a>
 
-如果您是组织管理员，则需要在 `global.override.env` 中配置一对环境变量，以允许调用 YubiKey OTP API：
+如果您是自托管服务器的管理员，则需要在 `global.override.env` 中配置一对环境变量，以允许调用 YubiKey OTP API：
 
 | globalSettings\_\_yubico\_\_clientId | <p>使用从您的 Yubico 钥匙获取的 ID 替换这个值。</p><p>在<a href="https://upgrade.yubico.com/getapikey/">此处</a>注册 Yubico 密钥。</p> |
 | ------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
@@ -60,7 +62,7 @@ YubiKey OTP 方式的两步登录适用于高级用户，包括付费组织（�
 
 1、使用您的电子邮箱地址和主密码登录您的 Bitwarden 密码库。
 
-2、当出现提示时，将您的 YubiKey 插入计算机的 USB 端口，或将 YubiKey 靠近启用了 NFC 的设备背面：
+2、当出现提示时，将您的 YubiKey 插入计算机的 USB 端口，或将 YubiKey 靠近支持 NFC 的设备背面：
 
 <div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7jikprFVd3XRhOGRCLrEYT/82b0a7332797a1c6ee6add081ea40ab9/2025-03-25_10-15-37.png?w=874&#x26;fm=avif" alt=""><figcaption><p>YubiKey 提示</p></figcaption></figure></div>
 
@@ -72,7 +74,7 @@ YubiKey OTP 方式的两步登录适用于高级用户，包括付费组织（�
 
 1. 将 YubiKey 插入设备。
 2. 点击**取消**以结束 NFC 提示。
-3. 点击用灰色下划线表示的文本输入字段。
+3. 点击带有灰色下划线的文本输入字段。
 4. 点击或按下您 YubiKey 上的按钮以插入代码。
 
 <div align="left" data-with-frame="true"><figure><img src="https://res.cloudinary.com/bw-com/image/upload/f_auto/v1/ctf/7rncvj1f8mw7/0SakpfPW6yFdTU34AHxNu/431a5a859949f5d8da8e1a64e0072291/nonfc.png?_a=DAJCwlWIZAAB" alt=""><figcaption><p>取消 NFC</p></figcaption></figure></div>
@@ -91,15 +93,6 @@ YubiKey OTP 方式的两步登录适用于高级用户，包括付费组织（�
 2. 将 YubiKey 插入设备。
 3. 在 Yubico Authenticator 中打开钥匙，然后选择 **Toggle applications**。
 4. 为您的钥匙启用所有可用的 NFC 选项。如果没有列出 NFC 选项，则您的密钥可能不支持 NFC。
-
-**检查 NFC 配置是否正确：**
-
-1. 下载 [YubiKey Personalization Tool](https://www.yubico.com/products/services-software/download/yubikey-personalization-tools/)。
-2. 将 YubiKey 插入设备。
-3. 选择 **Tools** 选项卡。
-4. 选择 **NDEF Programming** 按钮。
-5. 选择您希望 YubiKey 使用 NFC 功能的配置插槽。
-6. 选择 **Program** 按钮。
 
 **（仅 Android）检查如下项目：**
 

@@ -9,7 +9,7 @@
 生物识别功能是设备和/或操作系统内置安全性的一部分。Bitwarden 利用本地 API 来执行这种验证，因此 **Bitwarden 永远不会收到您的生物识别数据**。
 
 {% hint style="success" icon="lightbulb" %}
-安全设置是按账户设置的。要为[多个账户](../account-switching.md)（例如个人和组织账户）启用生物识别解锁，请对每个账户重复这些步骤。
+安全设置是按账户单独设置的。要为[多个账户](../account-switching.md)（例如个人和组织账户）启用生物识别解锁，请对每个账户重复这些步骤。
 {% endhint %}
 
 ## 为桌面 App 设置生物识别 <a href="#set-up-biometrics-for-desktop-app" id="set-up-biometrics-for-desktop-app"></a>
@@ -126,7 +126,7 @@ sudo chcon system_u:object_r:usr_t:s0
 要在浏览器扩展上设置生物识别：
 
 {% tabs %}
-{% tab title="Chromium-based & FireFox" %}
+{% tab title="基于 Chromium 的浏览器 & FireFox" %}
 为浏览器扩展启用生物识别包含两个步骤：
 
 ### 在桌面 App 启用生物识别 <a href="#enable-biometrics-on-the-desktop-app" id="enable-biometrics-on-the-desktop-app"></a>
@@ -137,47 +137,33 @@ sudo chcon system_u:object_r:usr_t:s0
 
 ### 激活扩展生物识别 <a href="#activate-extension-biometrics" id="activate-extension-biometrics"></a>
 
-{% hint style="info" %}
-某些浏览器，特别是 Edge 和 Brave 等基于 Chrome 和 Chromium 的浏览器，可能需要额外的权限才能使生物识别正常工作：
+浏览器扩展的生物识别解锁通过[同步解锁](synchronized-unlock.md)实现。启用同步解锁后，只要桌面 App 开启了生物识别，您就可以使用生物识别解锁浏览器扩展。要启用同步解锁：
 
-1. 使用网页浏览器地址栏，导航至扩展管理器（例如 `chrome://extensions 或 Brave://extensions`）。
-2. 打开此页面上的 Bitwarden 条目然后打开**允许访问文件 URL**。
-{% endhint %}
+1、请确保 Bitwarden 桌面 App 已打开且已登录。
 
-接下来，保持 Bitwarden 桌面 App 登录状态，然后打开 Bitwarden 浏览器扩展。要为浏览器扩展启用生物识别解锁：
+2、选择 <i class="fa-gear-complex">:gear-complex:</i>**设置**图标。
 
-1、选择 <i class="fa-gears">:gears:</i>**设置**图标。
-
-2、选择**账户安全**。
-
-3、选中**使用生物识别解锁**。
+3、选择**账户安全**。然后开启**使用生物识别解锁**。
 
 4、您可能会看到一条提示，询问是否允许Bitwarden「与协作的原生应用程序通信」。选择**允许**。
 
-{% hint style="info" %}
-浏览器扩展需要此权限才能使用生物识别解锁。如果您拒绝，您可以继续使用浏览器扩展程序，但生物识别解锁将不起作用。
-{% endhint %}
+{% hint style="success" icon="lightbulb" %}
+某些浏览器，特别是 Edge 和 Brave 等基于 Chrome 和 基于 Chromium 的浏览器，可能需要额外的权限才能使生物识别正常工作：
 
-5、（可选）选中**启动时要求生物识别**，以在浏览器扩展首次打开时跳过初始解锁界面，直接使用生物识别。
+1. 使用网页浏览器地址栏，导航至扩展管理器（例如 `chrome://extensions 或 Brave://extensions`）。
+2. 打开此页面上的 Bitwarden 条目，然后打开**允许访问文件 URL**。
+{% endhint %}
 {% endtab %}
 
 {% tab title="Safari" %}
 要启用生物识别解锁：
 
-1. 选择 **⚙️设置**图标。
+1. 选择 <i class="fa-gears">:gears:</i>**设置**图标。
 2. 选择**账户安全**。
 3. 如果出现确认窗口，请输入设备的密码并点击**始终允许**。
 4. 选中**使用生物识别解锁**。
 5. 出现提示时，输入您的触控 ID。
 6. （可选）选中**启动时要求生物识别**，以便在浏览器扩展首次打开时使用生物识别，跳过初始解锁界面。
-
-{% hint style="success" %}
-要在每次激活桌面 App 和浏览器扩展之间的集成时要求指纹验证：
-
-1. 打开桌面 App 并转到 **Bitwarden** → **设置**。
-2. 选中**要求浏览器集成验证**。
-3. 在浏览器扩展中启用生物识别解锁时，您将被要求在设置过程中输入您的指纹。
-{% endhint %}
 {% endtab %}
 {% endtabs %}
 
@@ -193,13 +179,13 @@ sudo chcon system_u:object_r:usr_t:s0
 
 1、在设备的系统设置（例如 iOS 的**设置** App）中，启用生物识别方式。
 
-2、打开 Bitwarden App 然后点击 <i class="fa-gears">:gears:</i>**设置**图标。
+2、打开 Bitwarden App，然后点击 <i class="fa-gears">:gears:</i>**设置**图标。
 
 3、点击**账户安全**。
 
-4、点击**使用面容 ID 解锁**或**使用生物识别解锁**（可用的功能取决于您设备的硬件功能以及您之前在设备的系统设置中启用的功能）。
+4、点击**使用面容 ID 解锁**或**使用生物识别解锁**（可用的选项取决于您设备的硬件功能以及您之前在设备的系统设置中启用的功能）。
 
-5、出现提示时输入您的生物识别信息，例如您的面部或指纹。成功设置生物识别解锁后，切换按钮将被填充。
+5、出现提示时，输入您的生物识别信息，例如您的面部或指纹。成功设置生物识别解锁后，开关按钮将被填充。
 
 ## 使用生物识别解锁 <a href="#use-unlock-with-biometrics" id="use-unlock-with-biometrics"></a>
 
@@ -221,9 +207,9 @@ sudo chcon system_u:object_r:usr_t:s0
 {% endtab %}
 
 {% tab title="macOS 桌面端" %}
-如果您在设置过程中选中了 **App 启动时要求触控 ID**，您将被立即提示输入触控 ID。
+如果您在设置过程中勾选了 **App 启动时要求触控 ID**，您将被立即提示输入触控 ID。
 
-如果您在设置过程中未选中 **App 启动时要求触控 ID**：
+如果您在设置过程中未勾选 **App 启动时要求触控 ID**：
 
 1、使用主密码或 PIN 码登录。
 
@@ -243,17 +229,17 @@ sudo chcon system_u:object_r:usr_t:s0
 
 3、（可选）如果您之前在桌面 App 中启用了**要求浏览器集成验证**，请在出现提示时输入您的指纹。
 
-4、基于在桌面 App 设置期间是否中选中了**启动时要求生物识别**：
+4、基于在桌面 App 设置期间是否勾选了**启动时要求生物识别**：
 
-* 如果选中了此设置，系统会立即提示您输入生物识别信息。
-* 如果**未选中**此设置，请选择**使用生物识别解锁**然后输入您配置的生物识别信息：
+* 如果勾选了此设置，系统会立即提示您输入生物识别信息。
+* 如果**未勾选**此设置，请选择**使用生物识别解锁**然后输入您配置的生物识别信息：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/4UeYGO9saN15Jg3xLQmv5y/bfdb5e552b33009d219b1c1b7accd26b/Unlock_with_Biometrics_Browser.png?w=400&#x26;fm=avif" alt=""><figcaption><p>浏览器使用生物识别解锁</p></figcaption></figure></div>
 
 {% hint style="info" %}
 如果出现「操作被桌面应用程序取消」错误，请确认：
 
-* 您的桌面 App 是兼容的，例如是从 Mac App Store 安装的。
+* 您的[桌面 App 是兼容](unlocking-with-biometrics.md#set-up-biometrics-for-desktop-app)的，例如是从 Mac App Store 安装的。
 * 桌面 App 已打开并且您已登录。
 * 在浏览器扩展中启用生物识别之前，您的桌面 App 已设置了生物识别。
 * 如果您使用的是 macOS，如果您的用户名太长导致目录路径（例如 `/Users/your_username/Library/...` ）超过 104 个字符，请缩短您的用户名。
@@ -269,6 +255,6 @@ sudo chcon system_u:object_r:usr_t:s0
 
 如果出现「生物识别解锁已禁用，等待验证您的主密码」错误：
 
-1. 在 Bitwarden 中临时停用自动填充功能。
+1. 在 Bitwarden 中临时关闭自动填充功能。
 2. 按照上述步骤在 Bitwarden 中设置生物识别。
-3. 在 Bitwarden 中重新启用自动填充功能。
+3. 在 Bitwarden 中重新开启自动填充功能。

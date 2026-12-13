@@ -8,11 +8,7 @@
 
 ## 设置 Duo <a href="#setup-duo" id="setup-duo"></a>
 
-本文涵盖适用于**个人用户**、**组织用户**和**组织管理员**的 Duo 设置：
-
-{% hint style="info" %}
-Duo 为应用程序用户引入了[通用提示](https://duo.com/docs/universal-prompt-update-guide)。此时，Duo 管理员必须从其 Duo 管理面板激活该设置。Bitwarden 文档体现了激活通用提示的登录过程，2024 年 3 月 30 日后，这已经成为 Duo 的默认行为。
-{% endhint %}
+本文涵盖适用于**个人用户**、共享密码库**成员**和共享密码库**管理员**的 Duo 设置：
 
 {% tabs %}
 {% tab title="个人用户" %}
@@ -20,17 +16,15 @@ Duo 为应用程序用户引入了[通用提示](https://duo.com/docs/universal-
 
 您需要有一个 Duo 账户才能获取 Bitwarden 所需的一些信息以完成设置。[免费注册](https://signup.duo.com/)，或登录到现有的 [Duo Admin Panel](https://admin.duosecurity.com/login)。要配置 Duo：
 
-1、在左侧菜单中，导航至 **Applications**。
+1、在左侧菜单中，转到 **Applications** → **Application Catalog**。
 
-2、选择 **Add an Application** 按钮。
+2、搜索 **Bitwarden**，将会出现两个应用程序。选择标记为 **2FA** 和 **Partner** 的应用程序，然后选择 **Add**。您将被重定向到 Bitwarden 应用程序页面：
 
-3、在应用程序目录中查找或搜索 **Bitwarden**，确保选择标记为 **2FA** 和 **Partner** 的应用程序，然后选择 **Add** 按钮。您将被重定向到 Bitwarden 应用程序页面：
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/35CpllTrg8k1IIQrL4Jf5m/d62f04d003eb8e6f6d7ef1da2a9f7e9b/2024-03-01_11-42-32.png?w=1100&#x26;fm=avif" alt=""><figcaption><p>Duo Bitwarden 应用程序</p></figcaption></figure></div>
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/35CpllTrg8k1IIQrL4Jf5m/d62f04d003eb8e6f6d7ef1da2a9f7e9b/2024-03-01_11-42-32.png?w=1100&#x26;fm=avif" alt=""><figcaption><p>Bitwarden 应用程序 Duo</p></figcaption></figure></div>
+3、记录下 **Details** 下的 **Client ID**、**Client secret** 和 **API hostname**。当您在 Bitwarden 中设置 Duo 时，您需要引用这些值。
 
-4、记录下 **Integration key**、**Secret key** 和 **API hostname**。当您在 Bitwarden 中设置 Duo 时，您需要参考这些值。
-
-5、将 **User access** 切换为 **Enable for all users**。
+4、对于 **User access** 设置，选择 **Enable for all users**。
 
 ### 在 Bitwarden 中设置 Duo <a href="#setup-duo-in-bitwarden" id="setup-duo-in-bitwarden"></a>
 
@@ -46,21 +40,23 @@ Duo 为应用程序用户引入了[通用提示](https://duo.com/docs/universal-
 
 2、从导航选择**设置** → **安全** → **两步登录**：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2IjxRoQwl1powHRhah6Bq/39067a5fe6c53732054f323e4afb431b/Screenshot_2025-12-31_at_1.52.00%C3%A2__PM.png?w=1259&#x26;fm=avif" alt=""><figcaption><p>两步登录设置</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2IjxRoQwl1powHRhah6Bq/d6fa71f708e99ea901a3042e1875c2be/2026-11-02_09-36-01.png?w=1116&#x26;fm=avif" alt=""><figcaption><p>两步登录设置</p></figcaption></figure></div>
 
-3、定位到 **Duo** 选项然后选择**管理**。将提示您输入您的主密码以继续。
+3、定位到 **Duo** 选项然后选择**管理**。
 
-4、输入从 Duo Admin Portal 中获取到的以下值（参考此选项卡中的上面部分）：
+4、输入您的主密码，然后选择**继续**。
 
-* **Integration Key** 输入到 **Client ID** 字段
-* **Secret Key** 输入到 **Client Secret** 字段
-* 输入 **API Hostname**
+5、输入从 Duo Admin Portal 中获取到的以下值（参考此选项卡中的上面部分）：
 
-5、选择**启用**按钮。
+* **Client ID**
+* **Client Secret**
+* **API Hostname**
 
-一个绿色的 `已启用` 消息将出现，表明已为您的密码库启用了 Duo。选择**关闭**按钮然后查看 **Duo** 选项上有一个绿色的勾号 (<i class="fa-check">:check:</i>) 以再次检查。
+5、选择**开启**。一个绿色勾号 <i class="fa-check">:check:</i>  **检查图标**表明 Duo 方式的两步登录已开启。
 
-我们建议在继续测试两步登录之前，将活动的网页密码库选项卡保持为打开状态，以防配置错误。确认其正常工作后，请注销所有的 Bitwarden App，以要求每个 App 使用两步登录。您最终会被自动注销。
+{% hint style="info" %}
+我们建议在继续测试两步登录之前，将活动的网页密码库选项卡保持为打开状态，以避免配置错误。确认其正常工作后，请注销所有的 Bitwarden App，以要求每个 App 使用两步登录。如果您不手动注销，App 最终会自动将您注销。
+{% endhint %}
 
 {% hint style="info" %}
 在网闸 (Air-gapped) 网络上运行的自托管实例可能需要额外的设置才能保持与 Duo 的服务器通信。
@@ -84,7 +80,7 @@ Duo 为应用程序用户引入了[通用提示](https://duo.com/docs/universal-
 * [下载 Android 版](https://play.google.com/store/apps/details?id=com.duosecurity.duomobile)
 {% endtab %}
 
-{% tab title="组织用户" %}
+{% tab title="成员" %}
 ### 注册设备 <a href="#register-a-device" id="register-a-device"></a>
 
 您的组织管理员设置了 Duo 后，下次登录时，您将被提示**启动 Duo**：
@@ -105,66 +101,62 @@ Duo 为应用程序用户引入了[通用提示](https://duo.com/docs/universal-
 * [下载 Android 版](https://play.google.com/store/apps/details?id=com.duosecurity.duomobile)
 {% endtab %}
 
-{% tab title="组织管理员" %}
-为组织启用 Duo 后，所有已注册的成员在他们下次登录密码库时将被提示注册一个设备以用于 Duo 方式的两步登录。
+{% tab title="管理员" %}
+为共享密码库的成员启用 Duo 后，所有已注册的成员在他们下次登录网页密码库时将被提示注册一个设备以用于 Duo 方式的两步登录。
 
 {% hint style="info" %}
-Bitwarden 将仅识别具有电子邮箱地址用户名的用户。没有电子邮箱地址作为主要用户名的 Duo 用户将需要设置一个。请参考 [Duo 用户名别名配置指南](https://help.duo.com/s/article/aliases-guide?language=en_US)以获取更多信息和说明。
+Bitwarden 将仅识别具有电子邮箱地址用户名的用户。没有将电子邮箱地址作为主要用户名的 Duo 用户将需要设置一个电子邮箱地址。请参考 [Duo 用户名别名配置指南](https://help.duo.com/s/article/aliases-guide?language=en_US)以获取更多信息和说明。
 {% endhint %}
 
 ### 获取 Duo 密钥 <a href="#retrieve-duo-keys" id="retrieve-duo-keys"></a>
 
 您需要有一个 Duo 账户才能获取 Bitwarden 所需的一些信息以完成设置。[免费注册](https://signup.duo.com/)，或登录到现有的 [Duo Admin Panel](https://admin.duosecurity.com/login)。要配置 Duo：
 
-1、在左侧菜单中，导航至 **Applications**。
+1、在左侧菜单中，转到 **Applications** → **Application Catalog**。
 
-2、选择 **Add an Application** 按钮。
+2、搜索 **Bitwarden**，将会出现两个应用程序。选择标记为 **2FA** 和 **Partner** 的应用程序，然后选择 **Add**。您将被重定向到 Bitwarden 应用程序页面：
 
-3、在应用程序目录中查找或搜索 **Bitwarden**，确保选择标记为 **2FA** 和 **Partner** 的应用程序，然后选择 **Add** 按钮。您将被重定向到 Bitwarden 应用程序页面：
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/35CpllTrg8k1IIQrL4Jf5m/d62f04d003eb8e6f6d7ef1da2a9f7e9b/2024-03-01_11-42-32.png?w=1100&#x26;fm=avif" alt=""><figcaption><p>Duo Bitwarden 应用程序</p></figcaption></figure></div>
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/35CpllTrg8k1IIQrL4Jf5m/d62f04d003eb8e6f6d7ef1da2a9f7e9b/2024-03-01_11-42-32.png?w=1100&#x26;fm=avif" alt=""><figcaption><p>Bitwarden 应用程序 Duo</p></figcaption></figure></div>
+3、记录下 **Details** 下的 **Client ID**、**Client secret** 和 **API hostname**。当您在 Bitwarden 中设置 Duo 时，您需要引用这些值。
 
-4、记录下 **Integration key**、**Secret key** 和 **API hostname**。当您在 Bitwarden 中设置 Duo 时，您需要参考这些值。
-
-5、将 **User access** 切换为 **Enable for all users**。
+4、对于 **User access** 设置，选择 **Enable for all users**。
 
 {% hint style="info" %}
-为所有成员启用了 Duo 的组织不应使用[要求两步登录](../../../admin-console/oversight-visibility/enterprise-policies.md#require-two-step-login)策略。组织 Duo 由提供商强制执行，无法满足策略的两步登录要求。
+为所有成员启用了 Duo 的组织不应使用[要求两步登录](../../../admin-console/oversight-visibility/enterprise-policies.md#require-two-step-login)策略。组织 Duo 由提供程序强制执行，无法满足此策略的两步登录要求。
 {% endhint %}
 
 ### 在 Bitwarden 中设置 Duo <a href="#setup-duo-in-bitwarden" id="setup-duo-in-bitwarden"></a>
 
 {% hint style="warning" %}
-初始化配置和设置 Duo 后，在从 Duo 管理面板进行任何进一步的应用程序配置更改之前，为组织禁用它**非常重要**。要进行配置更改：在 Bitwarden 中禁用 Duo，在 Duo 管理面板中进行必要的更改，然后在 Bitwarden 中重新启用 Duo。
+初始化配置和设置 Duo 后，在从 Duo 管理面板进行任何进一步的应用程序配置更改之前，为组织禁用它**非常重要**。要进行配置更改，请先在 Bitwarden 中禁用 Duo，然后在 Duo 管理面板中进行必要的更改，最后在 Bitwarden 中重新启用 Duo。
 
-这是因为 Duo for organizations 目前不支持[恢复代码](../recovery-codes.md)。相反，您将需要依靠 Duo 管理面板来绕过无法访问 Duo 的成员的两步登录。在 Duo 处于活动状态时从 Duo 管理面板更改应用程序配置可能会失去绕过您或您组织的成员的两步登录的能力。为了降低这种风险，我们建议每个成员启用单独的两步登录方式。
+这是因为 Duo for organizations 目前不支持[恢复代码](../recovery-codes.md)。相反，您将需要依靠 Duo 管理面板来绕过无法访问 Duo 的成员的两步登录。在 Duo 处于活动状态时，从 Duo 管理面板更改应用程序配置可能会失去绕过您或您组织的成员的两步登录的能力。为了降低这种风险，我们建议每个成员启用[个人两步登录](two-step-login-methods.md)方式。
 {% endhint %}
 
-您必须是[组织所有者](../../../admin-console/manage-members/member-roles.md)才能为您的组织设置 Duo。要为您的组织启用 Duo 方式的两步登录：
+您必须是[组织所有者](../../../admin-console/manage-members/member-roles.md)才能为您的成员设置 Duo。要启用 Duo 方式的两步登录：
 
 1、登录到 Bitwarden 网页 App。
 
-2、使用产品切换器打开管理控制台：
+2、使用产品切换器打开 Admin Console：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png?w=1013&#x26;fm=avif" alt=""><figcaption><p>产品切换器</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png?w=1291&#x26;fm=avif" alt=""><figcaption><p>产品切换器</p></figcaption></figure></div>
 
-3、从导航栏选择**设置** → **两步登录**：
+3、从导航栏选择**设置** → **两步登录**。
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/4RhAdJgvxpRiLtv0P0XrWT/d8a4e561a5293febfbdefe121dd656ab/2024-12-02_11-21-42.png?w=1014&#x26;fm=avif" alt=""><figcaption><p>管理用于组织的 Duo</p></figcaption></figure></div>
+4、定位到 **Duo（组织）** 选项，然后选择**管理**。
 
-4、定位到 **Duo（组织）** 选项然后选择**管理**按钮。
-
-5、将提示您输入主密码以继续。
+5、输入您的主密码，然后选择**继续**。
 
 6、输入从 Duo Admin Portal 中获得的以下值：
 
-* **Integration Key** 输入到 **Client ID** 字段
-* **Secret Key** 输入到 **Client Secret** 字段
-* 输入 **API Hostname**
+* **Client ID**字段
+* **Client Secret**
+* **API Hostname**
 
-7、选择**启用**按钮。
+7、选择**开启**。一个绿色勾号 <i class="fa-check">:check:</i>  **检查图标**表明 Duo 方式的两步登录已开启。
 
-一个绿色的 `已启用` 消息将出现，表明已为您的密码库启用了 Duo。选择**关闭**按钮然后查看 **Duo** 选项上有一个绿色的勾号 (<i class="fa-check">:check:</i>) 以再次检查。
+一个绿色的 `已启用` 消息将出现，表明已为您的密码库启用了 Duo。您可以通过选择**关闭**按钮然后查看 **Duo** 选项上是否有一个绿色的勾号 (<i class="fa-check">:check:</i>) 以再次检查。
 
 {% hint style="info" %}
 在网闸 (Air-gapped) 网络上运行的自托管实例可能需要额外的设置才能保持与 Duo 的服务器通信。
@@ -174,17 +166,13 @@ Bitwarden 将仅识别具有电子邮箱地址用户名的用户。没有电子�
 
 ### 注册设备 <a href="#register-a-device" id="register-a-device"></a>
 
-设置好 Duo 后，在下次登录时，您和您的组织成员将被提示**启动 Duo**：
+设置好 Duo 后，在下次登录时，您和您的成员将被提示**启动 Duo**：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/44SjeVrDTuQPz52cBxGhCX/d8cf66018741b808349e6afbd7f0769b/2025-04-08_14-15-16.png?w=649&#x26;fm=avif" alt=""><figcaption><p>启动 Duo</p></figcaption></figure></div>
 
 您将被要求注册一个两步登录设备，请按照屏幕提示将辅助设备配置为使用 Duo（例如，要注册何种设备类型，以及是发送短信还是推送通知）。
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5Mm1G5tjfPmzs5V8obaxl1/8e2a79bbf29d5017147953bddb9e10a2/2025-04-08_14-15-43.png?w=506&#x26;fm=avif" alt=""><figcaption><p>Duo 2FA 设置</p></figcaption></figure></div>
-
-{% hint style="success" %}
-如果 Duo 没有提示您注册设备，请尝试使用隐身或隐私浏览窗口登录。
-{% endhint %}
 
 如果您尚未下载 Duo 移动 App，建议您下载：
 
@@ -195,7 +183,7 @@ Bitwarden 将仅识别具有电子邮箱地址用户名的用户。没有电子�
 
 ## 使用 Duo <a href="#use-duo" id="use-duo"></a>
 
-以下内容假设 **Duo** 是您[已启用的最高优先级方式](two-step-login-methods.md#using-multiple-methods)。对于组织成员来说，**组织层面的 Duo 始终是最优先的方式**。要使用 Duo 两步登录方式访问您的密码库：
+以下内容假设 **Duo** 是您[已启用的最高优先级方式](two-step-login-methods.md#using-multiple-methods)。对于共享密码库成员来说，**组织层面的 Duo 始终是最优先的方式**。要使用 Duo 两步登录方式访问您的密码库：
 
 1. 在任一个 Bitwarden App 上输入您的电子邮箱地址和主密码以登录您的密码库。会出现提示，要求您**启动 Duo**。启动后，将出现一个 Duo 界面，以开始您的两步登录验证。
 2. 基于您的 Duo 的配置方式，通过以下方式完成验证请求：
