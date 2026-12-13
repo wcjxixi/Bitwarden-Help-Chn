@@ -4,11 +4,11 @@
 对应的[官方文档地址](https://bitwarden.com/help/add-and-manage-trusted-emergency-contacts/)
 {% endhint %}
 
-受信任的紧急联系人是指您允许其通过[紧急访问](about-emergency-access.md)登录您的 Bitwarden 账户的人员。您可以随时添加或更新受信任的紧急联系人。
+受信任的紧急联系人是指您允许其通过[紧急访问](about-emergency-access.md)登录您的 Bitwarden 账户的人。您可以随时添加或更新受信任的紧急联系人。
 
 ## 添加受信任的紧急联系人 <a href="#add-trusted-emergency-contacts" id="add-trusted-emergency-contacts"></a>
 
-为紧急访问[添加受信任的紧急联系人](add-and-manage-trusted-emergency-contacts.md)适用于高级版用户，包括付费版组织（家庭版、团队版和企业版）的成员。如果您的组织开启了[自动确认策略](../../admin-console/oversight-visibility/enterprise-policies.md#automatic-user-confirmation)，则您的账户将**无法**使用紧急访问。
+为紧急访问[添加受信任的紧急联系人](add-and-manage-trusted-emergency-contacts.md)适用于高级版用户，包括家庭版、团队版和企业版方案的成员。如果您的组织开启了[自动确认策略](../../admin-console/oversight-visibility/enterprise-policies.md#automatic-user-confirmation)，则您的账户将**无法**使用紧急访问。
 
 要为紧急访问指定受信任的紧急联系人：
 
@@ -20,11 +20,11 @@
 
 2、选择 <i class="fa-plus">:plus:</i>**添加紧急联系人**：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3gb0Zm4K935RUmzjd62eJq/a3930a8381fe1205b655e7a7bb0eca47/2025-12-31_09-50-39.png?w=966&#x26;fm=avif" alt=""><figcaption><p>紧急访问页面</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3gb0Zm4K935RUmzjd62eJq/0e58731e66cdb36c760787051e10d903/2026-10-21_11-32-48.png?w=1086&#x26;fm=avif" alt=""><figcaption><p>紧急访问页面</p></figcaption></figure></div>
 
 3、输入您信任的紧急联系人的**电子邮箱**。受信任的紧急联系人必须拥有 Bitwarden 账户（免费版或高级版），以及必须位于相同的[服务器地理位置](../../security/server-geographies.md)：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2IEldGj87MY2IMDQpty6Vr/f0e9750c278663903be46f4a5d5a4f8c/2025-12-31_09-52-02.png?w=964&#x26;fm=avif" alt=""><figcaption><p>邀请紧急联系人</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2IEldGj87MY2IMDQpty6Vr/23e06508a810a521ee50b2fa69ff7246/2026-10-21_11-34-34.png?w=1088&#x26;fm=avif" alt=""><figcaption><p>邀请紧急联系人</p></figcaption></figure></div>
 
 4、为受信任的紧急联系人设置[**用户访问权限**](add-and-manage-trusted-emergency-contacts.md#user-access)级别：**查看**或**接管**。
 
@@ -60,7 +60,7 @@
 
 3、从下拉菜单中选择**确认**：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/jEvLxG2nmFJRnlTbcpwRO/891f14df501abae6c1e93ce57a527ec4/2025-12-31_09-53-35.png?w=966&#x26;fm=avif" alt=""><figcaption><p>确认紧急联系人</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/jEvLxG2nmFJRnlTbcpwRO/acf1d346766dbb4b4e60eb9843d0f210/2026-10-21_11-41-17.png?w=1088&#x26;fm=avif" alt=""><figcaption><p>确认紧急联系人</p></figcaption></figure></div>
 
 4、要验证受邀请的用户，请与受邀请的用户确认显示的[指纹短语](../../security/encryption/account-fingerprint-phrase.md)，然后选择**确认**。
 
@@ -100,7 +100,7 @@
 
 1、前往**设置** → **紧急访问**。
 
-2、选择 **≡**&#x83DC;单图标。
+2、选择 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> 菜单图标。
 
 3、选择**移除**。
 

@@ -42,7 +42,7 @@
   * [=紧急访问](docs/account/emergency-access/README.md)
     * [关于紧急访问](docs/account/emergency-access/about-emergency-access.md)
     * [添加 & 管理受信任的紧急联系人](docs/account/emergency-access/add-and-manage-trusted-emergency-contacts.md)
-    * [请求 & 授予紧急访问权限](docs/account/emergency-access/request-and-grant-emergency-access.md)
+    * [=请求 & 授予紧急访问权限](docs/account/emergency-access/request-and-grant-emergency-access.md)
 * [Password Manager](docs/password-manager/README.md)
   * [Password Manager 概述](docs/password-manager/password-manager-overview.md)
   * [开始使用](docs/password-manager/getting-started/README.md)
