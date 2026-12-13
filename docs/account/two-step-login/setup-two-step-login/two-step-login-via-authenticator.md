@@ -56,7 +56,7 @@ Bitwarden 两步登录可以在多个兼容设备上运行。要在其他设备�
 
 ## 使用验证器 <a href="#use-an-authenticator" id="use-an-authenticator"></a>
 
-以下内容假设**验证器 App** 是您[已启用的最高优先级方式](two-step-login-methods.md#using-multiple-methods)。要使用验证器访问您的密码库：
+以下内容假设**验证器 App** 是您[已启用的最高优先级方式](two-step-login-methods.md#using-multiple-methods)。要使用验证器两步登录方式访问您的密码库：
 
 1、在任一个 Bitwarden App 上输入您的电子邮箱地址和主密码以登录您的密码库。\
 将提示您输入来自您的验证器 App 的 6 位数验证码。

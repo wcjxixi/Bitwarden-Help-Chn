@@ -58,7 +58,7 @@ YubiKey OTP（一次性密码）方式的两步登录适用于高级用户，包
 
 ## 使用 YubiKey <a href="#use-yubikey" id="use-yubikey"></a>
 
-以下内容假设 **YubiKey** 是您[已启用的最高优先级方式](two-step-login-methods.md#using-multiple-methods)。完成以下步骤，以使用 YubiKey 访问您的密码库：
+以下内容假设 **YubiKey** 是您[已启用的最高优先级方式](two-step-login-methods.md#using-multiple-methods)。要使用 YubiKey 两步登录方式访问您的密码库：
 
 1、使用您的电子邮箱地址和主密码登录您的 Bitwarden 密码库。
 

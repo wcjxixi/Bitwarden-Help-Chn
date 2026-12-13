@@ -14,7 +14,7 @@
 
 * 将包含令牌的 SMS / 文本信息发送到移动设备上。
 * 要求提供由移动设备上的验证器 App（例如 [Bitwarden Authenticator](../../bitwarden-authenticator/bitwarden-authenticator.md)）生成的令牌。
-* 从物理安全钥匙（例如 YubiKey）中查找令牌。
+* 从物理安全密钥（例如 YubiKey）中查找令牌。
 
 ## 我该如何使用两步登录？ <a href="#how-should-i-use-two-step-login" id="how-should-i-use-two-step-login"></a>
 
@@ -50,7 +50,7 @@ Bitwarden 为免费版账户提供了多种两步登录方式，包括：
 使用我们的**设置指南**，[了解有关选项的更多信息](setup-two-step-login/two-step-login-methods.md)，或获取设置任何方式的帮助。
 
 {% hint style="info" %}
-由于 SIM 劫持等漏洞，Bitwarden 不支持 SMS 2FA。我们不建议对其他账户使用 SMS 2FA，除非它是唯一可用的方式。建议使用任何双因素而不是不使用，但大多数替代方案都比 SMS 2FA 更安全。
+由于 SIM 劫持等漏洞，Bitwarden 不支持 SMS 2FA。我们不建议对其他账户使用 SMS 2FA，除非它是唯一可用的方式。使用任何双因素都比不使用要好，但大多数替代方案都比 SMS 2FA 更安全。
 {% endhint %}
 
 ## 保护重要的网站 <a href="#securing-important-websites" id="securing-important-websites"></a>

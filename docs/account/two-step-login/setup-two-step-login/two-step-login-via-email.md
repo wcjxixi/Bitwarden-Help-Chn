@@ -46,7 +46,7 @@
 
 ## 使用电子邮箱验证 <a href="#use-email-verification" id="use-email-verification"></a>
 
-以下内容假设**电子邮箱**是您[已启用的最高优先级方式](two-step-login-methods.md#using-multiple-methods)。完成以下步骤，以使用两步登录访问您的密码库：
+以下内容假设**电子邮箱**是您[已启用的最高优先级方式](two-step-login-methods.md#using-multiple-methods)。要使用电子邮箱两步登录方式访问您的密码库：
 
 1、在任一个 Bitwarden App 上输入您的电子邮箱地址和主密码以登录您的密码库。
 

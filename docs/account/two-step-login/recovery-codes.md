@@ -22,15 +22,15 @@
 
 1、设置至少一种两步登录方式后，转到**设置** → **安全**。
 
-2、选择**两步登录**。
+2、选择**两步登录**：
 
-3、选择**查看恢复代码**：
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2IjxRoQwl1powHRhah6Bq/d6fa71f708e99ea901a3042e1875c2be/2026-11-02_09-36-01.png?w=1116&#x26;fm=avif" alt=""><figcaption><p>两步登录设置</p></figcaption></figure></div>
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2IjxRoQwl1powHRhah6Bq/39067a5fe6c53732054f323e4afb431b/Screenshot_2025-12-31_at_1.52.00%C3%A2__PM.png?w=1259&#x26;fm=avif" alt=""><figcaption><p>两步登录设置</p></figcaption></figure></div>
+3、选择**查看恢复代码**。
 
-4、输入您的主密码然后选择**继续**。您的恢复代码将出现：
+4、输入您的主密码，然后选择**继续**。您的恢复代码将出现：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/64piqJsX7vN25To16iRFIp/09e977fae9485c0764f832c6bb4b4b04/2024-12-02_11-24-35.png?w=529&#x26;fm=avif" alt=""><figcaption><p>示例恢复代码</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/64piqJsX7vN25To16iRFIp/cfaad20276fbf9022340914a4d122299/2026-10-12_15-58-24.png?w=1152&#x26;fm=avif" alt=""><figcaption><p>示例恢复代码</p></figcaption></figure></div>
 
 ## 使用您的恢复代码 <a href="#use-your-recovery-code" id="use-your-recovery-code"></a>
 
@@ -43,7 +43,7 @@
 2. 输入您的电子邮箱地址、主密码和恢复代码。
 3. 选择**提交**。
 
-您的账户详细信息和恢复代码通过身份验证后，您将登录到您的密码库，并且之前设置的所有两步登录方式都将被禁用。
+您的账户详细信息和恢复代码通过身份验证后，您将登录到您的密码库，并且之前设置的所有两步登录方式都将被停用。
 
 {% hint style="info" %}
 恢复代码不会禁用用于组织的 Duo。如果您被组织 Duo 提示锁定在密码库之外，请联系您公司的 Duo 管理员，以获得绕过此提示的帮助。
@@ -51,19 +51,19 @@
 如果您不确定 Duo 提示是个人设置的还是组织设置的，请尝试选择**使用其他两步登录方式**。
 {% endhint %}
 
-为了以后保持对您账户安全可靠的访问：
+为了确保您日后能够安全可靠地访问您的帐户：
 
 * 设置或重新激活至少一种[两步登录方式](setup-two-step-login/two-step-login-methods.md)。如果您不这样做，当您从无法识别的设备登录时，Bitwarden 将向您的账户电子邮箱发送[验证码](../log-in-and-unlock/new-device-protection.md)。
 * [保存您的新恢复代码](recovery-codes.md#save-your-recovery-code)，因为它在使用后会发生变化。
 
 ### 企业成员 <a href="#enterprise-members" id="enterprise-members"></a>
 
-当您是某个企业版组织的成员时，提交有效的恢复代码后发生的情况可能会有所不同。
+当您是某个企业版密码库的成员时，提交有效的恢复代码后发生的情况可能会有所不同。
 
 如果您的组织[要求单点登录身份验证](../../admin-console/oversight-visibility/enterprise-policies.md#require-single-sign-on-authentication)，但不[要求两步登录](../../admin-console/oversight-visibility/enterprise-policies.md#require-two-step-login)，您将被定向到 SSO 登录页面。使用您的 SSO 凭据登录然后访问您的 Bitwarden 密码库。
 
 如果您的组织[要求两步登录](../../admin-console/oversight-visibility/enterprise-policies.md#require-two-step-login)，成功使用恢复代码后会将您从组织中移除。登录后要重新加入组织：
 
-1. 设置一个新的[两步登录方式](setup-two-step-login/two-step-login-methods.md)。
+1. 设置新的[两步登录方式](setup-two-step-login/two-step-login-methods.md)。
 2. 如果您的组织还[要求单点登录身份验证](../../admin-console/oversight-visibility/enterprise-policies.md#require-single-sign-on-authentication)，请将您的 SSO 凭据重新连接到您的 Bitwarden 账户。
-3. 请求管理员或所有者在组织内[恢复您的账户](../../admin-console/manage-members/revoke-remove/temporarily-revoke-access.md#restore-access)。
+3. 请求管理员或所有者[恢复您的账户](../../admin-console/manage-members/revoke-remove/temporarily-revoke-access.md#restore-access)。
