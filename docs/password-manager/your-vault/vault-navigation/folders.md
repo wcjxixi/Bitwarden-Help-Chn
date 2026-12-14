@@ -1,15 +1,15 @@
-# 文件夹
+# =我的文件夹
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/article/folders/)
 {% endhint %}
 
-文件夹是用于通过将登录、支付卡、身份和安全笔记集中在一起来组织您的个人密码库的结构。使用文件夹可以方便您查找密码库项目，并且在 Bitwarden App 中，文件夹会按字母顺序排列。
+使用**我的文件夹**可以将您的存密码库项目按相关类别进行整理，从而方便您快速查找。任何密码库项目都可以添加到文件夹中，包括[已与您共享的组织共享密码库项目](../../organization-members/sharing.md)。
 
-任何密码库项目都可以添加到文件夹中，包括[组织已与您共享的项目](../../organization-members/sharing.md)。如果您通过组织共享项目，请务必注意，文件夹仅为您个人组织密码库项目；其他组织成员可以设置不同的文件夹布局。详细了解[文件夹与集合有何不同](../../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)。
+如果您拥有共享密码库的访问权限，请务必了解，**我的文件夹**仅**为您**个人整理密码库项目；其他组织成员可以设置不同的文件夹布局。此外，[共享文件夹](../../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)与**我的文件夹**是不同的。
 
 {% hint style="success" icon="lightbulb" %}
-当从筛选器菜单中选择**所有密码库**时，添加到某个文件夹的项目仍会出现在您的密码库中，删除文件夹并**不会**删除该文件夹中的项目。删除文件夹是永久性的，删除后，文件夹将无法恢复。
+添加到某个文件夹的项目在您查看**所有项目**时仍会出现在您的密码库中，删除文件夹并**不会**删除该文件夹中的项目。删除文件夹是永久性的，删除后，文件夹将无法恢复。
 {% endhint %}
 
 ## 创建文件夹 <a href="#create-a-folder" id="create-a-folder"></a>
@@ -18,13 +18,13 @@
 
 {% tabs %}
 {% tab title="网页密码库" %}
-要创建文件夹，请选择 <i class="fa-plus">:plus:</i>**新增**按钮然后从下拉菜单选择**文件夹**：
+要创建文件夹，请导航至**我的文件夹**，然后选择 <i class="fa-plus">:plus:</i>**添加**，接着在打开的对话框中输入文件夹名称：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3BvTWidqL4xWQvFqBSiJIR/d68bc851d44df1b571eed16366159e0c/2024-12-02_13-50-55.png?w=1038&#x26;fm=avif" alt=""><figcaption><p>新增文件夹</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/4Da1qxe1QppsFid6Ul1bQO/5cb88849a188cfa33053716727e8f726/2026-11-11_15-56-43.png?w=1130&#x26;fm=avif" alt=""><figcaption><p>新增文件夹</p></figcaption></figure></div>
 
-创建后，您可以随时通过选择此文件夹然后单击 <i class="fa-pen">:pen:</i>**铅笔**图标来重命名或删除文件夹：
+创建文件夹后，您可以随时使用其 <i class="fa-pen-to-square">:pen-to-square:</i>**编辑**图标来重命名文件夹，该图标会打开编辑对话框。您一次只能编辑一个文件夹。要删除文件夹，请从编辑对话框、文件夹选项菜单或表格中选择**删除**，然后在出现提示时确认。要一次删除多个文件夹，请选择它们然后使用批量处理栏：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1aG4313JkmkBvot45gZvEr/a7dc45d314407131948216acc2b2444d/2024-12-02_16-15-07.png?w=993&#x26;fm=avif" alt=""><figcaption><p>编辑或删除文件夹</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1aG4313JkmkBvot45gZvEr/fe8f14b2a431d64316dfcb8777bbccc9/2026-11-11_15-56-431.png?w=1130&#x26;fm=avif" alt=""><figcaption><p>编辑或删除文件夹</p></figcaption></figure></div>
 {% endtab %}
 
 {% tab title="浏览器扩展" %}
@@ -62,7 +62,7 @@ bw create folder <foldername>
 {% endtab %}
 {% endtabs %}
 
-删除文件夹不会删除其中包含的任何密码库项目，也不会删除嵌套在其中的其他文件夹或其内容。
+删除文件夹不会删除其中包含的任何密码库项目，也不会删除嵌套在其下的其他文件夹或及其内容。
 
 {% hint style="info" %}
 如果您是某个组织的成员，在**筛选器**菜单中，集合将显示在文件夹的下方。

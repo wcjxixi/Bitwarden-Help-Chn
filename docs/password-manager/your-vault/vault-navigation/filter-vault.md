@@ -42,3 +42,22 @@
 使用带有 `--organizationid` 选项（该选项可以接受组织标识符或 `null` 值）的 `bw list` 命令，可以按密码库列出项目。[了解更多](../../developer-tools/cli/password-manager-cli.md#list)。
 {% endtab %}
 {% endtabs %}
+
+## 应用的过滤条件 <a href="#applied-filters" id="applied-filters"></a>
+
+您应用的筛选条件会以标签的形式显示在项目列表的标题栏中，以方便您随时查看当前应用的筛选条件。点击标签即可移除该筛选条件。
+
+您可以组合使用筛选条件来进一步缩小列表范围，例如将**类型**筛选条件与**共享文件夹**筛选条件结合使用。
+
+## 浏览过程筛选仍然有效 <a href="#filters-persist-as-you-navigate" id="filters-persist-as-you-navigate"></a>
+
+在网页 App 和桌面 App 中，即使您在会话期间浏览密码库中的项目，筛选条件会保持生效。如果您离开项目列表后再返回，筛选条件也仍然有效。
+
+在浏览器扩展中，您选择的密码库会在您切换页面和会话时被记住，因此扩展不再重置为**所有项目**。每个密码库的筛选条件都是单独保存的：您在一个密码库中应用的筛选条件不会应用到其他密码库。
+
+Bitwarden App 之间的密码库和筛选设置并不共享。例如，在网页 App 中应用的筛选条件不会应用到浏览器扩展中。
+
+## 键盘快捷键 <a href="#keyboard-shortcuts" id="keyboard-shortcuts"></a>
+
+* `Ctrl/Cmd` + `F`：将焦点移至密码库搜索框。在网页 App 中，此功能用于代替浏览器的页面内查找工具。
+* `Esc`：在筛选菜单中，按一次可清除搜索文本，再按一次可关闭菜单。
