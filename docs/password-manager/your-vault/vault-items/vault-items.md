@@ -186,7 +186,7 @@ Bitwarden 浏览器扩展提供了多种[自动填充](../../autofill/autofill-f
 {% tab title="桌面端" %}
 要归档项目：
 
-1、使用您想要归档的项目的 <i class="fa-ellipsis">:ellipsis:</i>选项菜单，然后选择**归档**：
+1、使用您想要归档的项目的  <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> 选项菜单，然后选择**归档**：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2CsQz1pb2n2HQ46J70UcEr/92990720145ac9b0b07e2fc0a8b91e41/2026-11-09_14-41-10.png?w=1298&#x26;fm=avif" alt=""><figcaption><p>使用桌面 App 归档</p></figcaption></figure></div>
 

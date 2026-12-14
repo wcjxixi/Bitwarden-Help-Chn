@@ -1,4 +1,4 @@
-# =我的文件夹
+# 我的文件夹
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/article/folders/)
@@ -62,59 +62,67 @@ bw create folder <foldername>
 {% endtab %}
 {% endtabs %}
 
-删除文件夹不会删除其中包含的任何密码库项目，也不会删除嵌套在其下的其他文件夹或及其内容。
+删除文件夹不会删除其中包含的任何密码库项目，也不会删除嵌套在其下的其他文件夹或及其内容。但是，文件夹本身将被永久删除。嵌套在其下的文件夹将不再嵌套；请参阅下方的嵌套文件夹部分。
 
 {% hint style="info" %}
-如果您是某个组织的成员，在**筛选器**菜单中，集合将显示在文件夹的下方。
+如果您是某个共享密码库的成员，您可以按**共享文件夹**或「我的文件夹」筛选项目。
 
-文件夹和集合之间有相似之处。**文件夹用于组织个人密码库的项目**（但可以包含[共享的项目](../../organization-members/sharing.md)），仅供您个人使用，而集合则用于在组织成员之间共享。
+「我的文件夹」和共享文件夹之间有一些相似之处。**「我的文件夹」用于整理您的个人密码库**（但可以包含[共享的项目](../../organization-members/sharing.md)），仅供您个人使用，而共享文件夹则用于与共享密码库成员共享。
 {% endhint %}
 
 ### 嵌套文件夹 <a href="#nested-folders" id="nested-folders"></a>
 
-文件夹可以「嵌套」，以便在密码库中合理地组织它们。嵌套文件夹的层数没有限制，但创建太多层次可能会破坏密码库的界面。
+文件夹可以「嵌套」，以便在密码库中合理地组织它们。嵌套文件夹的层数没有限制，但创建过多层级可能会破坏密码库的界面。
 
 {% hint style="info" %}
-在「父」文件夹中进行检索不会将嵌套在其中的文件夹中的项目作为潜在检索结果包括在内。更多信息，请参阅[检索密码库](search-vault.md)。
+在「父」文件夹中进行搜索不会将嵌套在其中的文件夹中的项目包含在潜在的搜索结果中。更多信息，请参阅[搜索密码库](search-vault.md)。
 {% endhint %}
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5blNMg0hJ9XW3Ts2qPRzF5/7a2bdfb7672c04a1a1fbae1068b8b422/2024-12-02_16-18-48.png?w=932&#x26;fm=avif" alt=""><figcaption><p>嵌套文件夹</p></figcaption></figure></div>
+要创建嵌套文件夹，选择 <i class="fa-plus">:plus:</i>**添加**新的文件夹。在对话框中，使用**嵌套文件夹**选项以创建嵌套文件夹。
 
-要创建一个嵌套文件夹，给新的文件夹起一个名称，这个名称需包括「父」文件夹，后面使用一个正斜线 (`/`) 分隔符，例如 `Personal/Email`。
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1wL6Ic2z7gVUvYVK2WKZZN/bd20576263b5c9ae8f73d0478d50e7cd/Nested_folder.png?w=576&#x26;fm=avif" alt=""><figcaption><p>嵌套文件夹</p></figcaption></figure></div>
 
-如果没有相应的「父」文件夹名称，则该文件夹不会被嵌套，其标题将完整显示。
+重命名或删除父文件夹不会影响其下嵌套的文件夹。由于嵌套文件夹的名称与其父文件夹的名称匹配，因此，如果您重命名或删除名为 `Finance` 的文件夹，则名为 `Finance/Analysis` 的文件夹将不再嵌套，而是显示其完整名称。要重新嵌套，请将其重命名为与父文件夹的新名称匹配，或者创建一个与原父文件夹名称相同的文件夹。
+
+## 浏览「我的文件夹」 <a href="#browse-my-folders" id="browse-my-folders"></a>
+
+在网页 App 中，**我的文件夹**页面会列出您的顶级文件夹。如果某个文件夹内还嵌套有其他文件夹，其副标题会显示嵌套文件夹的数量。
+
+选择一个文件夹，即可查看其内部嵌套的文件夹，它会以卡片的形式显示在页面顶部。您可以继续选择文件夹向下浏览，并使用页面顶部的面包屑导航返回上一级。
+
+每个密码库项目只能位于一个文件夹中。
 
 ## 移动项目到文件夹 <a href="#move-items-to-a-folder" id="move-items-to-a-folder"></a>
 
-在密码库中创建文件夹后，可以通过以下几种方式将项目移动到其中：
+创建文件夹后，可以通过以下几种方式将项目移动到该文件夹：
 
 {% tabs %}
 {% tab title="网页密码库" %}
 对于网页密码库，可以任选其一：
 
-* 导航到**添加**项目或**编辑**项目界面，从**文件夹**下拉菜单中选择您的新文件夹，然后**保存**您的项目：
+* 导航到**编辑**项目界面，从**我的文件夹**下拉菜单中选择您的新文件夹，然后**保存**您的项目：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/4VfciDIbEZZFAG1AXbRf3S/275100f866612da15b4714adea8f1944/2024-12-02_16-20-15.png?w=1205&#x26;fm=avif" alt=""><figcaption><p>移动项目到文件夹</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/4VfciDIbEZZFAG1AXbRf3S/ff80713d3dac82617f15f2cd16a1fd0c/Move_item_to_a_Folder.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>移动项目到文件夹</p></figcaption></figure></div>
 
-* 导航到**密码库**视图，选择要移动的项目，然后使用操作栏选择 <i class="fa-folder">:folder:</i>**添加到文件夹**按钮。在「移动所选」对话框中，选择要将项目移动到的文件夹：
+* 导航到**所有项目**视图，选择要移动的项目，然后使用操作栏选择 <i class="fa-folder">:folder:</i>**添加到文件夹**按钮。在「移动所选」对话框中，选择要将项目移动到的文件夹：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7zQPzdrcVIbPeX5E8LqTq/e1554b6cc22a5d50029ab8c5e61940f5/add_to_folder_bar.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>移动项目到文件夹</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6y6DNEI3xUKBh7BnKyNNur/d9804a9a64ee0381eca54c08607d1a26/Move_items_to_a_Folder.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>移动项目到文件夹</p></figcaption></figure></div>
 {% endtab %}
 
 {% tab title="浏览器扩展" %}
-打开要移动的密码库项目，选择**编辑**按钮，使用**文件夹**下拉菜单选择文件夹，完成后选择**保存**：
+打开要移动的密码库项目，选择**编辑**按钮，使用我**的文件夹**下拉菜单选择一个文件夹，完成后选择**保存**：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6b8EOCtuuHmulnNQNJmWWk/f24c97777972b15ee5000e575f2b242c/2024-10-29_11-48-18.png?w=961&#x26;fm=avif" alt=""><figcaption><p>移动项目到文件夹</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6b8EOCtuuHmulnNQNJmWWk/cfb1b82bf0433e818391fb6e6fccccbf/move_item_to_a_folder_browser.png?w=475&#x26;fm=avif" alt=""><figcaption><p>移动项目到文件夹</p></figcaption></figure></div>
 {% endtab %}
 
 {% tab title="桌面端" %}
-选择要移动的项目，然后使用操作栏选择 <i class="fa-folder">:folder:</i>**添加到文件夹**按钮。在「移动所选」对话框中，选择要将项目移动到的文件夹：
+选择要移动的项目旁边的 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> 选项菜单，然后选择 <i class="fa-pen-to-square">:pen-to-square:</i>**编辑**按钮。从**我的文件夹**下拉菜单中选择一个新文件夹，然后**保存**项目：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/63jzyM75IRzhAbw5nNzMHx/cf70c299326b410b9345a7a047560fae/desktop_folder.png?w=1281&#x26;fm=avif" alt=""><figcaption><p>移动项目到文件夹</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/63jzyM75IRzhAbw5nNzMHx/1a23717fe5e34c34e05d3674b600466f/Add_an_item_to_a_folder_desktop.png?w=1345&#x26;fm=avif" alt=""><figcaption><p>移动项目到文件夹</p></figcaption></figure></div>
 {% endtab %}
 
 {% tab title="移动端" %}
-打开要移动的密码库项目，点击**文件夹**下拉菜单，然后选择要将项目移动到的文件夹：
+打开要移动的密码库项目，点击**我的文件夹**下拉菜单，然后选择要将项目移动到的文件夹：
 
 <div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/169hAtd0PhW3BcYlSPy6vn/2618596e36941b06dabcb766327b664b/2025-01-22_09-44-03.png?w=712&#x26;fm=avif" alt=""><figcaption><p>移动项目到文件夹</p></figcaption></figure></div>
 {% endtab %}
@@ -134,11 +142,11 @@ bw get item 7ac9cae8-5067-4faf-b6ab-acfd00e2c328 | jq '.folderId="3d9cecac-71a2-
 * 使用 [jq 之类的命令行 JSON 处理器](https://stedolan.github.io/jq/)操作 JSON 对象（特别是 `folderId` 属性）。
 * 使用 `encode` 命令对 JSON 对象的更改进行编码。
 
-如果您不熟悉对这些部件的使用，请参阅 Bitwarden [CLI 文档](../../developer-tools/cli/password-manager-cli.md)。
+如果您不熟悉这些部件的使用，请参阅 Bitwarden [CLI 文档](../../developer-tools/cli/password-manager-cli.md)。
 {% endhint %}
 {% endtab %}
 {% endtabs %}
 
 {% hint style="success" icon="lightbulb" %}
-[组织已与您共享](../../organization-members/sharing.md)的项目可以添加到您的文件夹中，这样做只会影响该项目在您的个人密码库中的显示方式（即，将项目添加到文件夹不会授予任何人对该文件夹的访问权限，也不会改变它是否在他们的密码库中的某个文件夹中）。
+[组织已与您共享](../../organization-members/sharing.md)的项目可以添加到您的文件夹中，这样做只会影响该项目在您的个人密码库中的显示方式（例如，将项目添加到文件夹不会授予任何人对该文件夹的访问权限，也不会改变它是否在其个人密码库中的某个文件夹中）。
 {% endhint %}
