@@ -44,7 +44,7 @@ Bitwarden 网页 App 为个人用户和管理员提供了最丰富的 Bitwarden 
 
 3、从**文件夹**下拉菜单中，选择要添加此项目的文件夹名称（例如，我们之前创建的 `Important Logins` 文件夹）。
 
-4、输入您的**用户名**和**密码**。现在，请输入您**现有的**密码，我们稍后会帮助您[用更强的密码替换它](getting-started-webvault.md#generate-a-strong-password)。
+4、输入您的**用户名**和**密码**。现在，请输入您**现有的**密码，我们稍后会帮助您[用更强大的密码替换它](getting-started-webvault.md#generate-a-strong-password)。
 
 5、在**网站 (URI)** 字段中，输入网站的 URL（例如 `https://accounts.google.com`）。如果您不知道要使用哪个 URL，请导航到网站的登录界面，然后从地址栏中复制它。
 

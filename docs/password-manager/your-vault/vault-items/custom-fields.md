@@ -4,11 +4,11 @@
 对应的[官方文档地址](https://bitwarden.com/help/article/custom-fields/)
 {% endhint %}
 
-自定义字段适用于任何[项目类型](vault-items.md)，它允许您可以在密码库项目中存储额外的结构良好的数据字段。自定义字段保存为 `Name:Value` 对，它可以是这四种类型之一：
+自定义字段适用于任何[密码库项目类型](vault-items.md)，它允许您可以在密码库项目中存储额外的结构化的数据字段。自定义字段以 `Name:Value` 对的形式保存，它可以是这四种类型之一：
 
 * **文本型**：存储自由格式的输入（文本、数字等）的字段值
-* **隐藏型**：存储从视图中隐藏的自由格式输入的字段值（对于使用[隐藏密码访问控制](../../../admin-console/manage-members/member-roles.md)的组织特别有用）
-* **复选框型**：（有些客户端上叫**布尔型**）存储布尔值（真/假）的字段值
+* **隐藏型**：存储从视图中隐藏的自由格式输入的字段值（对于使用[隐藏密码权限](../../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的共享密码库特别有用）
+* **复选框型**：（某些客户端上叫**布尔型**）存储布尔值（真/假）的字段值
 * **链接型**：链接到项目的用户名或密码的字段值。指定[正确的字段名称](custom-fields.md#custom-field-names)后，链接型自定义字段可用于解决浏览器扩展无法自动填充特定站点的用户名和密码的问题（[了解更多](../../autofill/more-autofill-options/auto-fill-custom-fields.md#using-linked-custom-fields)）。
 
 {% hint style="success" icon="lightbulb" %}
@@ -23,31 +23,27 @@
 
 可以在任何 Bitwarden 客户端中使用**编辑项目**面板中的**自定义字段**部分将自定义字段添加到密码库项目：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/NoGCwyAZcnzss1EeYXKD1/23a7e619dfdcb4baa023f54923335050/2024-12-02_14-52-43.png?w=1038&#x26;fm=avif" alt=""><figcaption><p>网页 App 中的自定义字段</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/NoGCwyAZcnzss1EeYXKD1/180e4ab09327fa9a827501f15735858b/Custom_fields_in_web_app.png?w=738&#x26;fm=avif" alt=""><figcaption><p>网页 App 中的自定义字段</p></figcaption></figure></div>
 
 ### 自定义字段名称 <a href="#custom-field-names" id="custom-field-names"></a>
 
-指定的**名称**对于成功[自动填充自定义字段](../../autofill/more-autofill-options/auto-fill-custom-fields.md)很重要。对于浏览器扩展，您可以使用上下文菜单中的**复制自定义字段名称**选项快速获取正确的字段名称（在大多数情况下，通过右键单击表单元素）：
+指定的**名称**对于成功[自动填充自定义字段](../../autofill/more-autofill-options/auto-fill-custom-fields.md)很重要。使用 Bitwarden 浏览器扩展，您可以使用上下文菜单中的**复制自定义字段名称**选项快速获取正确的字段名称（在大多数情况下，通过右键单击表单元素即可）：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5nnPLqyzgAhDCinQNB0uUC/a721194f39f0a8fa919066d73ff9e2c8/2024-10-29_10-50-34.png?w=980&#x26;fm=avif" alt=""><figcaption><p>复制自定义字段名称</p></figcaption></figure></div>
 
-选择此上下文菜单选项将复制表单元素的 `id`、`name`、`aria-label` 或 `placeholder` 的值（按优先顺序）。
+选择此上下文菜单选项将复制表单元素的 `id`、`name`、`aria-label` 或 `placeholder` 的值（按此优先顺序）。
 
 保存自定义字段后，您可以[从浏览器扩展中自动填充它](../../autofill/more-autofill-options/auto-fill-custom-fields.md)。
 
 #### 手动查找自定义字段名称 <a href="#find-custom-field-names-manually" id="find-custom-field-names-manually"></a>
 
-如果您不使用浏览器扩展，查找字段名称的最佳方法是使用网页浏览器的开发人员工具，如下面的示例所示：
+如果您不使用浏览器扩展，查找字段名称的最佳方法是使用网页浏览器的开发人员工具。要定位自定义字段名称：
 
-{% embed url="https://vimeo.com/1139125687?fe=cm&fl=pl" %}
-
-要定位自定义字段名称：
-
-1、在带有自定义字段的网页上，右键单击要自动填充的字段并选择**检查**。HTML 元素将打开并在开发人员控制台中突出显示。
+1、在带有自定义字段的网页上，右键单击要自动填充的字段，然后选择**检查**。HTML 元素将打开并在开发人员控制台中高亮显示。
 
 2、查找并复制元素 `id`（查找 `id="xxx"`，其中 `xxx` 是元素的 `id` 值）。
 
-3、在对应的密码库项目的**自定义字段**部分，选择适当的字段类型，然后选择 <i class="fa-plus">:plus:</i>**新增自定义字段**按钮：
+3、在对应的密码库项目的**自定义字段**部分，选择适当的字段类型，然后选择 <i class="fa-plus">:plus:</i>**新增自定义字段**按钮。
 
 4、在**名称**字段中粘贴已复制的元素 `id`。
 
