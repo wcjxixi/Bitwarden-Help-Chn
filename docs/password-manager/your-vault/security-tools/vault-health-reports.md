@@ -4,39 +4,39 @@
 对应的[官方文档地址](https://bitwarden.com/help/article/reports/)
 {% endhint %}
 
-密码库健康报告可用于评估 Bitwarden 个人或组织密码库的安全性。「重复使用的密码」和「弱密码」等报告可在客户端本地运行。这样就可以在 Bitwarden 无法访问未加密版本数据的情况下识别出违规项目。
+密码库健康报告可用于评估 Bitwarden 个人或共享密码库的安全性。诸如「重复使用的密码」和「弱密码」等报告可在客户端本地运行。这样，即使 Bitwarden 无法访问这些未加密版本数据，也能识别出违规项目。
 
 {% hint style="info" %}
-大多数密码库健康报告适用于高级版用户，包括付费版组织（家庭版、团队版或企业版）的成员。但[数据泄露报告](vault-health-reports.md#data-breach-report-individual-vaults-only)对所有用户都是免费的。
+大多数密码库健康报告适用于高级版用户，包括付费版方案（家庭版、团队版或企业版）的成员。但[数据泄露报告](vault-health-reports.md#data-breach-report-individual-vaults-only)对所有用户都是免费的。
 {% endhint %}
 
 ## 查看报告 <a href="#view-a-report" id="view-a-report"></a>
 
-个人密码库报告会扫描保存到您个人密码库中的项目，以及您有权访问的组织项目。组织报告将扫描您组织集合中的项目，所有者和管理员可从 Admin Console 访问这些报告。
+个人密码库报告会扫描保存到您个人密码库中的项目，以及您拥有访问权限的共享项目。组织级报告将扫描共享密码库中的项目，并且只有所有者和管理员可以从 Admin Console 访问这些报告。
 
 ### 运行个人密码库报告 <a href="#run-an-individual-vault-report" id="run-an-individual-vault-report"></a>
 
-登录到网页 App 然后从导航栏选择**报告**。然后选择要运行的报告：
+登录到网页 App 然后从导航栏选择**工具** → **报告**。然后选择一个要运行的报告：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/JcoKvP7eLrZHUEKmjTqgc/0213680bf5546cfc7df498d9931c8d2f/2024-12-02_16-29-59.png?w=1204&#x26;fm=avif" alt=""><figcaption><p>报告页面</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/JcoKvP7eLrZHUEKmjTqgc/42f4d2e7388ad8c7378e01877a4b024c/2026-10-14_11-57-57.png?w=1221&#x26;fm=avif" alt=""><figcaption><p>报告页面</p></figcaption></figure></div>
 
-### 运行组织密码库报告 <a href="#run-an-organization-vault-report" id="run-an-organization-vault-report"></a>
+### 运行组织级密码库报告 <a href="#run-an-organization-vault-report" id="run-an-organization-vault-report"></a>
 
-从 Admin Console 访问组织密码库报告：
+从 Admin Console 访问组织级密码库报告：
 
 1、登录到 Bitwarden 网页 App，然后打开 Admin Console：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png?w=1013&#x26;fm=avif" alt=""><figcaption><p>产品切换器</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png?w=1291&#x26;fm=avif" alt=""><figcaption><p>产品切换器</p></figcaption></figure></div>
 
 2、导航到**报告** → **报告**。
 
 3、选择一个要运行的报告：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5POQmt3TrEgfFzRNwHancg/9a67882a07d8894747ebb5bc3bbdcaae/2024-12-02_16-31-14.png?w=1205&#x26;fm=avif" alt=""><figcaption><p>组织报告</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5POQmt3TrEgfFzRNwHancg/27b72d13c791b473c9639eb4c6dc9438/2026-10-14_12-00-51.png?w=1225&#x26;fm=avif" alt=""><figcaption><p>组织级报告</p></figcaption></figure></div>
 
 ## 可用的报告 <a href="#available-reports" id="available-reports"></a>
 
-报告可从个人密码库的**报告**页面或管理控制台的**报告** → **报告**页面获取。
+以下报告可从个人密码库的**报告**页面或 Admin Console 的**报告** → **报告**页面获取。
 
 ### 暴露的密码 <a href="#exposed-passwords" id="exposed-passwords"></a>
 
@@ -44,13 +44,13 @@
 
 该报告使用受信任的网络服务在已知泄露密码的数据库中检索您所有密码哈希值的前 5 位，然后，将返回的匹配的散列列表与您的密码的完整散列列表进行本地比较。这种比较只在本地进行，以保护你的 [_k_-匿名性](https://zh.wikipedia.org/wiki/K-%E5%8C%BF%E5%90%8D%E6%80%A7)。
 
-被识别后，您应该为违规账户或服务创建一个新的密码。
-
 {% hint style="success" icon="lightbulb" %}
 **为什么要使用密码哈希值的前 5 位？**
 
 如果此报告使用您的实际密码来执行，那这些密码是否暴露并不重要了，因为您主动将其泄露给此服务了。并且这个报告的结果并不意味着您的个人账户已被泄露，只是您使用的密码已经在这些暴露的密码数据库中被发现，您应该避免使用泄露的密码和非唯一的密码。
 {% endhint %}
+
+被识别后，您应该为违规账户或服务创建一个新的密码。
 
 ### 重复使用的密码 <a href="#reused-passwords" id="reused-passwords"></a>
 
@@ -85,15 +85,13 @@
 
 ### 成员访问权限 <a href="#member-access" id="member-access"></a>
 
-「成员访问权限」报告显示每个用户有权访问的**群组**、**集合**和**项目**的总数：
+「成员访问权限」报告显示每个用户可以访问的**群组**、**共享文件夹**和**项目**的总数：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/4oNfzpIcDwn2XjUgG0lPG3/a51bac815082055fdd6f47a40937b72d/2024-09-10_16-13-31.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>成员访问权限报告</p></figcaption></figure></div>
-
-要定位特定人员，请在**搜索成员**字段中输入他们的电子邮箱。选择相邻的 <i class="fa-file-export">:file-export:</i>**导出图标**以下载包含每个成员详细信息的 `.csv` 文件，其中包含：
+要定位特定人员，请在**搜索成员**字段中输入他们的电子邮箱。选择旁边的 <i class="fa-file-export">:file-export:</i>**导出图标**以下载包含每个成员详细信息的 `.csv` 文件，其中包含：
 
 * 基本账户详细信息，包括其**名称**以及是否启用了**两步登录**或**账户恢复**
 * 他们的**群组**分配情况
-* 他们可以访问哪些**集合**以及拥有的[**集合权限**](../../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)级别
+* 他们可以访问哪些**共享文件夹**以及拥有的[**共享文件夹权限**](../../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)级别
 * 成员可以访问的**总计项目**数量
 
 {% hint style="success" icon="lightbulb" %}
@@ -111,7 +109,7 @@
 HIBP 将「泄漏」定义为「通常是由于访问控制不足或软件的安全弱点造成数据在脆弱的系统中无意中暴露的事件」。更多信息，请参阅 [HIBP 常见问题文档](https://haveibeenpwned.com/FAQs)。
 
 {% hint style="info" %}
-如果您是自托管 Bitwarden，想要在您的实例中运行数据泄露报告，您需要购买 HIBP 订阅密钥，该密钥将授权您对 API 进行调用。可以[在此处](https://haveibeenpwned.com/API/Key)购买此密钥。
+如果您是自托管 Bitwarden，想要在您的实例中运行「数据泄露」，您需要购买 HIBP 订阅密钥，该密钥将授权您对 API 进行调用。可以[在此处](https://haveibeenpwned.com/API/Key)购买此密钥。
 
 拥有此密钥后，打开 `./bwdata/env/global.override.env` 并将 `globalSetting__hibpApiKey=` 的占位符值 `REPLACE` 替换为您购买的 API 密钥：
 
