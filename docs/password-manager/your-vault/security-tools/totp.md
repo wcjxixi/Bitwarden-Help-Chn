@@ -4,10 +4,10 @@
 对应的[官方文档地址](https://bitwarden.com/help/integrated-authenticator/)
 {% endhint %}
 
-Password Manager 内置身份验证器，可直接在您的密码库中生成用于[两步登录](../../../account/two-step-login/setup-two-step-login/two-step-login-methods.md)的验证码，无需打开单独的 App 然后手动输入验证码。它使用 SHA-1 生成 6 位数的[基于时间的一次性密码](https://en.wikipedia.org/wiki/Time-based_One-time_Password_algorithm) (TOTP)，每 30 秒轮换一次。
+Password Manager 包含一个集成的身份验证器，可直接在您的密码库中生成用于[两步登录](../../../account/two-step-login/setup-two-step-login/two-step-login-methods.md)的验证码，无需打开单独的 App 手动输入验证码。它使用 SHA-1 生成 6 位数的[基于时间的一次性密码](https://en.wikipedia.org/wiki/Time-based_One-time_Password_algorithm) (TOTP)，每 30 秒轮换一次。
 
 {% hint style="info" %}
-在 Password Manager 集成的身份验证器中密钥存储适用于所有账户。但 TOTP 验证码的生成适用于高级版或付费版组织（家庭版、团队版或企业版）成员资格。
+在 Password Manager 集成的身份验证器中密钥存储适用于所有账户。但 TOTP 验证码的生成适用于高级版用户和付费共享密码库（家庭版、团队版或企业版）成员。
 
 > **\[译者注]**：
 >
@@ -22,11 +22,11 @@ Bitwarden 提供两种身份验证器：Password Manager 集成的身份验证�
 
 在 Bitwarden Password Manager 中，有三种方法可以为密码库的登录项目设置 TOTP 生成：
 
-* 从 Bitwarden 移动 App 或浏览器扩展[扫描二维码](totp.md#scan-a-qr-code)
-* 从任一个 Bitwarden App [手动输入安全密钥](totp.md#manually-add-a-secret)
+* 从 Bitwarden 移动 App 或浏览器扩展[扫描二维码](totp.md#scan-a-qr-code)。
+* 从任一个 Bitwarden App [手动输入安全密钥](totp.md#manually-add-a-secret)。
 * 使用 Bitwarden Authenticator App [同步代码](../../../bitwarden-authenticator/totp-sync.md)，使 TOTP 也出现在 Password Manager 中。
 
-设置完成后，集成身份验证将持续每 30 秒轮换生成 6 位数的 TOTP，您可以将其作为两步登录连接网站或 App 辅助步骤。您可以随时使用**编辑项目**界面上的 <i class="fa-camera">:camera:</i> 相机图标来更新 TOTP 种子。
+设置完成后，集成身份验证将持续每 30 秒轮换生成 6 位数的 TOTP，您可以将其作为连接网站或 App 的两步登录的辅助步骤。您可以随时使用**编辑项目**界面上的 <i class="fa-camera">:camera:</i> **相机**图标来更新 TOTP 种子。
 
 ### 扫描二维码 <a href="#scan-a-qr-code" id="scan-a-qr-code"></a>
 
@@ -48,7 +48,7 @@ Bitwarden 提供两种身份验证器：Password Manager 集成的身份验证�
 {% tab title="浏览器扩展" %}
 1、**编辑**要为其生成 TOTP 的密码库项目。
 
-2、选择 <i class="fa-camera">:camera:</i>**TOTP**。它将从当前网页扫描验证器二维码。完整的二维码必须在屏幕上可见。
+2、选择 <i class="fa-camera">:camera:</i>**TOTP**。它将扫描当前网页的验证器二维码。完整的二维码必须在屏幕上可见。
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7vTPBRNX8Q1xxOZsqFxWBQ/3a91391f5c233743b8f6be509086f895/2024-10-29_11-04-36.png?w=966&#x26;fm=avif" alt=""><figcaption><p>浏览器扩展 TOTP 扫描</p></figcaption></figure></div>
 
@@ -89,25 +89,25 @@ Bitwarden 浏览器扩展和 iOS（版本 18.0+）会自动填充您的 TOTP 代
 
 所有 Bitwarden App 都会在密码库项目中显示轮换的 TOTP 代码，其可以像用户名或密码一样将其复制和粘贴：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/41IqtUVMLh7MLxwwNU2ZpD/b9fc56ddc82ab78130305c0751aac0ca/2024-12-02_14-55-24.png?w=1038&#x26;fm=avif" alt=""><figcaption><p>复制 TOTP 代码</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/41IqtUVMLh7MLxwwNU2ZpD/7c676de2934a5e42f4af409fa994243c/Copy_a_TOTP_code.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>复制 TOTP 代码</p></figcaption></figure></div>
 
 首次打开 Bitwarden App 时，选择**验证码**以显示您的密码库中所有活动的 TOTP：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3MRb58qhCFvVHVjPaxMk6R/227fae64af8e1a13e6c86a74412929eb/2025-01-21_17-13-12.png?w=716&#x26;fm=avif" alt=""><figcaption><p>移动端的验证码</p></figcaption></figure></div>
 
 {% hint style="success" icon="lightbulb" %}
-只要您登录了您的 Bitwarden 密码库，即使您的设备离线，生成的代码也是可用的。
+只要您登录了您的 Bitwarden 密码库，即使您的设备离线，生成的代码依然可用。
 {% endhint %}
 
 ### 故障排除 <a href="#troubleshooting" id="troubleshooting"></a>
 
-TOTP 代码是根据您设备的系统时钟生成的。如果您生成的代码无效不起作用，最可能的原因是您的设备时钟与 Bitwarden 服务器的时钟不同步。要重新同步设备上的时钟：
+TOTP 代码是根据您设备的系统时钟生成的。如果您生成的代码无效或无法使用，最可能的原因是您的设备时钟与 Bitwarden 服务器的时钟不同步。要重新同步您设备的时钟：
 
 {% tabs %}
 {% tab title="Windows" %}
-导航到**开始** → **设置** → **时间和语言** → **日期和时间**，关闭**自动设置时间**选项然后重新打开。
+导航到**开始** → **设置** → **时间和语言** → **日期和时间**，关闭**自动设置时间**选项，然后将其重新打开。
 
-如果这不起作用，请使用以下 PowerShell 命令设置您的时区，务必将时区名称替换为[此列表](https://learn.microsoft.com/zh-cn/windows-hardware/manufacture/desktop/default-time-zones?view=windows-11#time-zones)中正确的时区名称，然后重新启动计算机：
+如果此方法无效，请使用以下 PowerShell 命令设置您的时区，务必将时区名称替换为[此列表](https://learn.microsoft.com/zh-cn/windows-hardware/manufacture/desktop/default-time-zones?view=windows-11#time-zones)中正确的时区名称，然后重新启动计算机：
 
 ```bash
 Set-TimeZone -Id "Central Standard Time"
@@ -119,21 +119,21 @@ Restart-Computer
 {% endtab %}
 
 {% tab title="macOS" %}
-导航至**系统设置** → **常规** → **日期和时间**，关闭然后重新打开**自动设置时间和日期**以及**使用当前位置自动设置时区**选项。
+导航至**系统设置** → **常规** → **日期和时间**，关闭**自动设置时间和日期**以及**使用当前位置自动设置时区**选项，然后将其重新打开。
 {% endtab %}
 
 {% tab title="Android" %}
-导航至**设置** → **系统** → **日期和时间**，关闭然后重新打开**自动设置时间**选项。
+导航至**设置** → **系统** → **日期和时间**，关闭**自动设置时间**选项，然后将其重新打开。
 {% endtab %}
 
 {% tab title="iOS" %}
-导航至**设置** → **常规** → **日期和时间**，关闭然后重新打开**自动设置**选项。
+导航至**设置** → **常规** → **日期和时间**，关闭**自动设置**选项，然后将其重新打开。。
 {% endtab %}
 {% endtabs %}
 
 ## 支持的更多参数 <a href="#support-for-more-parameters" id="support-for-more-parameters"></a>
 
-默认情况下，Bitwarden 使用 SHA-1 生成 6 位数的 TOTP，并且每 30 秒轮换一次，但有些网站或服务的 TOTP 代码可能会要求不同的参数。参数可以在 Bitwarden 中通过手动编辑您的密码库项目的 `otpauth://totp/` URI 来自定义。
+默认情况下，Bitwarden 使用 SHA-1 生成 6 位数的 TOTP，并每 30 秒轮换一次，但有些网站或服务的 TOTP 代码可能会要求不同的参数。可以在 Bitwarden 中通过手动编辑您的密码库项目的 `otpauth://totp/` URI 来自定义这些参数。
 
 | 参数          | 描述              | 值                                              | 示例                 |
 | ----------- | --------------- | ---------------------------------------------- | ------------------ |
@@ -151,7 +151,7 @@ otpauth://totp/Test:me?secret=JBSWY3DPEHPK3PXP&algorithm=sha256&digits=8&period=
 
 ## 在 iOS 上设置为默认 <a href="#set-a-default-on-ios" id="set-a-default-on-ios"></a>
 
-运行 iOS 16+ 的 iOS 用户可以将任何应用程序设置为直接从相机 App 扫描代码时存储验证码的默认应用程序，包括 [Bitwarden Authenticator](../../../bitwarden-authenticator/bitwarden-authenticator.md) 和 Password Manager [集成身份验证](totp.md)。要进行此设置：
+运行 iOS 16+ 的 iOS 用户可以将任何应用程序设置为存储验证码的默认应用程序，以直接从相机 App 扫描代码。包括 [Bitwarden Authenticator](../../../bitwarden-authenticator/bitwarden-authenticator.md) 和 Password Manager [集成身份验证](totp.md)。要进行此设置：
 
 1. 在您的设备上打开 iOS **设置** App。
 2. 点击**通用**。
@@ -174,7 +174,7 @@ otpauth://totp/Test:me?secret=JBSWY3DPEHPK3PXP&algorithm=sha256&digits=8&period=
 
 5、继续，直到您看到蓝色的不同的身份验证器 App 超链接。看到超链接时选择它。
 
-6、继续，直到您看到二维码，此时您可以按照[此处](totp.md#scan-a-qr-code)的说明进行操作。
+6、继续，直到您看到二维码，然后即可按照标准的[二维码扫描步骤](totp.md#scan-a-qr-code)进行操作。
 
 ## Steam 令牌 TOTP
 
