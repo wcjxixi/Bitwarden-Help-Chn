@@ -11,35 +11,31 @@
 * 在您的密码库中保存为两个或多个不同的登录项目的[重复使用的密码](vault-health-reports.md#reused-passwords)。
 
 {% hint style="success" icon="lightbulb" %}
-如果您是团队版或企业版组织的成员，此选项将不会显示。请改为了解 [Access Intelligence](../../../admin-console/oversight-visibility/access-intelligence.md) 如何帮助识别整个组织中存在风险的凭据，并通知成员更新其密码。
+如果您是团队版或企业版密码库的成员，则不会显示此选项。如果您使用的是企业版方案，请改为了解 [Access Intelligence](../../../admin-console/oversight-visibility/access-intelligence.md) 如何帮助识别整个共享密码中存在风险的凭据，并通知成员更新其密码。
 {% endhint %}
 
 ## 扫描密码库以检查密码健康状况 <a href="#scan-vault-for-password-health" id="scan-vault-for-password-health"></a>
 
-免费版、高级版和家庭版订阅账户可以查看其密码库中有多少个暴露的密码、弱密码和重复使用的密码。
+免费版、高级版和家庭版订阅账户可以查看其密码库中暴露的密码、弱密码和重复使用的密码的数量。扫描结果仅包含执行扫描的账户拥有的项目，换句话说，通过共享文件夹共享的项目不会包含在此扫描中。
 
 {% hint style="success" icon="lightbulb" %}
 使用 Bitwarden 网页 App 运行更多[密码库健康报告](vault-health-reports.md)。
 {% endhint %}
 
-要了解您的密码库中有多少个密码存在风险：
+要了解您的密码库中保存的密码有多少个存在风险：
 
 1、登录 Bitwarden 浏览器扩展。
 
-2、选择**健康**。如果这是您首次访问**健康**选项卡，请选择**扫描我的密码库**：
+2、选择**健康**。如果这是您首次访问**健康**选项卡，请选择**扫描我的密码库**。**健康**选项卡将显示您的密码库中已泄露、弱密码或重复使用的密码的总数：：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/hjNDZ9phqDhgp0cqCrQdP/0908df3fdaaa5f8bcd5508dc5eed75f2/Health_scan_in_browser_extension.png?w=475&#x26;fm=avif" alt=""><figcaption><p>浏览器扩展中的健康报告</p></figcaption></figure></div>
-
-**健康**选项卡将显示您的密码库中暴露的密码、弱密码和重复使用的密码的总数：
-
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2N0fLBOMLg1drYnuQlxAbG/f419cccbac162351c10cee9794ad7c3b/Risks_identified_in_health_scan.png?w=480&#x26;fm=avif" alt=""><figcaption><p>康扫描中发现的风险</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2N0fLBOMLg1drYnuQlxAbG/f419cccbac162351c10cee9794ad7c3b/Risks_identified_in_health_scan.png?w=480&#x26;fm=avif" alt=""><figcaption><p>健康扫描中识别的风险</p></figcaption></figure></div>
 
 ## 查看存在风险的密码 <a href="#view-at-risk-passwords" id="view-at-risk-passwords"></a>
 
-如果您的账户是高级版或家庭版订阅，您可以查看每一份健康报告，了解哪些项目（如有）需要处理。
+如果您的账户是高级版或家庭版订阅，您可以查看每一份健康报告，了解哪些项目（如有）需要注意。
 
 {% hint style="info" %}
-免费版订阅用户只能查看每一份报告中存在风险的密码的总数，无法查看哪些登录被标记。
+免费版订阅用户只能查看每一份报告中存在风险的密码的总数。要查看哪些登录被标记，请[升级到高级版或家庭版订阅](https://bitwarden.com/pricing/)。
 {% endhint %}
 
 要查看存在风险的密码：

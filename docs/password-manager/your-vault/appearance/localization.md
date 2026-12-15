@@ -14,7 +14,7 @@ Bitwarden 网页 App 默认使用您的网页浏览器语言，而网页浏览�
 
 1、从导航中选择**设置** → **外观**：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7vKmhsOfJqieQbYRxALV75/0ed7782f100100ab3d86567e6b1b0a9d/2025-12-31_10-27-36.png?w=1044&#x26;fm=avif" alt=""><figcaption><p>网页 App 外观</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7vKmhsOfJqieQbYRxALV75/ccbe152dbdb58490ba2ba0b75a6ffe6d/2026-10-05_10-34-12.png?w=1297&#x26;fm=avif" alt=""><figcaption><p>网页 App 外观</p></figcaption></figure></div>
 
 2、从**语言**下拉菜单中选择一种语言。
 {% endtab %}
@@ -57,12 +57,14 @@ Bitwarden 浏览器扩展默认使用您的网页浏览器语言，而网页浏�
 
 | 符号    | 语言-原始               | 语言-中文                                                                                                                   |
 | ----- | ------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| af    | Afrikaans           | [南非语](https://zh.wikipedia.org/wiki/%E5%8D%97%E9%9D%9E%E8%AA%9E)                                                        |
+| af    | Afrikaans           | [阿非利卡语](https://zh.wikipedia.org/wiki/%E9%98%BF%E9%9D%9E%E5%88%A9%E5%8D%A1%E8%AF%AD)（南非语）                               |
+| ar    | الفصحى العربية      | [古典阿拉伯语](https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%85%B8%E9%98%BF%E6%8B%89%E4%BC%AF%E8%AA%9E)                          |
 | az    | Azərbaycanca        | [阿塞拜疆语](https://zh.wikipedia.org/wiki/%E9%98%BF%E5%A1%9E%E6%8B%9C%E7%96%86%E8%AF%AD)                                    |
 | be    | Беларуская          | [白俄罗斯语](https://zh.wikipedia.org/wiki/%E7%99%BD%E4%BF%84%E7%BD%97%E6%96%AF%E8%AF%AD)                                    |
 | bg    | български           | [保加利亚语](https://zh.wikipedia.org/wiki/%E4%BF%9D%E5%8A%A0%E5%88%A9%E4%BA%9A%E8%AF%AD)                                    |
 | ca    | català              | [加泰隆语](https://zh.wikipedia.org/wiki/%E5%8A%A0%E6%B3%B0%E9%9A%86%E8%AF%AD)                                              |
 | cs    | čeština             | [捷克语](https://zh.wikipedia.org/wiki/%E6%8D%B7%E5%85%8B%E8%AF%AD)                                                        |
+| cy    | Welsh               | [威尔士语](https://zh.wikipedia.org/wiki/%E5%A8%81%E5%B0%94%E5%A3%AB%E8%AF%AD)                                              |
 | da    | dansk               | [丹麦语](https://zh.wikipedia.org/wiki/%E4%B8%B9%E9%BA%A6%E8%AF%AD)                                                        |
 | de    | Deutsch             | [德语](https://zh.wikipedia.org/wiki/%E5%BE%B7%E8%AF%AD)                                                                  |
 | el    | Ελληνικά            | [现代希腊语](https://zh.wikipedia.org/wiki/%E5%B8%8C%E8%85%8A%E8%AF%AD)                                                      |
@@ -74,6 +76,7 @@ Bitwarden 浏览器扩展默认使用您的网页浏览器语言，而网页浏�
 | fa    | فارسی               | [波斯语](https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF%E8%AF%AD)                                                        |
 | fi    | suomi               | [芬兰语](https://zh.wikipedia.org/wiki/%E8%8A%AC%E5%85%B0%E8%AF%AD)                                                        |
 | fr    | français            | [法语](https://zh.wikipedia.org/wiki/%E6%B3%95%E8%AF%AD)                                                                  |
+| gl    | Galician            | [加利西亚语](https://zh.wikipedia.org/wiki/%E5%8A%A0%E5%88%A9%E8%A5%BF%E4%BA%9E%E8%AA%9E)                                    |
 | he    | עברית               | [希伯来语](https://zh.wikipedia.org/wiki/%E5%B8%8C%E4%BC%AF%E6%9D%A5%E8%AF%AD)                                              |
 | hi    | हिन्दी              | [印地语](https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%9C%B0%E8%AF%AD)                                                        |
 | hr    | hrvatski            | [克罗地亚语](https://zh.wikipedia.org/wiki/%E5%85%8B%E7%BD%97%E5%9C%B0%E4%BA%9A%E8%AF%AD)                                    |
@@ -84,8 +87,12 @@ Bitwarden 浏览器扩展默认使用您的网页浏览器语言，而网页浏�
 | ko    | 한국어                 | [朝鲜语](https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E8%AF%AD)、[韩语](https://zh.wikipedia.org/wiki/%E9%9F%A9%E8%AF%AD) |
 | lv    | Latvietis           | [拉脱维亚语](https://zh.wikipedia.org/wiki/%E6%8B%89%E8%84%B1%E7%BB%B4%E4%BA%9A%E8%AF%AD)                                    |
 | ml    | മലയാളം              | [马拉雅拉姆语](https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%8B%89%E9%9B%85%E6%8B%89%E5%A7%86%E8%AF%AD)                          |
+| mr    | मराठी               | [马拉地语](https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%8B%89%E6%8F%90%E8%AF%AD)                                              |
+| my    | မြန်မာဘာသာ          | [缅甸语](https://zh.wikipedia.org/wiki/%E7%BC%85%E7%94%B8%E8%AF%AD)                                                        |
 | nb    | norsk (bokmål)      | [书面挪威语](https://zh.wikipedia.org/wiki/%E6%9B%B8%E9%9D%A2%E6%8C%AA%E5%A8%81%E8%AA%9E)                                    |
+| ne    | नेपाली              | [尼泊尔语](https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%B3%8A%E5%B0%94%E8%AF%AD)                                              |
 | nl    | Nederlands          | [荷兰语](https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%85%B0%E8%AF%AD)                                                        |
+| or    | ଓଡ଼ିଆ               | [奥地亚语](https://zh.wikipedia.org/wiki/%E5%A5%A5%E9%87%8C%E4%BA%9A%E8%AF%AD)（乌荼语）                                         |
 | pl    | polski              | [波兰语](https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%85%B0%E8%AF%AD)                                                        |
 | pt-BR | português do Brasil | [巴西葡萄牙语](https://zh.wikipedia.org/zh-tw/%E5%B7%B4%E8%A5%BF%E8%91%A1%E8%90%84%E7%89%99%E8%AF%AD)                         |
 | pt-PT | português           | [葡萄牙语](https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E8%AF%AD)                                              |

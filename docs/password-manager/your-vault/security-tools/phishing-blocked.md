@@ -1,7 +1,7 @@
 # \*Phishing Blocker
 
 {% hint style="success" %}
-对应的[官方文档地址](https://bitwarden.com/help/phishing-blocked/)
+~~对应的~~[~~官方文档地址~~](https://bitwarden.com/help/phishing-blocked/)
 {% endhint %}
 
 Bitwarden Phishing Blocker 用于检测已知的网络钓鱼网站，并将用户重定向到安全的通知页面，从而确保凭据不会被误输入或被泄露。Phishing Blocker 使用定期更新的开源的 [Phishing.Database](https://github.com/Phishing-Database/Phishing.Database) 来识别网络钓鱼网站。
