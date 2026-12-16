@@ -1,4 +1,4 @@
-# =请求特权访问
+# 请求特权访问
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/request-privileged-access/)
@@ -56,7 +56,7 @@
 
 要请求特权项目的访问权限：
 
-1、在网页 App 或浏览器扩展中，打开该项目，然后选择**请求访问权限**：
+1、在网页 App 或浏览器扩展中，打开此项目，然后选择**请求访问权限**：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/4Ad2e348SGLV9JRCRVSNpq/e163460d843fdbae0cab978179aad7b6/2026-11-03_09-33-39.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>使用网页 App 请求对特权项目的访问权限</p></figcaption></figure></div>
 
@@ -94,11 +94,11 @@
 
 ### 3、发起访问 <a href="#id-3-start-access" id="id-3-start-access"></a>
 
-您的请求获得批准后，此项目的状态将变为**已就绪**。要开始使用项目的凭据：
+您的请求获得批准后，此项目的状态将变为**已就绪**。要开始使用此项目的凭据：
 
 {% tabs %}
 {% tab title="网页 App" %}
-在网页 App 中，从您的密码库或从**访问请求** → **我的请求**中打开项目。选择**发起访问**：
+在网页 App 中，从您的密码库或从**访问请求** → **我的请求**中打开此项目。选择**发起访问**：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3Jy2TCRMRu8Sro46w2wOed/12e57b89b3afd5513ed940c23ea16d42/2026-11-03_14-27-39.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>通过网页 App 发起访问</p></figcaption></figure></div>
 
@@ -106,13 +106,13 @@
 某些访问规则可能还**要求**您从允许的网络（例如公司 VPN）请求、发起或延期。
 {% endhint %}
 
-发起访问后，项目的用户名、密码和任何其他敏感凭据都可以在密码库中查看和自动填充。
+发起访问后，此项目的用户名、密码和任何其他敏感凭据都可以在密码库中查看和自动填充。
 
 您可以在[您的请求](request-privileged-access.md#id-1-request-access)中选择的时间段内的任何时间发起访问。如果您未在该时间内发起访问，则批准将过期。
 {% endtab %}
 
 {% tab title="浏览器扩展" %}
-在浏览器扩展中，打开项目，然后选择**发起访问**：
+在浏览器扩展中，打开此项目，然后选择**发起访问**：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/lXrzmSLpeskrUiiza1L6i/b12012fc222b2e3d2b467c83d9e39421/Start_access_with_browser_extension.png?w=956&#x26;fm=avif" alt=""><figcaption><p>通过浏览器扩展发起访问</p></figcaption></figure></div>
 
@@ -128,10 +128,52 @@
 
 ## 管理活动访问会话 <a href="#manage-an-active-access-session" id="manage-an-active-access-session"></a>
 
+发起访问后，您可以在访问期限结束前使用此项目的凭据。根据访问规则，您还可以延期或提前结束访问权限。
+
 ### 延期访问权限 <a href="#extend-access" id="extend-access"></a>
+
+某些[访问规则](access-rules.md)可能允许您一次性延长对某个项目凭据的访问期限，只要您在初始访问时间段关闭之前提交申请即可。
+
+如果您能看到此选项，您可以选择**延期**按钮，将您的访问周期最多延长至管理员预先设定的时长：
+
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/730RulPEPnZX8Dwi3Oplju/114090332ee7d16556d4b7beda09bef9/2026-11-03_15-43-34.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>延期或结束对特权项目的访问权限</p></figcaption></figure></div>
+
+延期访问权限时，始终需要提供**理由**，但延期无需获得批准，即使您最初的请求需要获得批准也是如此。
+
+{% hint style="info" %}
+某些访问规则可能还**要求**您从允许的网络（例如公司 VPN）请求、发起或延期。
+{% endhint %}
+
+如果您看不到**延期**选项，如果您需要更多时间使用此凭据，则需要重新请求访问权限。
 
 ### 结束访问权限 <a href="#end-access" id="end-access"></a>
 
+您对特权项目的访问权限将在预先设定的访问时间段关闭时结束。如果您在窗时间段关闭前，已完成对这些凭据的使用，请打开此项目，然后在网页 App 或浏览器扩展中选择**结束访问**：
+
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/730RulPEPnZX8Dwi3Oplju/114090332ee7d16556d4b7beda09bef9/2026-11-03_15-43-34.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>延期或结束对特权项目的访问权限</p></figcaption></figure></div>
+
+当您确定不再需要这些凭据时，请结束访问权限。结束访问权限会立即切断您使用这些凭据的权限，因此结束访问权限后，如果您需要再次使用这些凭据，则需要重新提交请求。
+
+在某些情况下，如果[访问规则](access-rules.md)规定同一时间只能有 1 个人拥有此项目的访问权限，那这就特别有用。
+
 ## 特权项目状态 <a href="#privileged-item-statuses" id="privileged-item-statuses"></a>
 
+每个特权项目都有一个状态，用于指示您可以对其执行的下一步操作，例如请求访问权限、发起访问权限或使用其凭据。在网页 App 中，状态会显示在**受控访问**列中。在浏览器扩展中，打开项目时您会看到状态。
+
+| 状态                                                                                                                                                        | 描述                                                                             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| <i class="fa-key">:key:</i> **特权**                                                                                                                        | 您有资格对此项目[请求访问权限](request-privileged-access.md)，但目前没有访问权限。                      |
+| <i class="fa-clock">:clock:</i> **待批准**                                                                                                                   | 您已请求对此项目的访问权限，但需要获得批准后才能使用。                                                    |
+| <p><i class="fa-circle-check">:circle-check:</i> <strong>已就绪</strong></p><p>（在<strong>访问请求</strong> → <strong>批准</strong>页面，此状态为<strong>已批准</strong>）</p> | 您对此项目的访问权限请求已获批准，您可以随时[发起访问](request-privileged-access.md#id-3-start-access) 。 |
+| <i class="fa-lock-open">:lock-open:</i> **访问权限有效** • **剩余 x 分钟**或**即将结束** • **`x minutes left`**                                                          | 您目前拥有此项目的凭据访问权限。（在筛选列中，**有效**表示可用，其他状态按原样列出。）                                  |
+| <i class="fa-lock-keyhole">:lock-keyhole:</i> **不可用**                                                                                                     | 此项目一次只能由一人访问，目前已有他人拥有有效的访问权限。                                                  |
+
 ## 访问请求跟踪器 <a href="#access-requests-tracker" id="access-requests-tracker"></a>
+
+所有拥有特权项目访问权限的用户都将获得**访问请求跟踪器**的访问权限，该跟踪器将提供几种不同的视图来监测和管理访问请求：
+
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2axRVX6EoHQkadajXFaI1P/ef9f8e0f90cb498add67de327b244789/2026-11-04_08-29-24.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>访问请求跟踪器</p></figcaption></figure></div>
+
+* **批准**：如果您或您所在的[群组](../admin-console/manage-members/groups.md)，对受[访问规则](access-rules.md)约束的共享文件夹之一拥有[管理权限](../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)，请使用此视图管理[需要您批准](grant-privileged-access.md)的请求。
+* **我的请求**：当您为您自己[提交访问权限请求](request-privileged-access.md#id-1-request-access)时，请使用此视图监测其状态。在此页面，您可以查看所有待处理和已处理的请求，对于已批准的请求，您可以从此处[发起访问](request-privileged-access.md#id-3-start-access)。
+* **历史记录**：此视图用于**同时**查看您的访问请求以及您的批准（如果适用）的历史记录。简而言之，**历史记录**将包含过去 90 天内，**批准**和**我的请求**视图中所有已完成事项的记录。
