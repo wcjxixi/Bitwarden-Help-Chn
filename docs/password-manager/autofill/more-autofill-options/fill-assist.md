@@ -8,19 +8,24 @@
 
 通常，网站之所以会导致自动填充问题，是因为它们在用于登录或创建账户的表单代码中偏离了广泛采用的规范。填充辅助功能通过让 Bitwarden 识别行为异常的网站，并为浏览器扩展在这些网站上如何自动填充创建自定义指令，从而解决了这一问题。
 
-## 启用填充辅助 <a href="#turn-on-fill-assist" id="turn-on-fill-assist"></a>
+## 开启填充辅助 <a href="#turn-on-fill-assist" id="turn-on-fill-assist"></a>
 
-可通过**设置** → **自动填充**菜单为 Bitwarden 浏览器扩展启用填充辅助，适用于 2026.6.0 及以上版本的所有用户。
+您可以在 Bitwarden App 中，通过**设置** → **自动填充**菜单开启填充辅助：
+
+* 浏览器扩展
+* iOS App
 
 {% hint style="info" %}
 无需任何额外操作！启用后，您将在收录于精选列表的网站上体验到更出色的自动填充性能。本文后续部分将详细说明填充辅助的工作原理。
 {% endhint %}
 
-由于填充辅助是促进更简便自动填充的一种方法，因此[自定义字段](../../your-vault/vault-items/custom-fields.md)会被支持填充辅助的网站所取代。
+如果您所在的共享密码库已启用[激活填充辅助策略](../../../admin-console/oversight-visibility/enterprise-policies.md#enable-fill-assist)，则您的填充辅助设置可能已体现了管理员设置的默认选项。这是尚未自行选择设置的成员的默认设置。您自行启用或禁用填充辅助后，您的选择将接管。
+
+由于填充辅助是简化自动填充的一种方法，因此[自定义字段](../../your-vault/vault-items/custom-fields.md)会被支持填充辅助的网站所取代。
 
 ## 工作原理 <a href="#how-it-works" id="how-it-works"></a>
 
-填充辅助由 Bitwarden [Map the Web](https://github.com/bitwarden/map-the-web/) 项目提供支持，是专为解决自动填充问题而构建的多种工具之一。它通过将默认的自动填充逻辑替换为人工编写和审核的指令，来规范其支持的任何网站上的自动填充行为。让我们来详细了解一下：
+填充辅助由 Bitwarden [Map the Web](https://github.com/bitwarden/map-the-web/) 项目提供支持，是专为解决自动填充问题而构建的众多工具之一。它通过将默认的自动填充逻辑替换为人工编写和审核的指令，来规范其支持的任何网站上的自动填充行为。让我们来详细了解一下：
 
 * **支持的网站**：填充辅助仅在您浏览的网站包含在映射中时才会介入；通常，这些网站是广泛被报告会导致 Bitwarden 用户出现自动填充问题的网站。
 * **组织提供的规则**：可选。组织可以使用自己的[自定义映射表](../../../admin-console/oversight-visibility/custom-fill-assist-rules.md)替换 Bitwarden 精选的映射表，以扩大对组织成员最常使用的网站和应用程序的覆盖范围。
@@ -34,4 +39,7 @@
 
 ### 报告问题 <a href="#report-an-issue" id="report-an-issue"></a>
 
-另请注意，由于填充辅助指令针对表单上的特定 CSS 选择器，当网站维护者进行更改时，这些指令可能会失效。我们鼓励所有用户继续[报告自动填充问题](https://docs.google.com/forms/d/e/1FAIpQLSfkxh1w6vK8fLYwAbAAEVhvhMAJwfFNDtYtPUVk1y5WTHvJmQ/viewform)，因为部分报告可能适合更新或添加填充辅助指令。
+另请注意，由于填充辅助指令针对表单上的特定 CSS 选择器，当网站维护者进行更改时，这些指令可能会失效。如果缺少目标字段，或者表单包含指令中未提及的字段，Bitwarden 将使用该页面的默认自动填充。如果您在使用填充辅助时遇到问题：
+
+* 如果您是共享密码库的成员，请在向 Bitwarden 提交报告之前先咨询管理员。您的团队可能正在使用他们管理的自定义规则集。
+* 我们鼓励所有用户继续[报告自动填充问题](https://docs.google.com/forms/d/e/1FAIpQLSfkxh1w6vK8fLYwAbAAEVhvhMAJwfFNDtYtPUVk1y5WTHvJmQ/viewform)，因为部分报告可能适合更新或添加填充辅助指令。

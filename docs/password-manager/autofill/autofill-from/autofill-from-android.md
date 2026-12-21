@@ -4,7 +4,7 @@
 对应的[官方文档地址](https://bitwarden.com/help/article/auto-fill-android/)
 {% endhint %}
 
-Bitwarden 可以在 Android App 和网站中自动填充您的登录，让您既能快速登录，又能使用强大且唯一的密码。当您点击某个字段时，Bitwarden 会推荐与您当前使用的 App 或网站匹配的密码库项目。此外，您还可以自动填充支付卡和身份，从而加快结账流程或表单填写速度。
+Bitwarden 可以在 Android App 和网站中自动填充您的登录，让您既能快速登录，又能使用强大且唯一的密码。当您点击某个字段时，Bitwarden 会推荐与您当前使用的 App 或网站匹配的密码库项目。此外，您还可以[自动填充支付卡和身份](../more-autofill-options/auto-fill-cards-and-identities.md)，从而加快结账流程或表单填写速度。
 
 目前，移动端自动填充尚不支持自定义字段和拆分登录工作流程（当用户名和密码字段显示在单独的界面上时）。
 
@@ -63,14 +63,14 @@ Bitwarden 可以在 Android App 和网站中自动填充您的登录，让您既
 
 ### 弹窗 <a href="#popup" id="popup"></a>
 
-当设备聚焦于包含匹配登录项的输入框时，此方法会叠加显示弹出菜单。若密码库处于解锁状态，您将获得立即自动填充或打开密码库的选项：
+当设备聚焦于包含[匹配登录项目](../troubleshoot-autofill/forming-uris-for-autofill.md)的输入框时，此方法会叠加显示弹出菜单。若密码库处于解锁状态，您将获得立即自动填充或打开密码库的选项：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1fIoPhOLMcXzvd0Y8aw1pm/642f9f722291f2de3daf93f2fd9a6450/2025-07-30_10-59-13.png?w=705&#x26;fm=avif" alt=""><figcaption><p>Android 弹出自动填充</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1fIoPhOLMcXzvd0Y8aw1pm/642f9f722291f2de3daf93f2fd9a6450/2025-07-30_10-59-13.png?w=705&#x26;fm=avif" alt=""><figcaption><p>Android 弹窗自动填充</p></figcaption></figure></div>
 
 \
 您将看到两个选项。第一个（上面的我的登录项目）将使用匹配的 URI 自动填充第一个登录（上面的 `my_username`）。第二个（上面的 **Bitwarden**）将允许您从具有匹配 URI 的登录列表中进行选择。
 
-此方法需要 Android 8+。
+此方式要求 Android 8+。
 
 ### 浏览器集成 <a href="#browser-integrations" id="browser-integrations"></a>
 
@@ -88,7 +88,11 @@ Bitwarden 会自动检测您是否正在使用 **Edge、Opera 或 Samsung Intern
 
 ### 快速操作磁贴 <a href="#quick-action-tiles" id="quick-action-tiles"></a>
 
-快速操作磁贴使用 Android 无障碍服务，让您能在通知下拉设置菜单中直接访问自动填充操作。快速操作磁贴不需要在 Bitwarden 中打开**自动填充服务**，但您需要使用 <i class="fa-pen">:pen:</i> 图标编辑磁贴，以将 Bitwarden 磁贴选项放置在符合您使用习惯的位置：
+快速操作磁贴使用 Android 无障碍服务，让您能在通知下拉设置菜单中直接访问自动填充操作。快速操作磁贴不需要在 Bitwarden 中打开**自动填充服务**，但您需要使用 <i class="fa-pen">:pen:</i> 图标编辑磁贴，以将 Bitwarden 磁贴选项放置在符合您使用习惯的位置。
+
+{% hint style="info" %}
+在运行 Android 17 的设备上，启用「高级保护」会阻止 Bitwarden 访问辅助功能服务。因此，快速操作磁贴将无法使用。您可以改用其他[自动填充方式](autofill-from-android.md#autofill-methods)。
+{% endhint %}
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7MHfjTUrRjdLtBoyL3Ukz2/7980adfc9de7b6b2659f1955d3d987fd/2025-07-30_11-07-51.png?w=745&#x26;fm=avif" alt=""><figcaption><p>Android 快速操作自动填充</p></figcaption></figure></div>
 

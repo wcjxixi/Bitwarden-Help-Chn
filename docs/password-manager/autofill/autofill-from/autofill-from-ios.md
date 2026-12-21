@@ -17,8 +17,8 @@ Bitwarden 可以自动填充您的密码和通行密钥，以便您可以无缝�
 iOS 上有几种不同的自动填充方式：
 
 * **键盘自动填充**：（推荐）使用此选项可以在任何 iOS App（包括网页浏览器）中通过一个键盘按钮或上滑提示来使用 Bitwarden 自动填充。
-* **浏览器 App 扩展自动填充**：使用此选项仅可以在网页浏览器 App（例如 Safari）中通过分享菜单来使用 Bitwarden 自动填充。
-* **长按文本字段自动填充**：使用此选项可在更多位置从 Bitwarden 自动填充。
+* **浏览器 App 扩展**：使用此选项仅可以在网页浏览器 App（例如 Safari）中通过分享菜单来使用 Bitwarden 自动填充。
+* **长按文本字段**：使用此选项可在更多位置从 Bitwarden 自动填充。
 
 {% hint style="success" icon="lightbulb" %}
 如果设备的[密码库超时行为](../../../account/log-in-and-unlock/vault-timeout-options.md#vault-timeout-action)设置为**注销**，并且您仅启用了需要 NFC（例如带 NFC 的 YubiKey）的[两步登录方式](../../../account/two-step-login/setup-two-step-login/two-step-login-methods.md)，则当前无法在 iOS 上使用自动填充，因为 iOS 不允许 NFC 输入中断自动填充工作流。
@@ -27,18 +27,18 @@ iOS 上有几种不同的自动填充方式：
 {% endhint %}
 
 {% hint style="info" %}
-如果您使用的 Argon2id 的 KDF 内存值高于 48 MB，则每次启动 iOS 自动填充或通过共享表单创建新的 Send 时，都会显示警告对话框。要避免出现此消息，参阅在[此处](../../../security/encryption/encryption-key-derivation.md#argon2id)调整 Argon2id 设置或启用[生物识别解锁](../../../account/log-in-and-unlock/more-log-in-unlock-methods/unlocking-with-biometrics.md#enable-unlock-with-biometrics)。
+如果您使用的 Argon2id 的 KDF 内存值高于 64 MB，则每次启动 iOS 自动填充或通过共享表单创建新的 Send 时，都会显示警告对话框。要避免出现此消息，参阅在[此处](../../../security/encryption/encryption-key-derivation.md#argon2id)调整 Argon2id 设置或启用[生物识别解锁](../../../account/log-in-and-unlock/more-log-in-unlock-methods/unlocking-with-biometrics.md#enable-unlock-with-biometrics)。
 {% endhint %}
 
 ### 键盘自动填充 <a href="#keyboard-auto-fill" id="keyboard-auto-fill"></a>
 
-要在 iOS 上激活键盘自动填充密码，请完成以下步骤。这也将激活用于通行密钥自动填充的上滑菜单：
+要在 iOS 上为密码激活键盘自动填充，请完成以下步骤。这也将激活用于通行密钥自动填充的上滑菜单：
 
-1、在您的设备上打开 iOS **️设置**，然后选点击**通用**。
+1、在您的设备上打开 iOS **️设置**，然后选择**通用**。
 
 2、点击**自动填充与密码**。&#x20;
 
-3、打开**自动填充密码和通行密钥**开关，然后从**自动填充自：**&#x5217;表中打开 **Bitwarden**：
+3、打开**自动填充密码和通行密钥**开关，然后从**自动填充自：**&#x5217;表中点击 **Bitwarden**：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5jxVP3WslH4ppIdFq9viqX/613fbbb9eacbb14f56c0fbcee17bc9a1/2025-01-22_11-00-15.png?w=352&#x26;fm=avif" alt=""><figcaption><p>iOS 上设置自动填充</p></figcaption></figure></div>
 
@@ -64,7 +64,7 @@ iOS 上有几种不同的自动填充方式：
 
 要启用 iOS 上的浏览器 App 扩展自动填充：
 
-1、打开 Bitwarden iOS  App 然后点击 **⚙️设置**。
+1、打开 Bitwarden iOS  App，然后点击 **⚙️设置**。
 
 2、点击**自动填充**。
 
@@ -74,15 +74,15 @@ iOS 上有几种不同的自动填充方式：
 
 5、从上滑出的分享菜单中，点击 **Bitwarden**。&#x20;
 
-绿色的`扩展已激活！`消息指示已成功激活此选项。
+绿色的 `扩展已激活！` 消息指示已成功激活此选项。
 
-然后测试一下 App 扩展以确保其可以正常工作：
+然后测试 App 扩展是否可以正常工作：
 
 1、打开您设备的网页浏览器，然后导航到一个您当前未登录的网站。
 
 2、点击**分享**图标。
 
-3、向下滚动并点击 **Bitwarden** 选项：
+3、向下滚动，然后点击 **Bitwarden** 选项：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3Icxd3YqcXjBrjHVAeluwm/8be732b1ed2adebfd0a7af00f7150a97/extension.png?w=311&#x26;fm=avif" alt=""><figcaption><p>共享菜单中的 Bitwarden</p></figcaption></figure></div>
 
@@ -98,7 +98,7 @@ iOS 上有几种不同的自动填充方式：
 
 ### 长按文本字段自动填充 <a href="#long-press-a-text-field" id="long-press-a-text-field"></a>
 
-通过长按任何文本字段，可以从 Bitwarden 自动填充数据，前提是键盘自动填充选项已激活：
+将 Bitwarden 设置为设备的键盘自动填充服务。这将允许您长按任何文本字段以从 Bitwarden 自动填充数据：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/77glhnjH87Z6PKscElWtZy/f9229264859577c0490cf423237f8502/2025-01-22_11-05-33.png?w=359&#x26;fm=avif" alt=""><figcaption><p>iOS 上长按文本字段</p></figcaption></figure></div>
 
@@ -116,7 +116,7 @@ iOS 上有几种不同的自动填充方式：
 
 1、打开 iOS **设置** App。
 
-2、导航至**密码** → **密码选项**。
+2、转到至**密码** → **密码选项**。
 
 3、打开以下选项：
 
@@ -125,32 +125,32 @@ iOS 上有几种不同的自动填充方式：
 
 ### 创建通行密钥 <a href="#create-a-passkey" id="create-a-passkey"></a>
 
-在网站或 App 上创建新的通行密钥时，iOS App 将提示您存储此通行密钥：
+在网站或 App 上创建新的通行密钥时，iOS App 将提示您存储通行密钥：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6rccoaRtUBbEnUjQxfSTNi/d033196df75950bae5bd7a20e8a7edd2/passkey-ios-1__1_.png?w=500&#x26;fm=avif" alt=""><figcaption><p>创建通行密钥</p></figcaption></figure></div>
 
 选择**继续**。
 
 {% hint style="info" %}
-如果您不想将此通行密钥存储在 Bitwarden 中，请选择**其他选项**，或者选择**其他登录选项**以使用未存储在 Bitwarden 中的通行密钥登录。
+如果您希望使用未存储在 Bitwarden 中的通行密钥登录，请选择**其他登录选项**。
 {% endhint %}
 
-如果该服务已存在一个通行密钥，Bitwarden 将允许您通过选择 **➕**&#x56FE;标以创建一个新的项目来保存新的通行密钥，或覆盖现有的通行密钥：
+如果此服务已存在一个通行密钥，Bitwarden 将允许您通过选择 <i class="fa-plus">:plus:</i>图标以创建一个新的项目来保存新的通行密钥，或覆盖现有的通行密钥：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6L5s6XBFjvaaEiDZ68m00Q/a130745c2276068fd0be066a47a34684/passkey-ios-2__1_.png?w=500&#x26;fm=avif" alt=""><figcaption><p>保存或覆盖通行密钥</p></figcaption></figure></div>
 
 {% hint style="info" %}
-每个登录项目只能保存一个通行密钥。如果一个凭证保存在多个地方，例如作为两个登录项目分别保存在个人密码库和组织密码库中，则每个登录项目都可以保存不同的通行密钥。
+每个登录项目只能保存一个通行密钥。如果一个凭据保存在多个地方，例如作为两个登录项目分别保存在个人密码库和组织密码库中，则每个登录项目都可以保存不同的通行密钥。
 {% endhint %}
 
 ### 使用存储在 Bitwarden 中的通行密钥登录 <a href="#sign-in-using-a-passkey-stored-in-bitwarden" id="sign-in-using-a-passkey-stored-in-bitwarden"></a>
 
-要使用 Bitwarden 中存储的密钥，请在网站上启动通行密钥登录。移动 App 将提供使用存储在 Bitwarden 密码库中的通行密钥登录的选项：
+要使用 Bitwarden 中存储的密钥，请在网站上发起通行密钥登录。移动 App 将提供使用存储在 Bitwarden 密码库中的通行密钥登录的选项：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/b6fY5o4CBxhW4ZjDIpanR/56ffdbf1ff93b7387be273bc7df15e6b/passkey-ios-3__1_.png?w=500&#x26;fm=avif" alt=""><figcaption><p>使用通行密钥登录</p></figcaption></figure></div>
 
 选择**继续**。
 
 {% hint style="info" %}
-如果您不想将此通行密钥存储在 Bitwarden 中，请选择**其他选项**，或者选择**其他登录选项**以使用未存储在 Bitwarden 中的通行密钥登录。
+如果您希望使用未存储在 Bitwarden 中的通行密钥登录，请选择**其他登录选项**。
 {% endhint %}
