@@ -14,7 +14,7 @@ Bitwarden 网页 App、浏览器扩展、桌面 App 和移动 App 都包含有�
 
 <div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7vKmhsOfJqieQbYRxALV75/ccbe152dbdb58490ba2ba0b75a6ffe6d/2026-10-05_10-34-12.png?w=1297&#x26;fm=avif" alt=""><figcaption><p>网页 App 外观</p></figcaption></figure></div>
 
-2、从**主题**下拉菜单中，选择您喜欢的主题然后选择**保存**！
+2、从**主题**下拉菜单，选择您喜欢的主题，然后选择**保存**！
 {% endtab %}
 
 {% tab title="浏览器扩展" %}
@@ -28,7 +28,7 @@ Bitwarden 网页 App、浏览器扩展、桌面 App 和移动 App 都包含有�
 
 3、使用**主题**下拉菜单以选择您喜欢的主题。
 
-4、使用**扩展宽度**下拉菜单以扩大浏览器扩展的尺寸。
+4、使用**扩展宽度**下拉菜单以更改浏览器扩展的尺寸。
 
 5、使用**紧凑模式**以提高浏览器扩展中显示的信息密度。
 {% endtab %}

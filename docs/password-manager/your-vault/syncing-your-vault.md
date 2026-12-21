@@ -4,9 +4,9 @@
 对应的[官方文档地址](https://bitwarden.com/help/article/vault-sync/)
 {% endhint %}
 
-通过任何 Bitwarden App 添加、编辑或删除[密码库项目](vault-items/vault-items.md)后，都会自动推送更改到您的 Bitwarden 服务器，无论是云托管还是自托管。
+通过任何 Bitwarden App 添加、编辑或删除[密码库项目](vault-items/vault-items.md)后，都会自动将更改推送到您的 Bitwarden 服务器，无论是云托管还是自托管。
 
-为了将这些更改拉取到其他 Bitwarden App，您的密码库将需要同步。
+要将这些更改拉取到其他 Bitwarden App，您的密码库将需要同步。
 
 ## 自动同步 <a href="#automatic-sync" id="automatic-sync"></a>
 

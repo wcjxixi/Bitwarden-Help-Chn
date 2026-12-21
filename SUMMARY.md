@@ -70,7 +70,7 @@
       * [主密码二次验证](docs/password-manager/your-vault/security-tools/master-password-re-prompt.md)
       * [管理设备](docs/password-manager/your-vault/security-tools/manage-devices.md)
       * [\*Phishing Blocker](docs/password-manager/your-vault/security-tools/phishing-blocked.md)
-    * [=外观](docs/password-manager/your-vault/appearance/README.md)
+    * [外观](docs/password-manager/your-vault/appearance/README.md)
       * [更改 App 外观](docs/password-manager/your-vault/appearance/change-app-appearance.md)
       * [本地化](docs/password-manager/your-vault/appearance/localization.md)
     * [同步密码库](docs/password-manager/your-vault/syncing-your-vault.md)
