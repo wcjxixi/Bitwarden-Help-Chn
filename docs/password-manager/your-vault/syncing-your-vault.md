@@ -10,9 +10,9 @@
 
 ## 自动同步 <a href="#automatic-sync" id="automatic-sync"></a>
 
-您的个人[网页密码库](../getting-started/getting-started-webvault.md)拥有的项目将始终保持同步。组织拥有的项目将跨用户和客户端应用程序每 30 分钟自动同步一次。
+[网页密码库](../getting-started/getting-started-webvault.md)中您拥有的项目将始终保持同步。[组织](../../admin-console/organizations-overview.md)拥有的项目将跨用户和客户端应用程序每 30 分钟自动同步一次。
 
-Bitwarden App（桌面 App、浏览器扩展、移动 App 和 CLI）将在登录时自动同步，并在解锁时定期同步。您也可以[手动同步](syncing-your-vault.md#what-is-vault-syncing-1)您的密码库，以立即拉取更改。
+其他 Bitwarden App（浏览器扩展、移动 App、桌面 App 和 CLI）将在登录时自动同步，并在解锁时定期同步。您也可以[手动同步](syncing-your-vault.md#what-is-vault-syncing-1)您的密码库，以立即拉取更改。
 
 {% hint style="info" %}
 当您在新设备上安装 Bitwarden 时，登录到您现有的账户将自动拉取您的最新密码库数据。
@@ -24,20 +24,20 @@ Bitwarden App（桌面 App、浏览器扩展、移动 App 和 CLI）将在登录
 
 {% tabs %}
 {% tab title="浏览器扩展" %}
-在 <i class="fa-gear-complex">:gear-complex:</i>**设置**选项卡中，选择**密码库选项**然后使用**立即同步密码库**按钮。
+在 <i class="fa-gear-complex">:gear-complex:</i>**设置**选项卡中，选择**密码库选项**，然后使用**立即同步**按钮。
 {% endtab %}
 
 {% tab title="移动端" %}
-打开 <i class="fa-gear-complex">:gear-complex:</i>**设置**标签，点击**其他**选项然后点击**立即同步密**。
+打开 <i class="fa-gear-complex">:gear-complex:</i>**设置**标签，点击**其他**选项，然后点击**立即同步密**。
 
-切换**启用刷新时同步**选项，以允许在 <i class="fa-lock-keyhole">:lock-keyhole:</i>**我的密码库**选项卡上使用下拉手势来同步密码库。
+切换**启用刷新时同步**选项，以允许在 <i class="fa-lock-keyhole">:lock-keyhole:</i>**密码库**选项卡上使用下拉手势来同步密码库。
 {% endtab %}
 
 {% tab title="桌面端" %}
-从菜单栏选择**文件** → **同步密码库**。
+从菜单栏选择**文件** → **立即同步**。
 
 {% hint style="info" %}
-只有[当前活动的账户](../../account/log-in-and-unlock/account-switching.md)会同步，即使密码库被锁定，账户也能被同步。
+只有[当前活动的账户](../../account/log-in-and-unlock/account-switching.md)才会被同步，即使您的密码库被锁定，账户也能被同步。
 {% endhint %}
 {% endtab %}
 
@@ -48,7 +48,7 @@ Bitwarden App（桌面 App、浏览器扩展、移动 App 和 CLI）将在登录
 bw sync
 ```
 
-更多详情，请参阅 Bitwarden [CLI 文档](../developer-tools/cli/password-manager-cli.md)。
+更多信息，请参阅 Bitwarden [CLI 文档](../developer-tools/cli/password-manager-cli.md)。
 {% endtab %}
 {% endtabs %}
 

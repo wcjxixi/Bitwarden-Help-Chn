@@ -36,9 +36,9 @@ Bitwarden 的自动填充功能让登录变得快捷安全。当您访问网站�
 
 选择 **Bitwarden 扩展徽章**以打开您的密码库，匹配的项目将显示在顶部的自动填充建议部分。如果您想要包含支付卡或身份，请转至**设置** → **自动填充**，然后选中**在密码库视图中始终将支付卡显示为自动填充建议**或**在密码库视图中始终将身份显示为自动填充建议**。
 
-要查找项目，请选择 <i class="fa-sliders">:sliders:</i>**筛选器图标**以打开并应用筛选器到**自动填充建议**和**所有项目**结果中：
+要查找项目，请选择 <i class="fa-sliders">:sliders:</i>**筛选器**图标以打开并应用筛选器到**自动填充建议**和**所有项目**结果中：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/12UsFuA2sxbUCBMIczJsxv/6376ae661b966e4698375c2af2c27c0d/Browser_extension_filters.png?w=480&#x26;fm=avif" alt=""><figcaption><p>浏览器扩展的筛选</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/12UsFuA2sxbUCBMIczJsxv/ee92113837602e74df323bdeb937c0cf/2026-11-09_13-19-14.png?w=1063&#x26;fm=avif" alt=""><figcaption><p>浏览器扩展筛选</p></figcaption></figure></div>
 
 ### 点击自动填充建议中的项目 <a href="#click-item-from-autofill-suggestions" id="click-item-from-autofill-suggestions"></a>
 
@@ -48,7 +48,7 @@ Bitwarden 的自动填充功能让登录变得快捷安全。当您访问网站�
 2. 转到**密码库**选项卡。
 3. 如果该项目列在**自动填充建议**部分，点击项目的任意位置即可自动填充您的凭据：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3tnagVMjtTufvRCrih3ctQ/9277f05114868cf0c37c069c565f2f95/Click_item_to_autofill.png?w=481&#x26;fm=avif" alt=""><figcaption><p>点击项目以自动填充</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3tnagVMjtTufvRCrih3ctQ/592b00429018924b9d4a336d19d181a4/2026-10-13_10-30-07.png?w=1213&#x26;fm=avif" alt=""><figcaption><p>点击项目以自动填充</p></figcaption></figure></div>
 
 这将把您保存的详细信息填入到检测到的输入字段中。如果网页或服务包含多个具有相关 URI 的项目，Bitwarden 将始终自动填充上次使用的登录信息。
 
@@ -56,35 +56,31 @@ Bitwarden 的自动填充功能让登录变得快捷安全。当您访问网站�
 如果目标字段位于[不受信任的 iframe](autofill-from-browser-extensions.md#autofill-in-iframes) 中，或者当前站点使用 HTTP（[项目已保存 URI](../troubleshoot-autofill/forming-uris-for-autofill.md) 要求使用 HTTPS）您可能会在自动填充之前收到警告。
 {% endhint %}
 
-若要在**自动填充建议**中打开某个条目，请选择 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i>菜单图标 → **查看**。
+若要在**自动填充建议**中打开某个条目，请选择 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> **菜单**图标 → **查看**。
 
 ### 复制凭据 <a href="#copy-credentials" id="copy-credentials"></a>
 
-您也可以选择项目旁边的 <i class="fa-copy">:copy:</i>**复制图标**。将出现一个菜单，您可以在其中选择**复制用户名**或**复制密码**：
+您也可以选择项目旁边的 <i class="fa-copy">:copy:</i>**复制**图标。将出现一个菜单，您可以在其中选择**复制用户名**或**复制密码**：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7y8WE9sWACC2KLASo9yASw/d1b1f78084ed20940ec76fc397b25ae8/Standard_copy_icon.png?w=484&#x26;fm=avif" alt=""><figcaption><p>标准复制图标</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7y8WE9sWACC2KLASo9yASw/ec527c6f34836768e99d363e818a6911/2026-10-13_10-33-52.png?w=1213&#x26;fm=avif" alt=""><figcaption><p>复制密码</p></figcaption></figure></div>
 
 或者，您可以在项目旁边添加三个快速复制操作按钮，以将您的用户名、密码或验证码专门复制到剪贴板：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5w7lobEk81aOGfLKFjRp2e/301afdc4fffc7878b1b0baacc58e788b/Quick_copy_icons.png?w=482&#x26;fm=avif" alt=""><figcaption><p>快速复制操作</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5w7lobEk81aOGfLKFjRp2e/060b6f3a74577cb602f868c6df173aca/2026-10-19_10-24-14.png?w=1147&#x26;fm=avif" alt=""><figcaption><p>快速复制操作</p></figcaption></figure></div>
 
 该选项默认停用。要启用它，请转到**设置** → **外观**，然后打开**在密码库上显示快速复制操作**开关。
 
 ### 查看登录 <a href="#view-login" id="view-login"></a>
 
-当浏览器打开已保存的 URI 时，点击扩展中对应的登录项目即可打开**查看登录**页面。然后选择**自动填充**，即可在该页面输入您的信息：
+当浏览器打开已保存的 URI 时，点击扩展中对应的登录项目，即可打开**查看登录**页面。然后选择**自动填充**，即可在该页面输入您的信息：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/Y4VkZTrM140OgvjZe5lhc/a2f9c0003aec18d74b26581c57768e96/Autofill_on_View_Login.png?w=480&#x26;fm=avif" alt=""><figcaption><p>在查看登录上自动填充</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/Y4VkZTrM140OgvjZe5lhc/c310185e7eb2e85e6883c2e1a2414afb/2026-10-19_10-37-43.png?w=1147&#x26;fm=avif" alt=""><figcaption><p>在查看登录上自动填充</p></figcaption></figure></div>
 
-如果您选择**自动填充**并且您所在的网站与登录项目保存的 URI 不匹配时，您可以选择**自动填充并添加此网站**到登录项目，或者使用**自动填充但不添加**此网站到您的密码库。
+如果您选择**自动填充**，但您所在的网站与登录项目保存的 URI 不匹配时，您可以选择**自动填充并添加此网站**到登录项目，或者使用**自动填充但不添加**此网站到您的密码库。
 
 ### 拖放登录 <a href="#drag-and-drop-logins" id="drag-and-drop-logins"></a>
 
-浏览器扩展和桌面 App 包含将用户名和密码字段拖放到网站的登录表单中以填充凭据的功能：
-
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7m5Ghz2w281MDQXtvWVdAZ/ded43247a3295552fed4690a3431b095/browser_gif.gif?w=750&#x26;fm=avif" alt=""><figcaption><p>浏览器扩展的拖放功能</p></figcaption></figure></div>
-
-要拖放凭据：
+浏览器扩展和桌面 App 包含将用户名和密码字段拖放到网站的登录表单中以填充凭据的功能。要拖放凭据：
 
 1、将光标悬停在 Bitwarden 浏览器扩展或桌面 App 的**用户名**或**密码**字段上。
 
@@ -105,7 +101,7 @@ Bitwarden 的自动填充功能让登录变得快捷安全。当您访问网站�
 
 使用内嵌自动填充菜单可以快速输入来自您 Bitwarden 密码库中的登录凭据、[通行密钥](../more-autofill-options/autofill-passkeys.md)以及 [TOTP](../../your-vault/security-tools/totp.md) 代码。
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/H7DjdJNvQH00yGNLf5gsC/1ec6f0ce9a94862b0cae1d8b8d679fc8/2024-10-29_14-41-02.png?w=961&#x26;fm=avif" alt=""><figcaption><p>内嵌自动填充菜单</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/H7DjdJNvQH00yGNLf5gsC/00d3f6a11aab80f0423735a29667ed48/2026-10-19_10-54-29.png?w=1147&#x26;fm=avif" alt=""><figcaption><p>内嵌自动填充菜单</p></figcaption></figure></div>
 
 #### 激活内嵌自动填充菜单 <a href="#activate-the-inline-autofill-menu" id="activate-the-inline-autofill-menu"></a>
 
@@ -117,7 +113,7 @@ Bitwarden 的自动填充功能让登录变得快捷安全。当您访问网站�
 
 3、勾选**在表单字段显示自动填充建议**，这将打开更多选项。
 
-* （可选）如果您希望内嵌自动填充菜单[建议这些项目类型](../more-autofill-options/auto-fill-cards-and-identities.md#using-the-inline-menu)，请选中**将身份显示为建议**和**将支付卡显示为建议**。
+* （可选）如果您希望内嵌自动填充菜单[建议这些项目类型](../more-autofill-options/auto-fill-cards-and-identities.md#using-the-inline-menu)，请选中**将身份显示为建议**和/或**将支付卡显示为建议**。
 * （可选）要仅当选择 Bitwarden 图标时显示可用于自动填充的匹配项目，请选中**选择图标时显示建议**。如果此设置未勾选，则匹配的项目会立即出现在表单字段下方。
 
 我们建议您[停用浏览器的自动填充](../troubleshoot-autofill/disable-a-browsers-built-in-password-manager.md)选项。如果您的浏览器的自动填充功能已启用，它可能会与 Bitwarden 的自动填充菜单产生冲突。
@@ -133,12 +129,12 @@ Bitwarden 的自动填充功能让登录变得快捷安全。当您访问网站�
 2、将显示内嵌自动填充菜单。此时，请选择您希望在网站上使用的登录名或密码。
 
 {% hint style="info" %}
-没有看到您想使用的登录凭据吗？编辑密码库项目并选择**自动填充和保存**，或在 URI 字段中手动输入网站。
+没有看到您想使用的登录凭据吗？编辑密码库项目并选择**自动填充并保存**，或在 URI 字段中手动输入网站。
 {% endhint %}
 
-3、如果没有为该网站保存凭据，请选择✚**新建项目**，浏览器扩展将打开一个新的项目，您可以在其中保存新的登录凭据。
+3、如果没有为该网站保存凭据，请选择 <i class="fa-plus">:plus:</i>**新增项目**，浏览器扩展将打开一个新的项目，您可以在其中保存新的登录凭据。
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1nVpqyl5FuzMPIaKezwZ8c/8a715cb0b1e1423815f0b66b0e8b1b42/web-browser-extension-autofill-newitem.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>创建项目</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1nVpqyl5FuzMPIaKezwZ8c/2f129d39bec874d349a9022a732bbff1/2026-10-19_11-35-54.png?w=1147&#x26;fm=avif" alt=""><figcaption><p>创建项目</p></figcaption></figure></div>
 
 {% hint style="info" %}
 如果内嵌自动填充菜单对浏览器造成意外干扰，可按 `Esc` 键将其关闭。
@@ -223,7 +219,7 @@ Bitwarden 的自动填充功能让登录变得快捷安全。当您访问网站�
 ### 页面加载时 <a href="#on-page-load" id="on-page-load"></a>
 
 {% hint style="danger" %}
-此功能默认情况下被禁用，因为虽然它通常比较安全，但受损或不受信任的网站可能会利用此功能窃取凭据。
+此功能默认情况下被禁用，因为虽然它通常比较安全，但入侵或不受信任的网站可能会利用此功能窃取凭据。
 
 浏览器扩展不允许在页面加载时自动填充[不受信任的 iframe](autofill-from-browser-extensions.md#auto-fill-in-inframes)，并且当根据[该项目的已保存 URI](../troubleshoot-autofill/forming-uris-for-autofill.md) 预期使用 HTTPS 时，浏览器扩展将在 HTTP 站点上自动填充之前向用户发出警告。
 {% endhint %}
@@ -232,9 +228,9 @@ Bitwarden 的自动填充功能让登录变得快捷安全。当您访问网站�
 
 要启用此功能，请导航到浏览器扩展中的**设置** → **自动填充**，勾选**页面加载时自动填充**复选框，然后选择默认行为。启用并设置默认行为后，您还可以为每一个密码库项目单独指定页面加载时的自动填充行为：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5PxR0j79XtzMCrF4R6xUtu/49fca8557bb393247d750e3b3030c0e8/2024-12-03_09-14-59.png?w=978&#x26;fm=avif" alt=""><figcaption><p>页面加载选项</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5PxR0j79XtzMCrF4R6xUtu/662d7f93d31c75d1a2303758294e49e1/2026-10-19_15-40-32.png?w=1087&#x26;fm=avif" alt=""><figcaption><p>页面加载选项</p></figcaption></figure></div>
 
-使用此约定，您可以将浏览器扩展设置为，例如：
+使用此约定，您可以将浏览器扩展设置为例如：
 
 * 仅对指定的少数几个项目执行页面加载时自动填充（即对所有密码库项目**默认关闭**，并对指定的项目**手动打开**）。
 * 对除指定的少数几个项目之外的所有项目执行页面加载时自动填充（即对所有密码库项目**默认打开**，并对指定的项目**手动关闭**）。
@@ -265,7 +261,7 @@ Bitwarden 的自动填充功能让登录变得快捷安全。当您访问网站�
 
 您可以[使用通行密钥登录](../more-autofill-options/autofill-passkeys.md)网站。保存新通行密钥时，网站 URI 会保存在登录项目中。要使用通行密钥，请打开网站如何开始通行密钥登录流程。相关的通行密钥将显示在 Bitwarden 浏览器扩展对话框中。选择您要使用的通行密钥，然后按**确认**。
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5KeuUZox5shd0zDMxPHKXn/1aab35dfceed0ed9cdb17b143be9a890/2024-10-29_11-39-33.png?w=961&#x26;fm=avif" alt=""><figcaption><p>使用通行密钥登录</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5KeuUZox5shd0zDMxPHKXn/e28ff9f8b9e8716437963fb00c2aff5d/2026-10-19_15-49-23.png?w=1090&#x26;fm=avif" alt=""><figcaption><p>使用通行密钥登录</p></figcaption></figure></div>
 
 [内嵌自动填充菜单](autofill-from-browser-extensions.md#inline-auto-fill-menu)还可用于使用通行密钥轻松进行身份验证。
 

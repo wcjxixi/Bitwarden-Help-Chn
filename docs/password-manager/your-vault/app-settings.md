@@ -90,7 +90,6 @@
 * **密码库自定义**
   * **显示网站图标并获取更改密码的 URL**：允许 Bitwarden 获取存储在您密码库中的凭据的[网站图标](../../security/data/website-icons.md)和[更改密码的 URL](security-tools/change-at-risk-passwords.md)。
   * **在密码库上显示快速复制操作**：在密码库视图中的每个项目上显示[用于复制用户名或密码的按钮](../autofill/autofill-from/autofill-from-browser-extensions.md#copy-credentials)。
-  * **点击自动填充建议中的项目以填充**：[点击密码库视图中的项目](../autofill/autofill-from/autofill-from-browser-extensions.md#click-items)以自动填充其凭据，而不是点击「填充」按钮。
 
 </details>
 
@@ -222,8 +221,6 @@
 
 * **保持 Bitwarden 在后台运行**：当您关闭窗口时，可以从托盘访问 Bitwarden。建议在使用 SSH 代理或浏览器集成时使用。
 * **登录时自动启动**：登录到您的计算机时，自动启动 Bitwarden 桌面 App。
-* **允许浏览器集成**：(非 Safari) 允许 Bitwarden 浏览器扩展与[桌面 App 集成](../../account/log-in-and-unlock/more-log-in-unlock-methods/unlocking-with-biometrics.md#set-up-biometrics-for-browser-extension)以进行生物识别解锁。在 Safari 中，无需激活此选项即可使用集成功能。
-  * **要求浏览器集成验证**：在 Bitwarden 桌面 App 和浏览器扩展之间建立集成时，要求确认[指纹短语](../../security/encryption/account-fingerprint-phrase.md)。
 * **使用硬件加速**：如果您遇到图形或性能问题，请关闭此选项。
 * **启用 SSH 代理**：允许 Bitwarden 桌面 App 充当 [SSH 代理](../developer-tools/ssh/ssh-agent.md)。
 * **主题**：切换 Bitwarden 的颜色模式（浅色模式、深色模式或跟随系统）。
@@ -243,8 +240,6 @@
 
 * **保持 Bitwarden 在后台运行**：当您关闭窗口时，可以从托盘访问 Bitwarden。建议在使用 SSH 代理或浏览器集成时使用。
 * **登录时自动启动**：当你登录到计算机时，自动启动 Bitwarden 桌面 App。
-* **允许浏览器集成**：(非 Safari) 允许 Bitwarden 浏览器扩展与[桌面 App 集成](../../account/log-in-and-unlock/more-log-in-unlock-methods/unlocking-with-biometrics.md#set-up-biometrics-for-browser-extension)以进行生物识别解锁。在 Safari 中，无需激活此选项即可使用集成功能。
-  * **要求浏览器集成验证**：在 Bitwarden 桌面 App 和浏览器扩展之间建立集成时，要求确认[指纹短语](../../security/encryption/account-fingerprint-phrase.md)。
 * **使用硬件加速**：如果您遇到图形或性能问题，请关闭此选项。
 * **启用 SSH 代理**：允许 Bitwarden 桌面 App 充当 [SSH 代理](../developer-tools/ssh/ssh-agent.md)。
 * **允许屏幕截图**：允许 Bitwarden 桌面 App 出现在截图和屏幕共享中。关闭时，桌面 App 在大多数截图和屏幕共享中将不可见。
@@ -266,8 +261,6 @@
 
 * **保持 Bitwarden 在后台运行**：当您关闭窗口时，可以从托盘访问 Bitwarden。建议在使用 SSH 代理或浏览器集成时使用。
 * **登录时自动启动**：当你登录到计算机时，自动启动 Bitwarden 桌面 App。
-* **允许浏览器集成**：(非 Safari) 允许 Bitwarden 浏览器扩展与[桌面 App 集成](../../account/log-in-and-unlock/more-log-in-unlock-methods/unlocking-with-biometrics.md#set-up-biometrics-for-browser-extension)以进行生物识别解锁。在 Safari 中，无需激活此选项即可使用集成功能。
-  * **要求浏览器集成验证**：在 Bitwarden 桌面 App 和浏览器扩展之间建立集成时，要求确认[指纹短语](../../security/encryption/account-fingerprint-phrase.md)。
 * **使用硬件加速**：如果遇到图形或性能问题，请关闭此选项。
 * **启用 SSH 代理**：允许 Bitwarden 桌面 App 充当 [SSH 代理](../developer-tools/ssh/ssh-agent.md)。
 * **允许屏幕截图**：允许 Bitwarden 桌面 App 出现在截图和屏幕共享中。关闭时，桌面 App 在大多数截图和屏幕共享中将不可见。
