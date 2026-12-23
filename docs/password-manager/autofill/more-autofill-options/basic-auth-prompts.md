@@ -10,7 +10,7 @@
 
 **Chrome、Edge、Firefox 和 Opera** 的 Bitwarden 浏览器扩展可以为您答复这些提示。基本身份验证自动填充**默认关闭**。
 
-## 开启基本验证自动填充 <a href="#turn-on-basic-auth-autofill" id="turn-on-basic-auth-autofill"></a>
+## 开启基本身份验证自动填充 <a href="#turn-on-basic-auth-autofill" id="turn-on-basic-auth-autofill"></a>
 
 基本身份验证自动填充是**针对每一个单个登录项目单独开启的**。开启后，该状态会被保存并在 App 之间同步。要开启它：
 
