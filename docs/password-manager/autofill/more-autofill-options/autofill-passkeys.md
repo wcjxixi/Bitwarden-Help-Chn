@@ -31,10 +31,10 @@ Bitwarden 提供三种通行密钥功能：
 * **同步型或设备绑定型**：同步型通行密钥（例如存储在 Bitwarden 中的通行密钥）可在您使用 Bitwarden 的所有设备上使用。设备绑定型通行密钥则存储在单个硬件（例如 YubiKey）上，无法复制。
 * **可发现型或不可发现型**：可发现的通行密钥允许您无需输入用户名或密码即可登录。不可发现的 FIDO2 凭据通常用于在输入密码后进行双重身份验证 (2FA)。
 
-可被发现的通行密钥和不可被发现的 FIDO2 凭据都可以存储在 Bitwarden 中，并用于登录具有通行密钥功能的网站。保存在 Bitwarden 中的通行密钥会在您使用 Bitwarden 的设备之间同步。
+可发现的通行密钥和不可发现的 FIDO2 凭据都可以存储在 Bitwarden 中，并用于登录具有通行密钥功能的网站。保存在 Bitwarden 中的通行密钥会在您使用 Bitwarden 的设备之间同步。
 
 {% hint style="info" %}
-部分通行密钥支持允许它们生成加密密钥的 [PRF 扩展](https://bitwarden.com/blog/prf-webauthn-and-its-role-in-passkeys/)。要[使用通行密钥而非主密码解锁 Bitwarden 密码库](../../../account/log-in-and-unlock/more-log-in-unlock-methods/log-in-with-passkeys.md)，您需要一个支持 PRF 的通行密钥。
+部分通行密钥支持允许它们生成加密密钥的 [PRF 扩展](https://bitwarden.com/blog/prf-webauthn-and-its-role-in-passkeys/)。要[使用通行密钥而非主密码解锁 Bitwarden 密码库](../../../account/log-in-and-unlock/more-log-in-unlock-methods/log-in-with-passkeys.md)，您需要支持 PRF 的通行密钥。
 {% endhint %}
 
 ## 使用 Bitwarden 保存和自动填充通行密钥 <a href="#using-passkeys-with-bitwarden" id="using-passkeys-with-bitwarden"></a>
@@ -59,23 +59,23 @@ Bitwarden 不会提示或允许您在密码库中保存用于登录任何 Bitwar
 
 ### 创建通行密钥 <a href="#create-a-passkey" id="create-a-passkey"></a>
 
-在网站或 App 上创建新的通行密钥时，Bitwarden 会提示您存储此通行密钥：
+在网站或 App 上创建新的通行密钥时，浏览器扩展将会提示您**存储通行密钥作为新的登录**：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3kj9zFGb1nJgW236SUaBON/4a6fc1892506164f37586fa4a4fc9aa2/2024-10-29_11-33-21.png?w=961&#x26;fm=avif" alt=""><figcaption><p>保存通行密钥</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3kj9zFGb1nJgW236SUaBON/a242cc41d3133e1c93f36c7e3e85d0c1/43a75638-f7bd-4ca6-bc30-45d3f89c8628.png?w=946&#x26;fm=avif" alt=""><figcaption><p>保存通行密钥</p></figcaption></figure></div>
 
 {% hint style="info" %}
 如果您不希望将通行密钥存储在 Bitwarden 中，请选择**使用您的设备或硬件密钥**。
 {% endhint %}
 
-每个登录项目只能保存一个通行密钥。如果某项服务已存在通行密钥，可覆盖现有通行密钥，或选择 <i class="fa-plus">:plus:</i> 添加图标来创建新的登录项目以存储额外的通行密钥：
+每个登录项目只能保存一个通行密钥。如果某项服务已存在通行密钥，可覆盖现有通行密钥，或选择 <i class="fa-plus">:plus:</i>**新增**来创建新的登录项目以存储额外的通行密钥：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2GnYjzxkUFsYftwOSKz1Fi/e065e2784cd4b1eb21470fdfd64a35e9/2024-10-29_11-37-38.png?w=961&#x26;fm=avif" alt=""><figcaption><p>为现有登录保存通行密钥</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2GnYjzxkUFsYftwOSKz1Fi/5c5e53c87ddee706df8db07fed8e7e16/Save_passkey_with_existing_login.png?w=954&#x26;fm=avif" alt=""><figcaption><p>为现有登录保存通行密钥</p></figcaption></figure></div>
 
 ### 使用存储在 Bitwarden 中的通行密钥登录 <a href="#sign-in-using-a-passkey-stored-in-bitwarden" id="sign-in-using-a-passkey-stored-in-bitwarden"></a>
 
-首先，确认**询问保存和使用通行密钥**选项已开启。然后在网站上发起通行密钥登录。从弹出的窗口中选择已保存的通行密钥：
+首先，请确认在**设置** → **通知**中的**询问保存和使用通行密钥**扩展程序设置已开启。然后，在网站上发起通行密钥登录。从弹出的窗口中选择已保存的通行密钥：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5KeuUZox5shd0zDMxPHKXn/1aab35dfceed0ed9cdb17b143be9a890/2024-10-29_11-39-33.png?w=961&#x26;fm=avif" alt=""><figcaption><p>使用通行密钥登录</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5KeuUZox5shd0zDMxPHKXn/e28ff9f8b9e8716437963fb00c2aff5d/2026-10-19_15-49-23.png?w=1090&#x26;fm=avif" alt=""><figcaption><p>使用通行密钥登录</p></figcaption></figure></div>
 
 或者，也可以使用[内嵌自动填充菜单](../autofill-from/autofill-from-browser-extensions.md#inline-auto-fill-menu)通过通行密钥进行身份验证。
 
@@ -230,7 +230,7 @@ Bitwarden 不会提示或允许您在密码库中保存用于登录任何 Bitwar
 
 您可以在任何 Bitwarden App 中访问已保存的通行密钥。在登录项目内，**通行密钥**字段会显示该通行密钥的创建日期和时间：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2SofQpuQstpo6gnIg9irwM/5ad0255aa61813dd55a6d4081e7c234d/2024-12-02_16-07-56.png?w=1205&#x26;fm=avif" alt=""><figcaption><p>您的密码库中的通行密钥</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2SofQpuQstpo6gnIg9irwM/3d326558046f8652eb9983ab4b439088/Passkey_in_your_vault_.png?w=1168&#x26;fm=avif" alt=""><figcaption><p>您的密码库中的通行密钥</p></figcaption></figure></div>
 
 {% hint style="info" %}
 如果此登录项目启用了[主密码二次验证](../../your-vault/security-tools/master-password-re-prompt.md)，您需要重新输入主密码才能访问此通行密钥。
@@ -242,9 +242,9 @@ Bitwarden 不会提示或允许您在密码库中保存用于登录任何 Bitwar
 
 1、从 Password Manager 网页 App、浏览器扩展或桌面 App 打开项目的**编辑**界面。
 
-2、选择**通行密钥**字段的 <i class="fa-circle-minus">:circle-minus:</i>删除图标。
+2、选择**通行密钥**字段的 <i class="fa-circle-minus">:circle-minus:</i>**删除**图标。
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/448nZ5ybyis0nUEwWsq6kt/8442776aca2a73eec13d30ce25b08f9a/2024-12-02_16-08-55.png?w=694&#x26;fm=avif" alt=""><figcaption><p>删除通行密钥</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/448nZ5ybyis0nUEwWsq6kt/8d16b96b525ccc83cdce8a65d690469a/Delete_a_passkey.png?w=1170&#x26;fm=avif" alt=""><figcaption><p>删除通行密钥</p></figcaption></figure></div>
 
 3、选择**删除**以确认。
 
