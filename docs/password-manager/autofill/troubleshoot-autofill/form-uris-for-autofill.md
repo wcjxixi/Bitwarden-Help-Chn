@@ -1,10 +1,10 @@
-# 用于自动填充的 URI
+# 自动填充表单 URI
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/article/uri-match-detection/)
 {% endhint %}
 
-在登录项目中包含统一资源标识符 (URI) 以使用[自动填充](../autofill-from/autofill-from-browser-extensions.md)，然后选择 <i class="fa-arrow-up-right-from-square">:arrow-up-right-from-square:</i>**启动**图标直接从您的密码库打开网站或 App。URI 是一串字符，用于标识网站地址 (URL)、服务器 IP 地址、[移动 App 包 ID](forming-uris-for-autofill.md#uris-for-mobile-apps) 等。
+在登录项目中包含统一资源标识符 (URI) 以使用[自动填充](../autofill-from/autofill-from-browser-extensions.md)，然后选择 <i class="fa-arrow-up-right-from-square">:arrow-up-right-from-square:</i>**启动**图标直接从您的密码库打开网站或 App。URI 是一串字符，用于标识网站地址 (URL)、服务器 IP 地址、[移动 App 包 ID](form-uris-for-autofill.md#uris-for-mobile-apps) 等。
 
 ## 将 URI 保存到登录项目 <a href="#save-uris-in-login-items" id="save-uris-in-login-items"></a>
 
@@ -12,15 +12,15 @@
 
 您可以将多个 URI 添加到单个登录项目。要重新排序，请在网页 App 或浏览器扩展中编辑项目，然后通过拖放将 URI 调整为您偏好的顺序：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/aDbOEJ6x8G44gkDYcuHJ6/dfef7ac49894805dd0e1e718452e6a60/2025-03-25_09-45-56.png?w=967&#x26;fm=avif" alt=""><figcaption><p>编辑网站 (URI) 字段</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/aDbOEJ6x8G44gkDYcuHJ6/d8f3ac2b9268b90760f5e38a79a4a812/2026-10-20_15-14-44.png?w=1061&#x26;fm=avif" alt=""><figcaption><p>编辑网站 (URI) 字段</p></figcaption></figure></div>
 
 ### 将 URI 保存到现有登录项目 <a href="#save-uri-to-existing-login-item" id="save-uri-to-existing-login-item"></a>
 
 您可以使用浏览器扩展来自动填充与您尝试登录的网站没有匹配 URI 的登录项目。
 
-1、打开浏览器扩展并找到您要填充的登录项目。该项目可以被搜索，或位于**所有项目**列表中。选择 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> 菜单然后选择**自动填充**。确认自动填充界面将显示在浏览器中。此界面将显示保存到登录项目的所有 URI，以及您当前所在网站的 URI。
+1、打开浏览器扩展并找到您要填充的登录项目。该项目可以被搜索，或位于**所有项目**列表中。选择 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> 菜单，然后选择**自动填充**。浏览器将显示确认自动填充界面。此界面将显示已保存到登录项目的所有 URI，以及您当前所在网站的 URI。
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/67h2UzB5cit1oVpEKTUcVs/dfeadfd6749961b76fb9746a36cc9085/2025-12-04_09-37-06.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>确认自动填充</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/67h2UzB5cit1oVpEKTUcVs/ccd62676c1ae4f419b91c9e0ad0a39b5/2026-10-20_14-19-44.png?w=1012&#x26;fm=avif" alt=""><figcaption><p>确认自动填充</p></figcaption></figure></div>
 
 2、选择您想要执行的操作。
 
@@ -41,7 +41,7 @@
 {% tab title="iOS" %}
 在 iOS 上，查找原生应用程序 URI 的最简单方法是：
 
-1. 在 App 的登录界面，点击 <i class="fa-key">:key:</i>**密码**打开 Bitwarden。
+1. 在 App 的登录界面，使用 <i class="fa-key">:key:</i>**密码**打开 Bitwarden。
 2. 打开 Bitwarden 后，选择屏幕右上角的 <i class="fa-plus">:plus:</i>图标。
 3. URI 将自动包含到新的密码库项目中（如果 App 允许），可以将其复制并粘贴到任何现有的登录项目中。
 {% endtab %}
@@ -58,9 +58,9 @@
 
 在 Android 上，查找原生应用程序 URI 的最简单方法是：
 
-1. 访问 Google Play 商店中的 App 页面。
-2. 找到分享按钮并将链接复制到剪贴板。
-3.  将复制的链接粘贴到可以阅读的地方。此链接看起来像这样：
+1. 访问 Google Play Store 中的 App 页面。
+2. 找到分享按钮，然后将链接复制到剪贴板。
+3.  将复制的链接粘贴到可以查看的地方。此链接看起来像这样：
 
     `https://play.google.com/store/apps/details?id=com.instagram.android`，`id=` 之后的值就是您的 URI，在本示例中为 `com.instagram.android`。
 {% endtab %}
@@ -72,11 +72,11 @@ Android 版本 13 及更高版本支持启动应用程序。
 
 ## 设置匹配检测 <a href="#match-detection-options" id="match-detection-options"></a>
 
-您可以微调 Bitwarden 将您保存的 URI 与您当前使用的网站或 App 进行比较的方式，确保在合适的时间将您的凭据建议为自动填充。有多种[匹配检测选项](forming-uris-for-autofill.md#match-detection-options-1)可供选择。
+您可以微调 Bitwarden 将您保存的 URI 与您当前使用的网站或 App 进行比较的方式，确保在合适的时间将您的凭据建议为自动填充。有多种[匹配检测选项](form-uris-for-autofill.md#match-detection-options-1)可供选择。
 
 ### 默认匹配检测 <a href="#default-match-detection" id="default-match-detection"></a>
 
-所有新登录项目的默认 URI 匹配方式是[**基础域名**](forming-uris-for-autofill.md#base-domain)。要更改您的账户的默认匹配检测：
+所有新登录项目的默认 URI 匹配方式是[**基础域名**](form-uris-for-autofill.md#base-domain)。要更改您的账户的默认匹配检测：
 
 1. 转到 <i class="fa-gear-complex">:gear-complex:</i>**设置**。
 2. 选择**自动填充**。
@@ -114,7 +114,7 @@ Android 版本 13 及更高版本支持启动应用程序。
 | `http://yahoo.com`            | <i class="fa-xmark">:xmark:</i> |
 
 {% hint style="info" %}
-带有本地 TLD（例如 `http://mysite.local` 或 `https://mysite.lan`）或单术语主机名（例如 `http://localdevice`）URI 的用于自动填充的登录项目，将无法使用基础域名检测。我们建议使用[主机匹配](forming-uris-for-autofill.md#host)。
+带有本地 TLD（例如 `http://mysite.local` 或 `https://mysite.lan`）或单术语主机名（例如 `http://localdevice`）URI 的用于自动填充的登录项目，将无法使用基础域名检测。我们建议使用[主机匹配](form-uris-for-autofill.md#host)。
 {% endhint %}
 
 > **\[译者注]**：本地 TLD、单术语主机名，通常用于本地环境，而不是互联网上的公开服务。因此，Bitwarden 等工具无法对它们进行基础域名检测。
@@ -225,5 +225,5 @@ URI 为 `^https://[a-z]+\.wikipedia\.org/w/index\.php`，使用正则表达式�
 Bitwarden 维护一个经过审核的主要网站的默认等效域名列表，例如 `apple.com` 和 `icloud.com`，以改善您的自动填填充体验。您可以将鼠标悬停在任何给定的等效域名上，然后使用 <i class="fa-gear-complex">:gear-complex:</i>选项菜单选择 <i class="fa-xmark">:xmark:</i>**排除**，以禁用该等效域名。
 
 {% hint style="success" %}
-对于使用[精确匹配检测](forming-uris-for-autofill.md#exact)的项目，等效域名将被忽略。例如，一个保存的 URI 为 `apple.com` 并设置为**精确**的项目，将不会为 `icloud.com` 提供自动填充，即使 `icloud.com` 是默认的等效域名。
+对于使用[精确匹配检测](form-uris-for-autofill.md#exact)的项目，等效域名将被忽略。例如，一个保存的 URI 为 `apple.com` 并设置为**精确**的项目，将不会为 `icloud.com` 提供自动填充，即使 `icloud.com` 是默认的等效域名。
 {% endhint %}

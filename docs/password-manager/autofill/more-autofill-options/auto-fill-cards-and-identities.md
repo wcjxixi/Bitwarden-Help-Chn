@@ -4,7 +4,7 @@
 对应的[官方文档地址](https://bitwarden.com/help/article/auto-fill-card-id/)
 {% endhint %}
 
-Bitwarden 不仅限于[自动填充用户名和密码](../autofill-from/autofill-from-browser-extensions.md)！Bitwarden 浏览器扩展和 Android App 还可以自动填充[支付卡](../../your-vault/vault-items/vault-items.md#zhi-fu-ka)和[身份](../../your-vault/vault-items/vault-items.md#shen-fen)，从而简化网上购物、账户创建等操作。
+Bitwarden 不止于[自动填充用户名和密码](../autofill-from/autofill-from-browser-extensions.md)！Bitwarden 浏览器扩展和 Android App 还可以自动填充[支付卡](../../your-vault/vault-items/vault-items.md#zhi-fu-ka)和[身份](../../your-vault/vault-items/vault-items.md#shen-fen)，从而简化网上购物、账户创建等操作。
 
 ## 设置支付卡 & 身份自动填充 <a href="#set-up-card-and-identity-autofill" id="set-up-card-and-identity-autofill"></a>
 

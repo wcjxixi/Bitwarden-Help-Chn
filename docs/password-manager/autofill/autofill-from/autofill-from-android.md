@@ -9,7 +9,7 @@ Bitwarden 可以在 Android App 和网站中自动填充您的登录，让您既
 目前，移动端自动填充尚不支持自定义字段和拆分登录工作流程（当用户名和密码字段显示在单独的界面上时）。
 
 {% hint style="warning" %}
-对于要安装的应用程序，请务必**仅安装并自动填充来自受信任来源**（例如 Google Play Store 或 F-Droid）**的应用程序**，因为恶意应用程序可能会伪造知名应用程序的包名称。[了解更多](../troubleshoot-autofill/forming-uris-for-autofill.md#android)。
+对于要安装的应用程序，请务必**仅安装并自动填充来自受信任来源**（例如 Google Play Store 或 F-Droid）**的应用程序**，因为恶意应用程序可能会伪造知名应用程序的包名称。[了解更多](../troubleshoot-autofill/form-uris-for-autofill.md#android)。
 {% endhint %}
 
 ## 设置自动填充 <a href="#set-up-autofill" id="set-up-autofill"></a>
@@ -63,7 +63,7 @@ Bitwarden 可以在 Android App 和网站中自动填充您的登录，让您既
 
 ### 弹窗 <a href="#popup" id="popup"></a>
 
-当设备聚焦于包含[匹配登录项目](../troubleshoot-autofill/forming-uris-for-autofill.md)的输入框时，此方法会叠加显示弹出菜单。若密码库处于解锁状态，您将获得立即自动填充或打开密码库的选项：
+当设备聚焦于包含[匹配登录项目](../troubleshoot-autofill/form-uris-for-autofill.md)的输入框时，此方法会叠加显示弹出菜单。若密码库处于解锁状态，您将获得立即自动填充或打开密码库的选项：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1fIoPhOLMcXzvd0Y8aw1pm/642f9f722291f2de3daf93f2fd9a6450/2025-07-30_10-59-13.png?w=705&#x26;fm=avif" alt=""><figcaption><p>Android 弹窗自动填充</p></figcaption></figure></div>
 

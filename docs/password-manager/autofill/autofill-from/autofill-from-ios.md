@@ -11,7 +11,7 @@ Bitwarden 可以自动填充您的密码和通行密钥，以便您可以无缝�
 ## 设置自动填充 <a href="#setup-auto-fill" id="setup-auto-fill"></a>
 
 {% hint style="info" %}
-大多数自动填充方式要求登录项目具有[分配的网站 URI](../troubleshoot-autofill/forming-uris-for-autofill.md)。
+大多数自动填充方式要求登录项目具有[分配的网站 URI](../troubleshoot-autofill/form-uris-for-autofill.md)。
 {% endhint %}
 
 iOS 上有几种不同的自动填充方式：
@@ -54,7 +54,7 @@ iOS 上有几种不同的自动填充方式：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/vQG8BTWlHg2AQxBlXe4S3/63f2a5e9c32c2f38b29ec0ab0af24d57/autofill-ios.jpeg?w=932&#x26;fm=avif" alt=""><figcaption><p>iOS 上的自动填充</p></figcaption></figure></div>
 
-3、如果显示一个[匹配的登录](../troubleshoot-autofill/forming-uris-for-autofill.md)，请点击以自动填充。如果显示 <i class="fa-key">:key:</i>**密码**按钮，请点击它浏览您的密码库以搜索要使用的登录项目。如果显示 <i class="fa-key">:key:</i>**密码**按钮，可能是因为您的密码库中没有具有[匹配 URI](../troubleshoot-autofill/forming-uris-for-autofill.md) 的项目。
+3、如果显示一个[匹配的登录](../troubleshoot-autofill/form-uris-for-autofill.md)，请点击以自动填充。如果显示 <i class="fa-key">:key:</i>**密码**按钮，请点击它浏览您的密码库以搜索要使用的登录项目。如果显示 <i class="fa-key">:key:</i>**密码**按钮，可能是因为您的密码库中没有具有[匹配 URI](../troubleshoot-autofill/form-uris-for-autofill.md) 的项目。
 
 {% hint style="info" %}
 遇到 `Biometric unlock disabled pending verification of master password`（生物识别解锁已禁用，等待验证主密码） 消息吗？了解[该怎么做](../auto-fill-faqs.md#q-what-do-i-do-about-biometric-unlock-disabled-pending-verification-of-master-password)。
@@ -90,10 +90,10 @@ iOS 上有几种不同的自动填充方式：
 如果您启用了[使用生物识别解锁](../../../account/log-in-and-unlock/more-log-in-unlock-methods/unlocking-with-biometrics.md)，则首次点击此选项时，将提示您验证您的主密码。
 {% endhint %}
 
-4、Bitwarden 界面将在您的设备上向上滑出，并列出此网站的[匹配登录项目](../troubleshoot-autofill/forming-uris-for-autofill.md)。点击该项目以自动填充。
+4、Bitwarden 界面将在您的设备上向上滑出，并列出此网站的[匹配登录项目](../troubleshoot-autofill/form-uris-for-autofill.md)。点击该项目以自动填充。
 
 {% hint style="success" icon="lightbulb" %}
-如果未列出登录项目，则可能是因为您的密码库中没有与 [URI 匹配](../troubleshoot-autofill/forming-uris-for-autofill.md)的项目。
+如果未列出登录项目，则可能是因为您的密码库中没有与 [URI 匹配](../troubleshoot-autofill/form-uris-for-autofill.md)的项目。
 {% endhint %}
 
 ### 长按文本字段自动填充 <a href="#long-press-a-text-field" id="long-press-a-text-field"></a>

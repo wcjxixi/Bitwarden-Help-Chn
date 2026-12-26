@@ -232,7 +232,7 @@ bw generate -uln --length 14
 
 选择此类型以使用您的电子邮箱提供商的子地址（也称为「附加地址」或「别名」）功能。这将基于您指定的**电子邮箱地址**生成一个附加地址（以 `+` 和随机字符串命名）的用户名。
 
-在浏览器扩展、移动 App 和桌面 App 的「添加/编辑项目」界面，您可以选择使用**随机**（例如 `alice+gsd4aqqe@bitwarden.com`）生成用户名，或基于项目的**域名**（例如 `alice+github.com@bitwarden.com`）生成用户名。**域名**仅限于浏览器和桌面 App，因为它需要知道登录的 [URI](../../autofill/troubleshoot-autofill/forming-uris-for-autofill.md)，在其他位置，用户名生成器默认使用**随机字符串**。
+在浏览器扩展、移动 App 和桌面 App 的「添加/编辑项目」界面，您可以选择使用**随机**（例如 `alice+gsd4aqqe@bitwarden.com`）生成用户名，或基于项目的**域名**（例如 `alice+github.com@bitwarden.com`）生成用户名。**域名**仅限于浏览器和桌面 App，因为它需要知道登录的 [URI](../../autofill/troubleshoot-autofill/form-uris-for-autofill.md)，在其他位置，用户名生成器默认使用**随机字符串**。
 
 {% hint style="success" icon="lightbulb" %}
 **为什么要使用附加地址电子邮箱？**
@@ -244,7 +244,7 @@ bw generate -uln --length 14
 
 选择此类型以使用您的域名配置的 Catch-all 收件箱。这将在您指定的**域名**中生成一个随机的电子邮箱地址。
 
-在浏览器扩展和桌面 App 的添加/编辑项目界面，您可以选择使用**随机**（例如 `bqzjlero@gardenllc.com`）字符串生成用户名，或基于项目的**域名**（例如 `twitter.com@gardenllc.com`）生成用户名。**域名**仅限于浏览器和桌面上的添加/编辑界面，因为它需要知道登录的 [URI](../../autofill/troubleshoot-autofill/forming-uris-for-autofill.md)，在其他位置，用户名生成器默认为**随机**。
+在浏览器扩展和桌面 App 的添加/编辑项目界面，您可以选择使用**随机**（例如 `bqzjlero@gardenllc.com`）字符串生成用户名，或基于项目的**域名**（例如 `twitter.com@gardenllc.com`）生成用户名。**域名**仅限于浏览器和桌面上的添加/编辑界面，因为它需要知道登录的 [URI](../../autofill/troubleshoot-autofill/form-uris-for-autofill.md)，在其他位置，用户名生成器默认为**随机**。
 
 {% hint style="success" icon="lightbulb" %}
 **为什么要使用 Catch-all 电子邮箱？**

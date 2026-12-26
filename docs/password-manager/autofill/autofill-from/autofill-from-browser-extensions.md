@@ -12,7 +12,7 @@ Bitwarden 的自动填充功能让登录变得快捷安全。当您访问网站�
 
 ## 设置自动填充 <a href="#setup-auto-fill" id="setup-auto-fill"></a>
 
-首先，所有浏览器扩展的自动填充方式都要求您的登录项目[已分配网站 URI](../troubleshoot-autofill/forming-uris-for-autofill.md)。这样才能将您保存的凭据关联到正确的网站。
+首先，所有浏览器扩展的自动填充方式都要求您的登录项目[已分配网站 URI](../troubleshoot-autofill/form-uris-for-autofill.md)。这样才能将您保存的凭据关联到正确的网站。
 
 接下来，不同自动填充方式的配置和使用步骤各不相同，具体说明请参见下文。
 
@@ -53,7 +53,7 @@ Bitwarden 的自动填充功能让登录变得快捷安全。当您访问网站�
 这将把您保存的详细信息填入到检测到的输入字段中。如果网页或服务包含多个具有相关 URI 的项目，Bitwarden 将始终自动填充上次使用的登录信息。
 
 {% hint style="info" %}
-如果目标字段位于[不受信任的 iframe](autofill-from-browser-extensions.md#autofill-in-iframes) 中，或者当前站点使用 HTTP（[项目已保存 URI](../troubleshoot-autofill/forming-uris-for-autofill.md) 要求使用 HTTPS）您可能会在自动填充之前收到警告。
+如果目标字段位于[不受信任的 iframe](autofill-from-browser-extensions.md#autofill-in-iframes) 中，或者当前站点使用 HTTP（[项目已保存 URI](../troubleshoot-autofill/form-uris-for-autofill.md) 要求使用 HTTPS）您可能会在自动填充之前收到警告。
 {% endhint %}
 
 若要在**自动填充建议**中打开某个条目，请选择 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> **菜单**图标 → **查看**。
@@ -95,7 +95,7 @@ Bitwarden 的自动填充功能让登录变得快捷安全。当您访问网站�
 对于下面描述的所有自动填充选项，在两种情况下您可能会在自动填充之前收到警告：
 
 * 如果目标字段位于[不受信任的 iframe](autofill-from-browser-extensions.md#autofill-in-iframes) 中。
-* 当前站点使用 HTTP，但[项目保存的 URI](../troubleshoot-autofill/forming-uris-for-autofill.md) 要求 HTTPS。
+* 当前站点使用 HTTP，但[项目保存的 URI](../troubleshoot-autofill/form-uris-for-autofill.md) 要求 HTTPS。
 
 ### 内嵌菜单 <a href="#inline-menu" id="inline-menu"></a>
 
@@ -221,7 +221,7 @@ Bitwarden 的自动填充功能让登录变得快捷安全。当您访问网站�
 {% hint style="danger" %}
 此功能默认情况下被禁用，因为虽然它通常比较安全，但入侵或不受信任的网站可能会利用此功能窃取凭据。
 
-浏览器扩展不允许在页面加载时自动填充[不受信任的 iframe](autofill-from-browser-extensions.md#auto-fill-in-inframes)，并且当根据[该项目的已保存 URI](../troubleshoot-autofill/forming-uris-for-autofill.md) 预期使用 HTTPS 时，浏览器扩展将在 HTTP 站点上自动填充之前向用户发出警告。
+浏览器扩展不允许在页面加载时自动填充[不受信任的 iframe](autofill-from-browser-extensions.md#auto-fill-in-inframes)，并且当根据[该项目的已保存 URI](../troubleshoot-autofill/form-uris-for-autofill.md) 预期使用 HTTPS 时，浏览器扩展将在 HTTP 站点上自动填充之前向用户发出警告。
 {% endhint %}
 
 页面加载时自动填充功能将在加载与登录项目的 URI 值对应的网页时自动填充登录信息。**页面加载时自动填充**功能默认未启用。启用后，您可以为所有项目设置默认行为（开启或关闭）。
@@ -243,7 +243,7 @@ Bitwarden 的自动填充功能让登录变得快捷安全。当您访问网站�
 
 浏览器扩展会悄悄地禁用不受信任的 iframe 的[页面加载自动填充](autofill-from-browser-extensions.md#on-page-load)，并在您使用键盘快捷键、上下文菜单或直接从浏览器扩展手动触发自动填充时发出警告。
 
-「不受信任」的 iframe 被定义为 `src=""` 值与登录项目的 URI 不匹配的 iframe，如全局设置或特定于项目的[匹配检测行为](../troubleshoot-autofill/forming-uris-for-autofill.md#match-detection-options)所指示的那样。
+「不受信任」的 iframe 被定义为 `src=""` 值与登录项目的 URI 不匹配的 iframe，如全局设置或特定于项目的[匹配检测行为](../troubleshoot-autofill/form-uris-for-autofill.md#match-detection-options)所指示的那样。
 
 ## 自动填充不常见的凭据 <a href="#autofill-less-common-credentials" id="autofill-less-common-credentials"></a>
 

@@ -49,7 +49,7 @@
   * **显示上下文菜单选项**：允许[通过上下文菜单](../autofill/autofill-from/autofill-from-browser-extensions.md#context-menu)访问 Bitwarden 选项（通常使用右键点击）。
   * **自动复制 TOTP**：凭据被用于自动填充后，[自动将 TOTP 复制到剪贴板](../autofill/autofill-from/autofill-from-browser-extensions.md#totp-autofill)。
   * **清除剪贴板**：设置何时清除从 Bitwarden 复制到您剪贴板的内容。
-  * **默认 URL 匹配检测**：设置 [Bitwarden 识别自动填充建议](../autofill/troubleshoot-autofill/forming-uris-for-autofill.md)的默认方式。
+  * **默认 URL 匹配检测**：设置 [Bitwarden 识别自动填充建议](../autofill/troubleshoot-autofill/form-uris-for-autofill.md)的默认方式。
   * **屏蔽域名**：设置一个域名列表，[阻止 Bitwarden 为其使用自动填充](../autofill/more-autofill-options/blocking-autofill.md)。
 
 </details>
@@ -128,7 +128,7 @@
 * **使用无障碍功能**：允许在无障碍菜单中将自动填充作为[快速操作磁贴](../autofill/autofill-from/autofill-from-android.md#quick-action-tiles)使用。这将要求您在后续窗口中为 Bitwarden 开启无障碍功能。
 * **自动复制 TOTP**：凭据被用于自动填充后，自动将 [TOTP](security-tools/totp.md) 复制到剪贴板。
 * **询问添加项目**：在您使用未保存在您的密码库中的凭据登录时，允许 Bitwarden 提示您保存项目。
-* **默认 URI 匹配检测**：设置 [Bitwarden 识别自动填充建议](../autofill/troubleshoot-autofill/forming-uris-for-autofill.md)的默认方式。
+* **默认 URI 匹配检测**：设置 [Bitwarden 识别自动填充建议](../autofill/troubleshoot-autofill/form-uris-for-autofill.md)的默认方式。
 * **阻止自动填充**：设置一个域名列表，[阻止 Bitwarden 为其使用自动填充](../autofill/more-autofill-options/blocking-autofill.md)。
 
 </details>
@@ -142,7 +142,7 @@
   * **App 扩展**：了解 Safari App 扩展，然后点击**激活 App 扩展**来启用它。
 * **附加选项**：
   * **自动复制 TOTP**：凭据被用于自动填充后，自动将 [TOTP](security-tools/totp.md) 复制到剪贴板。
-  * **默认 URI 匹配检测**：设置 [Bitwarden 识别自动填充建议](../autofill/troubleshoot-autofill/forming-uris-for-autofill.md)的默认方式。
+  * **默认 URI 匹配检测**：设置 [Bitwarden 识别自动填充建议](../autofill/troubleshoot-autofill/form-uris-for-autofill.md)的默认方式。
 
 </details>
 

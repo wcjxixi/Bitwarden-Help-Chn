@@ -66,7 +66,7 @@
 
 ### 不安全网站 <a href="#unsecured-websites" id="unsecured-websites"></a>
 
-「不安全网站」报告可以识别在 URI 中使用不安全 (`http://`) 方案的登录项目。使用 `https://` 的 TLS/SSL 加密通信要安全得多。要了解更多信息，请参阅 [URI 的使用](../../autofill/troubleshoot-autofill/forming-uris-for-autofill.md)。
+「不安全网站」报告可以识别在 URI 中使用不安全 (`http://`) 方案的登录项目。使用 `https://` 的 TLS/SSL 加密通信要安全得多。要了解更多信息，请参阅 [URI 的使用](../../autofill/troubleshoot-autofill/form-uris-for-autofill.md)。
 
 被识别后，您应该将违规的 URI 由 `http://` 更改为 `https://`。
 

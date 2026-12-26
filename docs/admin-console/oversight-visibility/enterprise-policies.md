@@ -229,7 +229,7 @@
 
 ### 默认 URI 匹配检测 <a href="#default-uri-match-detection" id="default-uri-match-detection"></a>
 
-启用**默认 URI 匹配检测**策略以为您的成员设置[默认 URI 匹配检测](../../password-manager/autofill/troubleshoot-autofill/forming-uris-for-autofill.md#default-match-detection)。这可以帮助您配置[自动填充](../../password-manager/autofill/autofill-from/autofill-from-browser-extensions.md)，以最好地满足您组织的安全和策略需求。
+启用**默认 URI 匹配检测**策略以为您的成员设置[默认 URI 匹配检测](../../password-manager/autofill/troubleshoot-autofill/form-uris-for-autofill.md#default-match-detection)。这可以帮助您配置[自动填充](../../password-manager/autofill/autofill-from/autofill-from-browser-extensions.md)，以最好地满足您组织的安全和策略需求。
 
 启用此策略时，从下拉菜单中选择您组织的**默认 URI 匹配检测**：
 

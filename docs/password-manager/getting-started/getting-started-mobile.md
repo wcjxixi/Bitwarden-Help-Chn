@@ -102,7 +102,7 @@ Bitwarden 的移动 App 让您可以随身携带您的密码管理器。在任�
 
 ### 从移动 App 启动 <a href="#launch-from-mobile-apps" id="launch-from-mobile-apps"></a>
 
-您可以在任何具有有效 URI 的密码库项目中选择 <i class="fa-arrow-up-right-from-square">:arrow-up-right-from-square:</i>**启动**按钮，以直接从 Bitwarden 启动网站。如果您还不熟悉 URI 的使用，请参阅 [URI 的使用](../autofill/troubleshoot-autofill/forming-uris-for-autofill.md)。
+您可以在任何具有有效 URI 的密码库项目中选择 <i class="fa-arrow-up-right-from-square">:arrow-up-right-from-square:</i>**启动**按钮，以直接从 Bitwarden 启动网站。如果您还不熟悉 URI 的使用，请参阅 [URI 的使用](../autofill/troubleshoot-autofill/form-uris-for-autofill.md)。
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2PsCaLjOAe6WEfnwMkYG0P/be1fde317404835cba1e600244922d98/2025-01-21_15-32-37.png?w=713&#x26;fm=avif" alt=""><figcaption><p>从移动端启动</p></figcaption></figure></div>
 
@@ -153,7 +153,7 @@ Bitwarden 的移动 App 让您可以随身携带您的密码管理器。在任�
 
 ### 从移动 App 启动 <a href="#launch-from-mobile-apps" id="launch-from-mobile-apps"></a>
 
-您可以在任何具有有效 URI 的密码库项目中选择 <i class="fa-arrow-up-right-from-square">:arrow-up-right-from-square:</i>**启动**按钮，以直接从 Bitwarden 启动网站。如果您还不熟悉 URI 的使用，请参阅 [URI 的使用](../autofill/troubleshoot-autofill/forming-uris-for-autofill.md)。
+您可以在任何具有有效 URI 的密码库项目中选择 <i class="fa-arrow-up-right-from-square">:arrow-up-right-from-square:</i>**启动**按钮，以直接从 Bitwarden 启动网站。如果您还不熟悉 URI 的使用，请参阅 [URI 的使用](../autofill/troubleshoot-autofill/form-uris-for-autofill.md)。
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2PsCaLjOAe6WEfnwMkYG0P/be1fde317404835cba1e600244922d98/2025-01-21_15-32-37.png?w=713&#x26;fm=avif" alt=""><figcaption><p>从移动端启动</p></figcaption></figure></div>
 

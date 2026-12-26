@@ -459,7 +459,7 @@ _（所列版本号为 Bitwarden 服务器的版本号，在此周期中发布�
 
 * **密码库健康警报与密码指导**：作为高级版计划的新功能，当 Password Manager 检测到密码弱、重复使用或暴露时，浏览器扩展将[提醒用户更新密码](password-manager/your-vault/security-tools/change-at-risk-passwords.md)，并建议用户更新。
 * **Chrome 与 Brave 浏览器的直接导入**：通过[直接导入](password-manager/import-and-export/import-guides/import-data-from-chrome.md#import-directly-from-browser)功能，您可以将 Chrome 和 Brave 浏览器的数据更快地迁移至 Bitwarden。
-* **自动填充和保存 URI**：在浏览器扩展中，**填充 & 保存**选项已合并到常规的**自动填充**选项中。现在，当为某个没有匹配 URI 的项目选择自动填充时，会出现一个[将当前网站的 URI 保存到登录项目中](password-manager/autofill/troubleshoot-autofill/forming-uris-for-autofill.md#save-uri-to-existing-login-item)的选项。
+* **自动填充和保存 URI**：在浏览器扩展中，**填充 & 保存**选项已合并到常规的**自动填充**选项中。现在，当为某个没有匹配 URI 的项目选择自动填充时，会出现一个[将当前网站的 URI 保存到登录项目中](password-manager/autofill/troubleshoot-autofill/form-uris-for-autofill.md#save-uri-to-existing-login-item)的选项。
 
 ### Admin Console
 
@@ -643,7 +643,7 @@ _（所列版本号为 Bitwarden 服务器的版本号，在此周期中发布�
 
 ### Password Manager
 
-* **URI 匹配检测警告更新**：选择使用高级选项**开始于**和**正则表达式**设置 URI 匹配检测的用户将看到一个警告对话，以确认他们了解与这些自动填充选项相关的潜在安全风险。[了解更多](password-manager/autofill/troubleshoot-autofill/forming-uris-for-autofill.md#match-detection-options)。
+* **URI 匹配检测警告更新**：选择使用高级选项**开始于**和**正则表达式**设置 URI 匹配检测的用户将看到一个警告对话，以确认他们了解与这些自动填充选项相关的潜在安全风险。[了解更多](password-manager/autofill/troubleshoot-autofill/form-uris-for-autofill.md#match-detection-options)。
 * **针对新用户的屏幕提示 - 浏览器扩展**：为帮助新用户，浏览器扩展中添加了屏幕提示。这些提示将有助于向新用户介绍浏览器扩展的功能和组件。[了解更多](password-manager/getting-started/getting-started-browserext.md)。
 * **浏览器扩展权限更新**：Firefox 和 Safari 上的浏览器扩展现在需要通知权限才能支持[设备登录](account/log-in-and-unlock/more-log-in-unlock-methods/log-in-with-device.md)。
 * **Android 上的 Chromium 集成**：如果您使用 Brave 或 Chrome 浏览器，请切换新的**使用 Brave 自动填充集成**或**使用 Chrome 自动填充集成**选项。[了解更多](password-manager/autofill/autofill-from/autofill-from-android.md)。

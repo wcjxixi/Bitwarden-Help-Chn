@@ -9,7 +9,7 @@ Bitwarden 不止于[自动填充用户名和密码](../autofill-from/autofill-fr
 此外，如果您的浏览器扩展在自动填充特定站点的用户名和密码时遇到问题，使用[链接型自定义字段](auto-fill-custom-fields.md#shi-yong-lian-jie-de-zi-ding-yi-zi-duan)可以强制自动填充。
 
 {% hint style="success" icon="lightbulb" %}
-要使自动填充正常工作，正确命名自定义字段很重要。[了解更多](../../your-vault/vault-items/custom-fields.md#custom-field-names)。
+要使自动填充正常工作，正确命名自定义字段非常重要。[了解更多](../../your-vault/vault-items/custom-fields.md#custom-field-names)。
 {% endhint %}
 
 要自动填充自定义字段：
@@ -18,7 +18,7 @@ Bitwarden 不止于[自动填充用户名和密码](../autofill-from/autofill-fr
 
 2、如果某个项目出现在**自动填充建议**中，点击包含自定义字段的项目的任意位置即可自动填充：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3tnagVMjtTufvRCrih3ctQ/9277f05114868cf0c37c069c565f2f95/Click_item_to_autofill.png?w=481&#x26;fm=avif" alt=""><figcaption><p>点击项目以自动填充</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3tnagVMjtTufvRCrih3ctQ/592b00429018924b9d4a336d19d181a4/2026-10-13_10-30-07.png?w=1213&#x26;fm=avif" alt=""><figcaption><p>点击项目以自动填充</p></figcaption></figure></div>
 
 浏览器扩展将查找与[自定义字段名称](../../your-vault/vault-items/custom-fields.md#custom-field-names)匹配的任何字段，并自动填充该字段的值。
 
@@ -31,7 +31,7 @@ Bitwarden 不止于[自动填充用户名和密码](../autofill-from/autofill-fr
 2、在**名称**输入框中，[为自定义字段指定一个名称](../../your-vault/vault-items/custom-fields.md#custom-field-names)，使其与用户名或密码的 HTML 表单元素 `id`、`name`、`aria-label` 或 `placeholder` 相对应。
 
 {% hint style="success" icon="lightbulb" %}
-您可以通过右键点击表单元素然后使用**复制自定义字段名称**上下文菜单选项来获取其正确的值：
+您可以通过右键点击表单元素，然后使用**复制自定义字段名称**上下文菜单选项来获取其正确的值：
 
 <img src="https://bitwarden.com/assets/5nnPLqyzgAhDCinQNB0uUC/a721194f39f0a8fa919066d73ff9e2c8/2024-10-29_10-50-34.png?w=980&#x26;fm=avif" alt="" data-size="original">
 

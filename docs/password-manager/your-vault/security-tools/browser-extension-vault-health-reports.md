@@ -49,7 +49,7 @@
 3、（可选）在此列表中，您可以：
 
 * 选择该项目以打开**查看登录**界面，您可以在其中[编辑该项目](../vault-items/vault-items.md#manage-items)。
-* 如果该登录的网站已[保存为 URI](../../autofill/troubleshoot-autofill/forming-uris-for-autofill.md#save-uris-in-login-items)，请选择**更改密码**以打开网站并更新您的凭据。请记得使用新密码更新您的密码库中的登录项目。
+* 如果该登录的网站已[保存为 URI](../../autofill/troubleshoot-autofill/form-uris-for-autofill.md#save-uris-in-login-items)，请选择**更改密码**以打开网站并更新您的凭据。请记得使用新密码更新您的密码库中的登录项目。
 * 选择 <i class="fa-ellipsis">:ellipsis:</i>**选项菜单** → **删除项目**，即可从您的密码库中[移除该登录](../vault-items/vault-items.md#delete)。选择**删除**以确认。
 
 {% hint style="warning" %}
