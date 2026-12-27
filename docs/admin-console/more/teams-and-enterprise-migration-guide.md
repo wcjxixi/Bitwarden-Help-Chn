@@ -49,7 +49,7 @@
 Bitwarden 组织将用户和密码库项目联系在一起，以便[安全地共享](../../password-manager/organization-members/sharing.md)登录、笔记、支付卡和身份。
 
 {% hint style="success" icon="lightbulb" %}
-请务必先创建一个组织，然后直接[向组织导入数据](../manage-shared-items/import-organization-items/import-to-organization.md)，而不是先向个人账户导入数据，然后再将[移动项目](../../password-manager/organization-members/sharing.md)到组织。
+请务必先创建一个组织，然后直接[向组织导入数据](../manage-shared-items/import-organization-items/import-to-shared-vault.md)，而不是先向个人账户导入数据，然后再将[移动项目](../../password-manager/organization-members/sharing.md)到组织。
 {% endhint %}
 
 1、**创建您的组织**。从创建组织开始。要了解如何操作，请查看[这篇文章](../organizations-overview.md#create-an-organization)。

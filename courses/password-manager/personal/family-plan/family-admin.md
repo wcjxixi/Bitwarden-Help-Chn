@@ -68,7 +68,7 @@ Bitwarden 提供随您使用的无设备数量限制或登录数量限制的免�
 * 组织拥有的项目**必须**至少包含在一个集合中。
 
 {% hint style="success" %}
-数据也可以直接导入到您的组织中！[了解如何操作](../../../../docs/admin-console/manage-shared-items/import-organization-items/import-to-organization.md#import-to-your-organization)。
+数据也可以直接导入到您的组织中！[了解如何操作](../../../../docs/admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md#import-to-your-organization)。
 {% endhint %}
 
 </details>

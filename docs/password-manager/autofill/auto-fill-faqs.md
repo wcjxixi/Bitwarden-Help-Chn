@@ -30,7 +30,7 @@
 
 1. 在您的 Android 设备中打开**设置**。
 2. 向下滚动并点击 **Google**。
-3. 点击 **Google 自动填充**然后将其切换为关闭。
+3. 点击**使用 Google 自动填充**然后将其切换为关闭。
 
 ### 问：出现「生物识别解锁已禁用，等待验证主密码」时怎么办？ <a href="#q-what-do-i-do-about-biometric-unlock-disabled-pending-verification-of-master-password" id="q-what-do-i-do-about-biometric-unlock-disabled-pending-verification-of-master-password"></a>
 

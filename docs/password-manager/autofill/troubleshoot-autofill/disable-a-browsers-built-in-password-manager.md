@@ -16,7 +16,7 @@ Bitwarden 浏览器扩展可在托管终端上部署。了解有关[在托管设
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6EXjuiuhxjTCNoxlL9uZRq/513b2d10487c86d0ebed4cc050cbcfba/2026-07-14_14-56-41.png?w=1199&#x26;fm=avif" alt=""><figcaption><p>将 Bitwarden 设为默认</p></figcaption></figure></div>
 
-点击**继续**后，屏幕上将弹出一个对话框。选择**允许**授予 Bitwarden 权限以修改您的浏览器设置。
+点击**继续**后，屏幕上将弹出一个对话框。选择**允许**以授予 Bitwarden 更改浏览器设置的权限。
 
 ## 从 Bitwarden 设置菜单 <a href="#from-the-bitwarden-settings-menu" id="from-the-bitwarden-settings-menu"></a>
 
@@ -26,21 +26,21 @@ Bitwarden 浏览器扩展可在托管终端上部署。了解有关[在托管设
 
 2、点击以启用**将 Bitwarden 设置为您的默认密码管理器**。
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5fyBdu5X6JCLu2UsaqYUO0/5cbd0a186251fe8916b5a01be1f3efb8/2026-07-14_14-59-21.png?w=1181&#x26;fm=avif" alt=""><figcaption><p>将 Bitwarden 设置为默认</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5fyBdu5X6JCLu2UsaqYUO0/bc9c3315e2c4617e6e017c578813499b/2026-10-13_10-47-52.png?w=1213&#x26;fm=avif" alt=""><figcaption><p>将 Bitwarden 设置为您的默认密码管理器</p></figcaption></figure></div>
 
 3、屏幕上将出现一个对话框，选择**允许**以授予 Bitwarden 更改浏览器设置的权限。
 
 ## 从浏览器设置菜单手动操作 <a href="#manually-from-your-browser-settings" id="manually-from-your-browser-settings"></a>
 
-如果上述方法均无效，请从浏览器设置菜单中手动关闭浏览器自带的密码管理器：
+如果上述方法均无效，请从浏览器设置菜单中手动关闭浏览器内置的密码管理器：
 
 {% hint style="success" icon="lightbulb" %}
-很多流行的浏览器，如 Opera 和 Brave，使用一个被称为「Chromium」的 Google Chrome 框架。如果您正在使用这些浏览器之一，请参考 **Chrome/Chromium** 部分的说明。
+很多流行的浏览器，如 Opera 和 Brave，都使用一个被称为「Chromium」的 Google Chrome 框架。如果您正在使用这些浏览器之一，请参考 **Chrome/Chromium** 部分的说明。
 {% endhint %}
 
 {% tabs %}
 {% tab title="Chrome/Chromium" %}
-在 Chrome 浏览器或任何基于 Chromium 的浏览器（如 Opera 或 Brave）的地址栏中输入  `chrome://password-manager/settings`（将 `chrome` 替换为浏览器名称（例如 `brave://password-manager/settings`））导航到**密码**页面。
+在 Chrome 或任何基于 Chromium 的浏览器（如 Opera 或 Brave）的地址栏中，输入  `chrome://password-manager/settings`（将 `chrome` 替换为浏览器名称（例如 `brave://password-manager/settings`））导航到**密码**页面。
 
 在此页面上，切换**提示保存密码和通行密钥**和**自动登录**开关为关闭状态：
 
@@ -54,7 +54,7 @@ Bitwarden 浏览器扩展可在托管终端上部署。了解有关[在托管设
 {% endtab %}
 
 {% tab title="Edge" %}
-虽然 Edge 浏览器基于 Chromium 内核，但操作步骤略有不同。请导航到 `edge://wallet/settings`。在此页面上，选择 **Microsoft 密码管理器**：
+虽然 Edge 浏览器基于 Chromium 内核，但操作步骤略有不同。导航到 `edge://wallet/settings`，在此页面上，选择 **Microsoft 密码管理器**：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6tRRYJbZ2xmQZ0ehL2xbvh/4c9c416b6e52c9bd1b3eaf9b75eaaca7/edge-disable-autosave.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>Edge 禁用密码</p></figcaption></figure></div>
 
@@ -64,7 +64,7 @@ Bitwarden 浏览器扩展可在托管终端上部署。了解有关[在托管设
 {% endtab %}
 
 {% tab title="Firefox" %}
-在 Firefox 中，导航到**设置** → **密码和自动填充**，向下滚动并取消勾选**密码**、**付款方式**和**地址及更多**部分中所有预先勾选的选项：
+在 Firefox 中，导航到**设置** → **密码和自动填充**，向下滚动，然后取消勾选**密码**、**付款方式**和**地址及更多**部分中所有预先勾选的选项：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/72yK5CCMKa9pcfCcdvUZqL/70345d0065b2e093519bcb0dbf74ce86/firefox_update.png?w=1071&#x26;fm=avif" alt=""><figcaption><p>Firefox 密码选项</p></figcaption></figure></div>
 
@@ -72,7 +72,7 @@ Bitwarden 浏览器扩展可在托管终端上部署。了解有关[在托管设
 Bitwarden Password Manager 为高级用户提供各种[报告](../../your-vault/security-tools/vault-health-reports.md)，如「泄露密码」报告和「重复使用的密码」报告，并**为所有用户提供免费的数据泄露报告**。
 {% endhint %}
 
-您还可以通过选择**已保存的密码**按钮来查看 Firefox 已经保存的所有登录信息：
+您还可以通过选择**已保存的密码**按钮来查看 Firefox 已经保存的所有登录：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5UrQ6bGCjV0VdHvy6rzece/fb1d2fc1bd28f1af3fdf4ad890039c84/firefox_update_2.png?w=1148&#x26;fm=avif" alt=""><figcaption><p>Firefox 已保存的登录</p></figcaption></figure></div>
 
@@ -80,11 +80,11 @@ Bitwarden Password Manager 为高级用户提供各种[报告](../../your-vault/
 {% endtab %}
 
 {% tab title="Safari" %}
-在 Safari 中，从菜单栏打开**设置**，然后导航到**自动填充**选项卡。在这个选项卡上，取消勾选所有预先勾选的选项：
+在 Safari 中，从菜单栏打开**设置**，然后导航到**自动填充**选项卡。在此选项卡上，取消勾选所有预先勾选的选项：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/4nuEz911vsIAUegHVL0Zec/7d663935c4f9e65297c14598f1037b72/safari-disable.png?w=919&#x26;fm=avif" alt=""><figcaption><p>Safari 密码选项</p></figcaption></figure></div>
 
-您还可以通过导航到**密码**选项卡来了解 Safari 已经保存了哪些密码。如果已保存了密码，此选项卡将引导您进入 Apple 密码 App。：
+您还可以通过导航到**密码**选项卡来查看 Safari 已经保存的密码。如果已保存了密码，此选项卡将引导您打开 Apple 密码 App。
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6eZMZC98Grc7sbdHbBfXtK/4c72d19c26e56ad7dfb3267f466bd119/safari-delete.png?w=919&#x26;fm=avif" alt=""><figcaption><p>Safari 已保存的密码</p></figcaption></figure></div>
 
@@ -96,7 +96,7 @@ Bitwarden Password Manager 为高级用户提供各种[报告](../../your-vault/
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6nk9FVDeg8XaUz22Xahr8T/ee0f597cc264da5a30853588d541f074/vivaldi-disable.png?w=1346&#x26;fm=avif" alt=""><figcaption><p>Vivaldi 密码选项</p></figcaption></figure></div>
 
-您还可以通过选择**显示已保存的密码**按钮来了解 Vivaldi 已经保存了哪些密码：
+您还可以通过选择**显示已保存的密码**按钮来查看 Vivaldi 已经保存的密码：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1j5qvcTAVsXficByKFewec/fd6f86731a9e15d38e0cbc39f4f64197/vivaldi-delete.png?w=756&#x26;fm=avif" alt=""><figcaption><p>Vivaldi 已保存的密码</p></figcaption></figure></div>
 
@@ -110,7 +110,7 @@ Bitwarden Password Manager 为高级用户提供各种[报告](../../your-vault/
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/4FcJnbhCUhDNITJjiy9ciD/d0f83af69188afaf619788c7e60c9a1b/tor-disable.png?w=996&#x26;fm=avif" alt=""><figcaption><p>Tor 密码选项</p></figcaption></figure></div>
 
-您还可以通过选择**已保存的登录...** 按钮来了解 Tor 已经保存了哪些登录信息：
+您还可以通过选择**已保存的登录...** 按钮来查看 Tor 已经保存的登录：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3NHOIo5RIwTjVecqRPeT5Y/6c1e26dc5385006a498b77c48e1048c2/tor-delete.png?w=996&#x26;fm=avif" alt=""><figcaption><p>Tor 已保存的密码</p></figcaption></figure></div>
 

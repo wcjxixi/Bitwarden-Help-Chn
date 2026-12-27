@@ -49,7 +49,7 @@
 
 | 步骤 | 持续时间（小时） | 操作   | 描述                                                                                              |
 | -- | -------- | ---- | ----------------------------------------------------------------------------------------------- |
-| 4a | 0.5      | 导入数据 | [导入所有共享数据](../manage-shared-items/import-organization-items/import-to-organization.md)到您的生产组织。  |
+| 4a | 0.5      | 导入数据 | [导入所有共享数据](../manage-shared-items/import-organization-items/import-to-shared-vault.md)到您的生产组织。  |
 | 4b | 0.5      | 审计集合 | 在授予更广泛的访问权限之前，确保您的[集合](../manage-shared-items/shared-folder/about-shared-folder.md)包含了正确的密码库项目。 |
 | 4c | 0.5      | 审计群组 | 在分配更多用户之前，确保已将您的[群组](../manage-members/groups.md)分配给了正确的集合。                                     |
 

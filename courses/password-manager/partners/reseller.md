@@ -28,7 +28,7 @@
 
 Bitwarden 受到数百万人的信赖，它可以帮助您的客户推动协作、提高生产力并安全地共享数据，无论是在同一组织内部还是外部。对于您的客户，Bitwarden Password Manager 提供的一些最受欢迎的功能包括：
 
-* **轻松导入**：从几乎所有密码管理解决方案中[导入](../../../docs/admin-console/manage-shared-items/import-organization-items/import-to-organization.md)您的公司的共享凭据。
+* **轻松导入**：从几乎所有密码管理解决方案中[导入](../../../docs/admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md)您的公司的共享凭据。
 * **用户管理集成**：使用多种[跨域身份管理 (SCIM) 系统](../../../docs/admin-console/manage-members/scim/about-scim.md)之一或[直接到目录](../../../docs/admin-console/manage-members/directory-connector/about-directory-connector.md)集成，将最终用户同步到您的 Bitwarden 组织。
 * **SSO 登录**：通过任何 SAML 2.0 或 OIDC 身份提供程序，[使用现有的单点登录 (SSO) 对终端用户进行身份验证设置](../../../docs/admin-console/login-with-sso/about-sso.md)。
 * **健全的策略**：使用[企业策略](../../../docs/admin-console/oversight-visibility/enterprise-policies.md)为您的最终用户执行安全实践，例如设置管理员[恢复丢失的账户](../../../docs/admin-console/manage-members/account-recovery/about-account-recovery.md)的功能。

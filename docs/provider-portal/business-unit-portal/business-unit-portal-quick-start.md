@@ -70,7 +70,7 @@
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6qodHGqBPABEFv3XJxaOUe/780cd4624a5d0a5fe315677968003e2d/collections-graphic-2.png?w=449&#x26;fm=avif" alt=""><figcaption><p>集合</p></figcaption></figure></div>
 
-2、**导入数据**。您用来存储密码库项目的结构确定后，就可以开始[导入数据到组织](../../admin-console/manage-shared-items/import-organization-items/import-to-organization.md) 。
+2、**导入数据**。您用来存储密码库项目的结构确定后，就可以开始[导入数据到组织](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md) 。
 
 {% hint style="info" %}
 注意，作为服务用户，您将无法直接查看、创建或管理个人项目。

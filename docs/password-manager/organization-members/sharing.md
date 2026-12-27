@@ -46,7 +46,7 @@ Bitwarden 提供了两种共享密码库项目的方式：将其添加到组织�
 {% endtab %}
 
 {% tab title="导入项目" %}
-向 Password Manager 导入项目时，可以直接导入到共享上下文。如果要导入的项目不止几个，建议参考[导入到组织](../../admin-console/manage-shared-items/import-organization-items/import-to-organization.md)一文。
+向 Password Manager 导入项目时，可以直接导入到共享上下文。如果要导入的项目不止几个，建议参考[导入到组织](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md)一文。
 
 1、导航至**工具** → **导入数据**。
 

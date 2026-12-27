@@ -1,18 +1,18 @@
-# 导入到您的密码库或集合
+# =导入到您的密码库
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/article/import-data/)
 {% endhint %}
 
-从不同的密码管理器、其他 Bitwarden 密码库或[加密导出](encrypted-exports.md)来导入登录和数据，以即时传输信息，省去手动输入。您可以从任何允许导出的密码管理解决方案中导入数据。
+从不同的密码管理器、其他 Bitwarden 密码库或[加密导出](encrypted-exports.md)来导入登录和数据，以即时转移信息，省去手动输入。您可以从任何允许导出的密码管理解决方案来导入数据。
 
 {% hint style="success" icon="lightbulb" %}
-本文介绍如何导入到您自己的密码库或您具有访问权限的[集合](import-data.md#import-to-a-collection)。如果您正在管理某个组织，则可能需要[导入到组织](../../admin-console/manage-shared-items/import-organization-items/import-to-organization.md)。
+本文介绍如何导入到您自己的密码库或您具有访问权限的[共享文件夹](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)。如果您是某个共享密码库的管理员，则可能更倾向于[导入到共享密码库](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md)。
 {% endhint %}
 
 ## 从常见的密码管理器 & 文件类型导入 <a href="#common-password-manager-file-type-imports" id="common-password-manager-file-type-imports"></a>
 
-Bitwarden 支持从许多常见的密码管理解决方案中导入数据，包括：
+Bitwarden 支持从许多常见的密码管理解决方案导入数据，包括：
 
 * [从 LastPass 导入](import-guides/import-data-from-lastpass.md)
 * [从 1Password 导入](import-guides/import-data-from-1password.md)
@@ -23,7 +23,7 @@ Bitwarden 支持从许多常见的密码管理解决方案中导入数据，包�
 
 Bitwarden 兼容来自其他密码管理器的[其他文件类型](import-and-export-faqs.md#q-what-file-formats-does-bitwarden-support-for-import)。如果您的解决方案未列出，但可以导出数据，请编辑文件以使其符合[支持的格式](condition-bitwarden-import.md)。
 
-## 导入到您的个人密码库 <a href="#import-to-your-personal-vault" id="import-to-your-personal-vault"></a>
+## 导入到您的密码库 <a href="#import-to-your-vault" id="import-to-your-vault"></a>
 
 数据可以从网页 App、浏览器扩展、桌面 App 或 CLI 导入到 Bitwarden。数据在发送到服务器存储之前会在本地进行[加密](../../security/encryption/encryption-protocols.md)。
 
@@ -32,6 +32,7 @@ Bitwarden 兼容来自其他密码管理器的[其他文件类型](import-and-ex
 
 * 将[文件附件](../your-vault/vault-items/file-attachments.md)逐个上传到新的密码库。
 * 在新的密码库中重新创建 [Send](../bitwarden-send/about-send.md)。
+* 密码可以从 [Bitwarden JSON 导出](export-vault-data.md#export-file-types)或[凭据交换 (CXP)](../autofill/more-autofill-options/autofill-passkeys.md#export-and-import-passkeys) 导入。
 {% endhint %}
 
 {% tabs %}
@@ -211,7 +212,7 @@ bw import <format> /Users/myaccount/Documents/mydata.csv
 
 ## 导入到集合 <a href="#import-to-a-collection" id="import-to-a-collection"></a>
 
-将数据导入[集合](../../admin-console/manage-shared-items/shared-folder/add-shared-folder.md)以组织项目，以及与您的直接队友或家人共享项目。如果您正在管理 Bitwarden 组织，请考虑[将数据导入组织](../../admin-console/manage-shared-items/import-organization-items/import-to-organization.md)中。
+将数据导入[集合](../../admin-console/manage-shared-items/shared-folder/add-shared-folder.md)以组织项目，以及与您的直接队友或家人共享项目。如果您正在管理 Bitwarden 组织，请考虑[将数据导入组织](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md)中。
 
 在**导入**页面，选择您组织的**密码库**然后选择**集合**：
 

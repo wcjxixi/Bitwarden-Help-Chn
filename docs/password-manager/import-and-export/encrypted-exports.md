@@ -51,4 +51,4 @@
 * [作为个人用户创建加密导出](export-vault-data.md)。
 * [创建您组织数据的加密导出](../../admin-console/manage-shared-items/export-organization-items/export-shared-vaults.md)。
 * [作为个人用户重新导入加密导出](import-data.md)。
-* [作为组织身份重新导入加密导出](../../admin-console/manage-shared-items/import-organization-items/import-to-organization.md)。
+* [作为组织身份重新导入加密导出](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md)。

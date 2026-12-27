@@ -6,7 +6,7 @@
 
 本文介绍了如何格式化 `.csv` 和 `.json` 文件以导入 Bitwarden。其格式与 [Bitwarden 密码库导出](export-vault-data.md)相同。要选择文件类型和格式，请确定目标密码库以及需要导入的项目类型：
 
-* 基于您要[导入到个人密码库](import-data.md#import-to-your-personal-vault)还是[导入到组织密码库](../../admin-console/manage-shared-items/import-organization-items/import-to-organization.md#import-to-an-organization-vault)来格式化文件。
+* 基于您要[导入到个人密码库](import-data.md#import-to-your-personal-vault)还是[导入到组织密码库](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md#import-to-an-organization-vault)来格式化文件。
 * Bitwarden .`csv` 文件仅包含登录和安全笔记。如果您还需要处理身份和支付卡，请使用 `.json` 文件。
 
 {% hint style="info" %}
@@ -295,4 +295,4 @@ folder,favorite,type,name,notes,fields,reprompt,login_uri,login_username,login_p
 
 ## 导入到 Bitwarden <a href="#import-into-bitwarden" id="import-into-bitwarden"></a>
 
-准备好 `.csv` 或 `.json` 文件后，就可以将其导入[个人密码库](import-data.md#import-to-your-personal-vault)或[组织密码库](../../admin-console/manage-shared-items/import-organization-items/import-to-organization.md#import-to-an-organization-vault)了。从**文件格式**列表中选择 **Bitwarden (csv)** 或 **Bitwarden (json)**。
+准备好 `.csv` 或 `.json` 文件后，就可以将其导入[个人密码库](import-data.md#import-to-your-personal-vault)或[组织密码库](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md#import-to-an-organization-vault)了。从**文件格式**列表中选择 **Bitwarden (csv)** 或 **Bitwarden (json)**。

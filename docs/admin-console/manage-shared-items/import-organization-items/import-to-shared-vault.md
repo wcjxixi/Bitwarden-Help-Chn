@@ -1,7 +1,7 @@
-# 导入到组织
+# 导入到共享密码库
 
 {% hint style="success" %}
-对应的[官方文档地址](https://bitwarden.com/help/article/import-to-org/)
+对应的[官方文档地址](https://bitwarden.com/help/import-to-shared-vault/)
 {% endhint %}
 
 直接将数据导入您的组织，以便轻松地从任何密码管理解决方案迁移到 Bitwarden。Bitwarden 支持多种[导入文件格式](../../../password-manager/import-and-export/import-and-export-faqs.md#q-what-file-formats-does-bitwarden-support-for-import)，如果您的文件格式不受支持，您可以手动创建[兼容的 .csv 或 .json 文件](../../../password-manager/import-and-export/condition-bitwarden-import.md)。有两种方法可将数据直接导入到您的组织：

@@ -4,7 +4,7 @@
 对应的[官方文档地址](https://bitwarden.com/help/article/auto-fill-android-troubleshooting/)
 {% endhint %}
 
-如果您使用 [Android 自动填充](../autofill-from/autofill-from-android.md)时遇到问题，请首先验证您的 Android 版本是否与您选择的自动填充方法兼容。Bitwarden 支持几种不同的自动填充方法，具体取决于您的 Android 版本：
+如果您使用 [Android 自动填充](../autofill-from/autofill-from-android.md)时遇到问题，请首先验证您的 Android 版本是否与您选择的自动填充方式兼容。Bitwarden 支持几种不同的自动填充方方式，具体取决于您的 Android 版本：
 
 | 选项            | 要求的版本...       | 要求同时启用...        |
 | ------------- | -------------- | ---------------- |
@@ -46,7 +46,7 @@
 2. 如果您使用电池保护程序或任务管理器 App，请尝试将其禁用，看看是否会有所改变。如果有，请将 Bitwarden 添加到例外列表中。
 3. 检查内置的任务管理器。您需要调出正在运行的 App 视图，然后按住 App 图标或向上滑动 Bitwarden App，然后选择**锁定**。
 
-请注意，如果您曾经强制停止了 Bitwarden App，该服务也会挂起。
+请注意，如果您「强制停止」Bitwarden App，该服务也会挂起。
 
 {% hint style="success" icon="lightbulb" %}
 此网站 [https://dontkillmyapp.com/](https://dontkillmyapp.com/)，或许可以帮助您确定设备的默认电池优化配置。
