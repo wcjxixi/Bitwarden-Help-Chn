@@ -45,15 +45,16 @@
 {% endtab %}
 {% endtabs %}
 
-## 导入 Bitwarden <a href="#import-to-bitwarden" id="import-to-bitwarden"></a>
+## 导入到 Bitwarden <a href="#import-to-bitwarden" id="import-to-bitwarden"></a>
 
 数据可以从网页 App、浏览器扩展、桌面 App 以及 CLI 导入到 Bitwarden。数据在发送到服务器存储之前会在本地进行[加密](../../../security/encryption/encryption-protocols.md)。
 
 {% hint style="info" %}
-虽然某些项目类型无法导入，但您仍可将其添加到密码库：
+虽然某些项目类型无法导入，但您仍可将其添加到密码库中：
 
 * 将[文件附件](../../your-vault/vault-items/file-attachments.md)逐个上传到新的密码库。
 * 在新的密码库中重新创建 [Send](../../bitwarden-send/about-send.md)。
+* 通行密钥可以从 [Bitwarden JSON 导出](../export-vault-data.md#export-file-types)或[凭据交换 (CXP)](../../autofill/more-autofill-options/autofill-passkeys.md#export-and-import-passkeys) 导入。
 {% endhint %}
 
 {% tabs %}

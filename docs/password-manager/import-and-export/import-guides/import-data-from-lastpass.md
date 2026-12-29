@@ -1,4 +1,4 @@
-# 从 LastPass 导入
+# =从 LastPass 导入
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/import-from-lastpass/)
@@ -11,26 +11,26 @@
 您可以从 LastPass 的网页密码库或从 LastPass 浏览器扩展[导出数据](https://support.lastpass.com/help/export-your-passwords-and-secure-notes-lp040004)：
 
 {% hint style="success" icon="lightbulb" %}
-您可以跳过此步骤并立即开始使用[直接导入选项](import-data-from-lastpass.md#import-to-bitwarden)导入到 Bitwarden，仅适用于 Bitwarden 浏览器扩展和桌面 App。
+您可以跳过此步骤，立即开始使用[直接导入选项](import-data-from-lastpass.md#import-to-bitwarden)导入到 Bitwarden，仅适用于 Bitwarden 浏览器扩展和桌面 App。
 {% endhint %}
 
 {% tabs %}
 {% tab title="LastPass 网页密码库" %}
 要从 LastPass 网页密码库导出您的数据：
 
-1、从左侧边栏选择 <i class="fa-rocket">:rocket:</i>**Advanced Options** 选项。
+1、从左侧边栏选择 <i class="fa-rocket">:rocket:</i>**Advanced Options** 选项：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5uCdlKvfGTjYIEJvKtpbQw/14cd0e6bfb36a53b1f1d6f88d3808a90/lastpassadvancedoptions.png?w=1272&#x26;fm=avif" alt=""><figcaption><p>从网页密码库导出</p></figcaption></figure></div>
 
-2、从管理您的密码库部分，选择 **Export** 选项。此时，LastPass 将向您发送一封电子邮件以确认导出。
+2、从「Manage your Vault」部分，选择 **Export** 选项。此时，LastPass 将向您发送一封电子邮件以确认导出。
 
-3、在您的收件箱中，确认此导出操作，返回到您的 LastPass 网页密码库，并再次选择 **Export** 选项以完成导出。
+3、在您的收件箱中，确认此导出，返回您的 LastPass 网页密码库，然后再次选择 **Export** 选项以完成导出。
 
-根据您的浏览器，您的密码库数据将自动保存为 `.csv` 文件或以 `.csv` 格式显示在屏幕上：
+根据您使用的浏览器，您的数据将自动保存为 `.csv` 文件，或以 `.csv` 格式显示在屏幕上：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6TIRhpByBC4coLrP58zG8a/fb2da8df01a2e0f56e87f45612182e86/lastpass-copy.png?w=749&#x26;fm=avif" alt=""><figcaption><p>LastPass 导出</p></figcaption></figure></div>
 
-4、如果您的密码库数据显示在屏幕上，全选显示的数据，将其复制并粘帖到一个新的 `export.csv` 文件中。
+4、如果您的数据显示在屏幕上，全选显示的数据，将其复制并粘贴到一个新的 `export.csv` 文件中。
 
 {% hint style="warning" %}
 一些用户报告了一个 bug：密码中的特殊字符（`&`、`<`、`>` 等）在导出时，被更改成了 HTML 编码的值（例如 `&amp;`）。
@@ -63,10 +63,11 @@
 可以从 LastPass 直接导入，也可以使用从 LastPass [导出的文件](import-data-from-lastpass.md#export-from-lastpass)导入。如果您是使用 LastPass SSO 的团队成员，在您使用**直接导入**选项导入个人数据之前，LastPass 管理员将需要完成一个简短的设置过程。无论哪种方式，数据在发送到服务器存储之前都会在本地进行[加密](../../../security/encryption/encryption-protocols.md)。
 
 {% hint style="info" %}
-虽然某些项目类型无法导入，但您仍可将其添加到密码库：
+虽然某些项目类型无法导入，但您仍可将其添加到密码库中：
 
 * 将[文件附件](../../your-vault/vault-items/file-attachments.md)逐个上传到新的密码库。
 * 在新的密码库中重新创建 [Send](../../bitwarden-send/about-send.md)。
+* 通行密钥可以从 [Bitwarden JSON 导出](../export-vault-data.md#export-file-types)或[凭据交换 (CXP)](../../autofill/more-autofill-options/autofill-passkeys.md#export-and-import-passkeys) 导入。
 {% endhint %}
 
 {% tabs %}
@@ -75,23 +76,23 @@
 如果您是使用 LastPass SSO 的团队成员，LastPass 管理员需要先完成一个简单的设置过程，然后您才能使用**直接导入**选项（[了解更多](import-data-from-lastpass.md#direct-import-with-sso)）。
 {% endhint %}
 
-可以使用 Password Manager 浏览器扩展和桌面 App 从您的 LastPass 账户直接导入个人密码库数据，而无需您上传文件。要进行直接导入：
+可以使用 Password Manager **浏览器扩展和桌面 App** 直接从您的 LastPass 账户导入个人密码库数据，而无需您上传文件。要直接导入：
 
-1、登录到 Password Manager 浏览器扩展或桌面 App。
+1、登录到 Bitwarden Password Manager 浏览器扩展或桌面 App。
 
-2、在浏览器扩展中，选择**设置**选项卡，然后选择**密码库**然后选择**导入项目**选项。或者，在桌面 App 中，从导航菜单选择**导入**。
+2、在浏览器扩展中，选择**设置**选项卡，然后选择**密码库**，再选择**导入项目**选项。或者，在桌面 App 中，从**所有项目**列表选择**导入**。
 
 3、从下拉菜单中完成以下字段：
 
-* **密码库**或**导入目的地**：选择导入目的地，例如您的个人密码库或您拥有访问权限的组织密码库。
-* **文件夹**或**集合**：选择您希望将导入的内容移动到的特定文件夹或您拥有访问权限的组织集合。
+* **密码库**或**导入目的地**：选择导入目的地，例如您的个人密码库或您拥有访问权限的共享密码库。
+* **文件夹**或**共享文件夹**：选择您希望将导入的内容移动到的特定文件夹或您拥有访问权限的[共享文件夹](../../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)。
 * [**文件格式**](../import-and-export-faqs.md#q-what-file-formats-does-bitwarden-support-for-import)：选择 **LastPass**。
 * 在 LastPass 说明框中，选择**直接从 LastPass 导入**选项。
-* 输入您的 **LastPass 电子邮箱地址**。如果您代表企业进行导入，我们建议您使用 LastPass [管理员](https://support.lastpass.com/s/document-item?language=en_US\&bundleId=lastpass\&topicId=LastPass/uac_admin_roles.html&_LANG=enus)凭据。使用超级管理员凭据可能会导致导入失败。
+* 输入您的 **LastPass 电子邮箱地**。如果您代表企业进行导入，我们建议您使用 LastPass [管理员](https://support.lastpass.com/s/document-item?language=en_US\&bundleId=lastpass\&topicId=LastPass/uac_admin_roles.html&_LANG=enus)凭据。使用超级管理员凭据可能会导致导入失败。
 
 4、选择**导入数据**按钮以触发导入。
 
-5、将提示您输入 LastPass 主密码，或者如果您的 LastPass 账户使用 SSO，登录到您的 IdP。无论哪种情况，请按照提示登录到您的 LastPass 账户。
+5、将提示您输入 LastPass 主密码，或者如果您的 LastPass 账户使用 SSO，则会提示您登录到您的 IdP。无论哪种情况，请按照提示登录您的 LastPass 账户。
 
 {% hint style="success" icon="lightbulb" %}
 如果您的 LastPass 账户激活了多重身份验证，系统将提示您输入来自身份验证器 App 的一次性通行代码。如果您使用 Duo 方式的 MFA，则仅支持应用内审批以满足您的 MFA 要求。

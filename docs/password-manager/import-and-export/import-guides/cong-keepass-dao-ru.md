@@ -10,10 +10,11 @@
 * 从 KeePass2 或 KeePassX 导入 `.csv` 或 `.xml` 文件。
 
 {% hint style="info" %}
-虽然某些项目类型无法导入，但您仍可将其添加到密码库：
+虽然某些项目类型无法导入，但您仍可将其添加到密码库中：
 
 * 将[文件附件](../../your-vault/vault-items/file-attachments.md)逐个上传到新的密码库。
 * 在新的密码库中重新创建 [Send](../../bitwarden-send/about-send.md)。
+* 通行密钥可以从 [Bitwarden JSON 导出](../export-vault-data.md#export-file-types)或[凭据交换 (CXP)](../../autofill/more-autofill-options/autofill-passkeys.md#export-and-import-passkeys) 导入。
 {% endhint %}
 
 ## 从 KeePass 导出 <a href="#export-from-keepass" id="export-from-keepass"></a>
