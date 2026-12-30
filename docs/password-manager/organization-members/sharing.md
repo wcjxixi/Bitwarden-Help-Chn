@@ -1,47 +1,45 @@
-# 共享项目
+# =共享项目
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/sharing/)
 {% endhint %}
 
-Bitwarden 提供了两种共享密码库项目的方式：将其添加到组织集合中，以便成员能够持续访问；或者创建一个链接，让任何人可以临时访问该项目内容的副本。本文将介绍这两种方式，帮助您根据接收者的实际需求选择最合适的方案。
+Bitwarden 提供了两种共享密码库项目的方式：将其添加到共享文件夹中，以便成员能够持续访问；或者创建一个链接，让任何人可以临时访问该项目内容的副本。本文将介绍这两种方式，帮助您根据接收者的实际需求选择最合适的方案。
 
-* 使用[组织集合](sharing.md#organization-sharing)共享：使用集合共享，通过共享权限来给予组织成员对集合项目的持续访问权限。
-* [通过链接](sharing.md#share-via-link)共享：通过链接共享会创建一个包含密码库项目副本的 Send。接收者可以在链接失效前查看此副本，但无法访问或更改原始项目。通过链接共享适用于浏览器扩展、桌面 App 和网页 App。
+* 使用[共享文件夹](sharing.md#organization-sharing)共享，授予共享密码库的成员对原始项目的访问权限，访问权限由每个共享文件夹的设置进行控制。
+* [通过链接](sharing.md#share-via-link)共享，创建一个包含密码库项目副本的 Send。接收者可以在链接失效前查看此副本，但无法访问或更改原始项目。通过链接共享适用于浏览器扩展、桌面 App 和网页 App。
 
-## 组织共享 <a href="#organization-sharing" id="organization-sharing"></a>
+## 使用共享文件夹 <a href="#using-shared-folders" id="using-shared-folders"></a>
 
-使用集合共享要求[组织](../../admin-console/organizations-overview.md)成员资格。使用 Bitwarden，共享项目意味着两件事：
+要使用共享文件夹共享项目，您需要成为[共享密码库](../../admin-console/organizations-overview.md)的成员。共享项目可能涉及两项更改：
 
-* 将项目添加到一个[组织](../../admin-console/organizations-overview.md)。这将把项目的所有权转移给与您共享项目的组织。
-* 将项目添加到一个或多个[集合](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)。这些集合的**访问权限**设置决定了谁可以访问它。
-
-使用集合共享要求组织成员资格。
+* 将项目添加到某个[共享密码库](../../admin-console/organizations-overview.md)。这将把项目的所有权转移给与您共享项目的密码库中。
+* 将项目添加到一个或多个[共享文件夹](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)。共享文件夹的**访问权限**设置决定了谁可以查看该项目。如果共享文件夹具有[特权控制访问规则 ](../../privileged-controls/access-rules.md)，则成员必须先[请求访问权限](../../privileged-controls/request-privileged-access.md)才能使用其凭据。
 
 ### 共享新项目 <a href="#share-new-items" id="share-new-items"></a>
 
-无论是向组织**添加项目**，还是向组织**导入项目**，您都可以从一开始就指定共享对象。您可以将项目添加或导入到任何拥有合适[权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的集合中：
+无论是向您的共享密码库**添加项目**，还是向共享密码库**导入项目**，您都可以从一开始就指定共享对象。您可以将项目添加或导入到拥有合适[权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的任何共享文件夹中：
 
 {% tabs %}
 {% tab title="添加项目" %}
 要从网页 App、浏览器扩展、移动端或桌面端添加新的共享项目：
 
-1、在任何 Bitwarden App 的**密码库**视图中，选择 <i class="fa-plus">:plus:</i>**新增**按钮，然后选择所需的项目类型。
+1、在任何 Bitwarden App 的**所有项目**视图中，选择 <i class="fa-plus">:plus:</i>**添加**按钮，然后选择所需的项目类型。
 
 {% hint style="success" icon="lightbulb" %}
 组织[所有者、管理员和某些自定义用户](../../admin-console/manage-members/member-roles.md)也可以直接从 **Admin Console** 执行此步骤，以跳过此过程中的一些步骤。
 {% endhint %}
 
-2、使用**所有者**下拉菜单选择希望此项目归属的组织。
+2、使用**密码库**下拉菜单，选择希望此项目归属的共享密码库。
 
-3、使用**集合**下拉菜单选择要共享此项目的集合。在这些集合上设置的**访问权限**设置将决定谁可以访问该项目。
+3、使用**共享文件夹**下拉菜单，选择要共享此项目的共享文件夹。在这些共享文件夹上设置的**访问权限**设置将决定谁可以访问该项目。
 
 4、填写项目的其他相关信息，然后选择**保存**完成共享。
 
 {% hint style="info" %}
-**提醒**：共享某个项目涉及将其所有权交给组织。管理团队应妥善管理[集合的权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)，因为拥有正确权限级别的成员有能力更改或删除已共享的项目。您可以通过项目名称旁边的徽标来判断该项目是否为共享项目：
+**提醒**：共享某个项目涉及将其所有权转让给共享密码库。管理团队应妥善管理[共享文件夹的权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)，因为拥有正确权限级别的成员有能力更改或删除已共享的项目。您可以通过项目名称旁边的徽标来判断该项目是否为共享项目：
 
-<img src="https://bitwarden.com/assets/6tnBV4hUxUNtWvGNAp8eua/215f54e0a26f5a1b2d41e18119fdcd71/2024-12-02_15-31-38.png?w=604&#x26;fm=avif&#x26;q=80" alt="" data-size="original">
+<img src="https://bitwarden.com/assets/2RfEdomFa7fgOexbpHapvf/cee1a8674e8defab8444b45ebfed2513/Shared_item_badge.png?w=1332&#x26;fm=avif" alt="" data-size="original">
 {% endhint %}
 {% endtab %}
 
@@ -72,7 +70,7 @@ Bitwarden 提供了两种共享密码库项目的方式：将其添加到组织�
 
 ### 共享现有项目 <a href="#share-existing-items" id="share-existing-items"></a>
 
-您可能会发现，您当前拥有的项目需要与您组织中的其他成员共享。您可以在任何 Bitwarden App 中，与任何拥有合适[权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的集合共享项目：
+您可能会发现，您当前拥有的项目需要与您共享密码库中的其他成员共享。您可以在任何 Bitwarden App 中，与拥有合适[权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的任何共享文件夹共享项目：
 
 {% tabs %}
 {% tab title="网页 App" %}
