@@ -6,14 +6,19 @@
 
 本文介绍了如何格式化 `.csv` 和 `.json` 文件以导入 Bitwarden。其格式与 [Bitwarden 密码库导出](export-vault-data.md)相同。要选择文件类型和格式，请确定目标密码库以及需要导入的项目类型：
 
-* 基于您要[导入到个人密码库](import-data.md#import-to-your-personal-vault)还是[导入到组织密码库](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md#import-to-an-organization-vault)来格式化文件。
-* Bitwarden .`csv` 文件仅包含登录和安全笔记。如果您还需要处理身份和支付卡，请使用 `.json` 文件。
+* 基于您要[导入到个人密码库](import-data.md#import-to-your-personal-vault)还是[导入到共享密码库](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md#import-to-an-organization-vault)来格式化文件。
+* Bitwarden `.csv` 文件仅包含登录和安全笔记。如果您还需要处理身份和支付卡，请使用 `.json` 文件。
 
 {% hint style="info" %}
-虽然某些项目类型无法导入，但您仍可将其添加到密码库：
+虽然某些项目类型无法导入，但您仍可将其添加到密码库中：
 
 * 将[文件附件](../your-vault/vault-items/file-attachments.md)逐个上传到新的密码库。
 * 在新的密码库中重新创建 [Send](../bitwarden-send/about-send.md)。
+* 通行密钥可以从 [Bitwarden JSON 导出](export-vault-data.md#export-file-types)或[凭据交换 (CXP)](../autofill/more-autofill-options/autofill-passkeys.md#export-and-import-passkeys) 导入。
+{% endhint %}
+
+{% hint style="info" %}
+在 `.csv` 和 `.json` 导入文件中，标题和字段名称分别区分大小写。例如， `Login_Username` 和 `login_username` 会被识别为不同的名称，并导致导入错误。请务必与本页示例中所示的大小写完全一致。
 {% endhint %}
 
 ## 调整 .csv <a href="#condition-a-csv" id="condition-a-csv"></a>
@@ -40,11 +45,11 @@ Social,1,login,Twitter,,,0,twitter.com,me@example.com,password123,
 
 导入此文件时，请选择 **Bitwarden (csv)** 作为您的文件格式。
 
-### 组织密码库 .csv <a href="#csv-for-organization" id="csv-for-organization"></a>
+### 共享密码库 .csv <a href="#csv-for-shared-vault" id="csv-for-shared-vault"></a>
 
 <i class="fa-arrow-down-to-bracket">:arrow-down-to-bracket:</i> [下载示例 csv 文件](https://bitwarden.com/assets/YYnGrBJO8O5Xv2O0dFW9Z/6de667ded7567da41dcdf4af5186311a/bitwarden_export_org.csv)
 
-创建具有如下标头作为第一行的 UTF-8 编码的纯文本文件：
+创建一个 UTF-8 编码的纯文本文件，并将以下表头作为文件的第一行：
 
 ```
 collections,type,name,notes,fields,reprompt,login_uri,login_username,login_password,login_totp
@@ -61,7 +66,7 @@ collections,type,name,notes,fields,reprompt,login_uri,login_username,login_passw
 ```
 
 {% hint style="success" icon="lightbulb" %}
-如果您要对包含嵌套集合的 .`csv` 文件进行调整，请为**每个不包含任何项目的集合**创建专用条目，例如：
+如果您要对包含[嵌套共享文件夹](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md#nesting-shared-folders)的 .`csv` 文件进行调整，请为**每个不包含任何项目的共享文件夹**创建专用条目，例如：
 
 ```
 collections,type,name,notes,fields,reprompt,login_uri,login_username,login_password,login_totp
@@ -75,7 +80,7 @@ Parent Collection/First Child Collection/Second Child Collection,login,Shared Cr
 
 ### 最少要求值 <a href="#minimum-required-values" id="minimum-required-values"></a>
 
-您可能没有上述格式中显示的所有值的数据，但他们大多数是可选的。为了让 Bitwarden `.csv` 导入器能正常工作，您只需为每个对象提供以下值即可：
+您可能没有上述格式中显示的所有值的数据，但他们大多数是可选的。为了让 Bitwarden `.csv` 导入器能正常工作，最重要的是您的标题行必须与本文中记录的格式相匹配：
 
 ```
 folder,favorite,type,name,notes,fields,reprompt,login_uri,login_username,login_password,login_totp
@@ -147,7 +152,7 @@ folder,favorite,type,name,notes,fields,reprompt,login_uri,login_username,login_p
 
 导入此文件时，请选择 **Bitwarden (json)** 作为您的文件格式。
 
-### 组织密码库 .json <a href="#json-for-organization" id="json-for-organization"></a>
+### 共享密码库 .json <a href="#json-for-shared-vault" id="json-for-shared-vault"></a>
 
 <i class="fa-arrow-down-to-bracket">:arrow-down-to-bracket:</i>️ [下载示例 json 文件](https://bitwarden.com/assets/2Pui1E5uLs2FSw6GhO6pdU/141c68c6ad63ea8f395067c02592ddbc/organization.json)
 
@@ -211,14 +216,14 @@ folder,favorite,type,name,notes,fields,reprompt,login_uri,login_username,login_p
 
 导入此文件时，请选择 **Bitwarden (json)** 作为您的文件格式。
 
-### 导入到现有集合 <a href="#import-to-existing-collections" id="import-to-existing-collections"></a>
+### 导入到现有共享文件夹 <a href="#import-to-existing-shared-folders" id="import-to-existing-shared-folders"></a>
 
-通过适当调整组织的 `.json` 文件，可以将新的登录项目导入到预先存在的[集合](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)中。
+通过适当调整组织的 `.json` 文件，可以将新的登录项目导入到预先存在的[共享文件夹合](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)中。
 
-下面的示例演示了将单个项目导入到预先存在的集合中的正确格式。请注意，您需要：
+下面的示例演示了将单个项目导入到预先存在的共享文件夹中的正确格式。请注意，您需要：
 
-* 获取组织 ID 和集合 ID。这些可以通过导航到网页 App 的集合，然后从地址栏中提取（例如 `https://vault.bitwarden.com/#/organizations/<organizationId>/vault?collectionId=<collectionId>` ）。
-* 定义一个 `"collections": []` 数组，其中包含预先存在的集合的数据，包括组织 ID 和集合 ID（见上文）及其名称。只要这 3 个数据点匹配，导入时就不会创建新的集合，而是将文件中的项目导入到预先存在的集合中。
+* 获取组织 ID 和共享文件夹 ID。这些可以通过导航到网页 App 的共享文件夹，然后从地址栏中提取（例如 `https://vault.bitwarden.com/#/organizations/<organizationId>/vault?collectionId=<collectionId>` ）。
+* 定义一个 `"collections": []` 数组，其中包含预先存在的共享文件夹的数据，包括 ID（见上文）及其名称。只要这 3 个数据点匹配，导入时就不会创建新的共享文件夹，而是将文件中的项目导入到预先存在的共享文件夹中。
 
 ```bash
 {
@@ -295,4 +300,4 @@ folder,favorite,type,name,notes,fields,reprompt,login_uri,login_username,login_p
 
 ## 导入到 Bitwarden <a href="#import-into-bitwarden" id="import-into-bitwarden"></a>
 
-准备好 `.csv` 或 `.json` 文件后，就可以将其导入[个人密码库](import-data.md#import-to-your-personal-vault)或[组织密码库](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md#import-to-an-organization-vault)了。从**文件格式**列表中选择 **Bitwarden (csv)** 或 **Bitwarden (json)**。
+准备好 `.csv` 或 `.json` 文件后，就可以将其导入[个人密码库](import-data.md#import-to-your-personal-vault)或[共享密码库](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md#import-to-an-organization-vault)了。从**文件格式**列表中选择 **Bitwarden (csv)** 或 **Bitwarden (json)**。

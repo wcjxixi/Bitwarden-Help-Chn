@@ -25,9 +25,9 @@
 ~~**请注意：**&#x8FD9;些第三方脚本/程序不受 Bitwarden 和 Apple 的支持，请自行承担使用风险。~~
 {% endhint %}
 
-### 问：如何将项目直接导入到集合中？ <a href="#q-how-can-i-import-items-directly-to-collections" id="q-how-can-i-import-items-directly-to-collections"></a>
+### 问：如何将项目直接导入到共享文件夹中？ <a href="#q-how-do-i-import-items-directly-to-shared-folders" id="q-how-do-i-import-items-directly-to-shared-folders"></a>
 
-**答：**&#x60A8;可以在导入前通过适当调整 `.json` 文件将项目导入现有的集合，也可以在导入文件中定义新的集合，以便在上传文件时创建新的集合。[了解方法](condition-bitwarden-import.md)。
+**答：**&#x60A8;可以在导入前通过适当调整 `.json` 文件将项目导入现有的共享文件夹，也可以在导入文件中定义新的共享文件夹，以便在上传文件时创建新的共享文件夹。[了解方法](condition-bitwarden-import.md)。
 
 ### ~~问：如何将文件附件导入 Bitwarden？~~ <a href="#q-how-do-i-import-file-attachments-to-bitwarden" id="q-how-do-i-import-file-attachments-to-bitwarden"></a>
 
@@ -42,7 +42,7 @@
 * 编辑您的导入文件，使只包含全新的密码库项目。
 * 在导入操作前清空您的密码库。
 
-个人密码库可以从**设置** → **我的账户**页面清空。组织密码库可以从组织**设置** → **组织信息**页面清空。
+个人密码库可以从**设置** → **我的账户**页面清空。共享密码库可以从组织**设置** → **组织信息**页面清空。
 
 ### 问：Bitwarden 支持导入哪些文件格式？ <a href="#q-what-file-formats-does-bitwarden-support-for-import" id="q-what-file-formats-does-bitwarden-support-for-import"></a>
 
@@ -71,6 +71,12 @@
 * Codebook (csv)
 * [Dashlane (json)](import-guides/import-data-from-dashlane.md)
 * [Dashlane (csv)](import-guides/import-data-from-dashlane.md)
+* Delinea (csv and xml)
+
+{% hint style="info" %}
+从 Delinea Secret Server 导入密钥时，任何关联了 URL 的项目都会自动使用「登录」项目类型。所有其他导入的数据都将使用「安全笔记」类型，并带有自定义字段以适应您的数据。
+{% endhint %}
+
 * Edge (csv)
 * Encryptr (csv)
 * Enpass (csv)
