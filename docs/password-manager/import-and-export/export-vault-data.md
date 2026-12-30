@@ -7,7 +7,7 @@
 导出您的密码库数据，包括登录和笔记，以备份重要信息或[转移到新的 Bitwarden 密码库](import-data.md)。在导出前，数据会通过客户端本地解密，因此不会在互联网上传输未加密的数据。
 
 {% hint style="success" icon="lightbulb" %}
-如果您将 Bitwarden 添加到新设备，并且您的账户托管在我们的云服务器上，您无需创建导出，只需在您的新设备上[下载 Bitwarden](https://bitwarden.com/download/)，然后使用您现有的账户登录即可。
+如果您要将 Bitwarden 添加到新设备，并且您的账户托管在我们的云服务器上，则您无需创建导出，只需在您的新设备上[下载 Bitwarden](https://bitwarden.com/download/)，然后使用您现有的账户登录即可。
 {% endhint %}
 
 {% hint style="warning" %}
@@ -29,7 +29,7 @@
 
 * **使用  iOS 26+ 和 Android 10+** 直接导出到其他 App。目标 App 必须支持 [FIDO 凭证交换协议 (CXP)](https://fidoalliance.org/specifications-credential-exchange-specifications/?lang=zh-hans)。
 
-查看[示例 `.csv` 和 `.json` 文件](condition-bitwarden-import.md)以决定哪种格式最适合您。我们推荐使用加密的 `.json` 选项以获得最佳安全性和最完整的导出。只有 `.json` 导出包含：
+查看[示例 `.csv` 和 `.json` 文件](condition-bitwarden-import.md)，以决定哪种格式最适合您。我们推荐使用加密的 `.json` 选项以获得最佳安全性和最完整的导出。只有 `.json` 导出包含：
 
 * 支付卡
 * 身份
@@ -46,27 +46,25 @@
 ## 导出个人密码库 <a href="#export-a-personal-vault" id="export-a-personal-vault"></a>
 
 {% hint style="info" %}
-个人密码库导出不包括组织拥有的数据。只有管理员、所有者和某些自定义角色可以通过网页 App 或命令行工具[导出组织项目](../../admin-console/manage-shared-items/export-organization-items/export-shared-vaults.md)。但是，具有**管理集合**[权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的成员可以导出他们可以访问的集合中的数据。
+个人密码库导出不包含共享密码库数据。只有管理员、所有者和某些自定义角色可以通过网页 App 或 CLI [导出共享密码库项目](../../admin-console/manage-shared-items/export-organization-items/export-shared-vaults.md)。但是，具有**管理**[权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的成员可以导出他们拥有访问权限的共享文件夹中的数据。
 {% endhint %}
 
 {% tabs %}
 {% tab title="网页 App" %}
 要导出密码库数据：
 
-1、选择**工具**。
+1、选择**设置** > **导出**：
 
-2、选择**导出**：
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5PUGzasNsQnABG9gtso4o3/100b56341aac43f95f9730f03d94320f/2026-10-07_13-15-11.png?w=1296&#x26;fm=avif" alt=""><figcaption><p>导出密码库项目</p></figcaption></figure></div>
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/5PUGzasNsQnABG9gtso4o3/4e4880193ff45c22f0474c129e68e4e3/2025-12-17_11-43-59.png?w=1156&#x26;fm=avif" alt=""><figcaption><p>导出项目</p></figcaption></figure></div>
-
-3、从**导出自**下拉菜单，中选择要下载的数据：
+2、从**导出自**下拉菜单中，选择要下载的数据：
 
 * 选择**我的密码库**以导出您个人密码库中的项目。
-* 选择某个组织密码库的名称，这将导出您拥有[**管理集合**](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)权限的集合中的数据。
+* 选择某个共享密码库的名称，这将导出您拥有[**管理**](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)权限的共享文件夹中的数据。
 
-4、选择**文件格式**：`.json`、`.csv`、`.json (Encrypted)` 或 `.zip (with attachments)`。
+3、选择**文件格式**：`.json`、`.csv`、`.json (Encrypted)` 或 `.zip (with attachments)`。
 
-5、（可选）如果您选择 `.json (Encrypted)`，请为此[加密文件](encrypted-exports.md)选择**导出类型**：
+4、（可选）如果您选择 `.json (Encrypted)`，请为此[加密文件](encrypted-exports.md)选择**导出类型**：
 
 * **账户限制**：该文件只能导入到生成加密导出文件的当前 Bitwarden 账户。
 

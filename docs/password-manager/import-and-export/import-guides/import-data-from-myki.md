@@ -8,13 +8,13 @@
 
 ## 从 Myki 导出 <a href="#export-from-myki" id="export-from-myki"></a>
 
-根据您使用的平台，从 Myki 导出数据的过程会有所不同。我们建议尽可能从 Myki 网页 App 导出，以获得最流畅的导入 Bitwarden 的体验。
+根据您使用的平台，从 Myki 导出数据的过程会有所不同。我们建议尽可能通过 Myki 网页 App 导出，以获得最流畅的导入 Bitwarden 的体验。
 
 有关从 Myki 导出的帮助，请参阅[这些 Myki 文章](https://support.myki.com/en/articles/6007957-how-to-export-my-myki-vault)。
 
 ### 调整您的 CSV <a href="#condition-your-csvs" id="condition-your-csvs"></a>
 
-**如果您从 Myki 移动应用程序导出**，则需要调整您的 `.csv` 文件以导入 Bitwarden。主要包括重命名列标题，某些情况下，还需要对 `.csv` 中的列重新排序。
+**如果您从 Myki 移动 App 导出**，则需要调整您的 `.csv` 文件以导入 Bitwarden。主要涉及重命名列标题，某些情况下，还需要对 `.csv` 中的列重新排序。
 
 以下每个部分将首先记录 Myki 导出的格式，其次是 Bitwarden 要求的格式。
 

@@ -10,7 +10,7 @@
 
 完成以下步骤以从 Password Safe 桌面 App 导出数据：
 
-1、打开 Password Safe 8 并从左上角打开 **Extras** 菜单。
+1、打开 Password Safe 8，然后从左上角打开 **Extras** 菜单。
 
 2、在左侧找到 **Export** 选项，然后选择 **Passwords**。
 
@@ -18,7 +18,7 @@
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/26qcwkrIZzv8l6n1OkaNEd/195eab889c39b8783523dbc38bfe2f93/passwordsafeV8-export.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>从桌面 App 导出</p></figcaption></figure></div>
 
-4、单击右侧的灰色大箭头进入导出设置界面。
+4、点击右侧的灰色大箭头进入导出设置界面。
 
 5、将分隔符设置为 **Semicolon**（分号）。
 
@@ -36,7 +36,7 @@
 
 ## 准备导出的文件 <a href="#prepare-exported-file" id="prepare-exported-file"></a>
 
-目前，我们没有为此种文件类型提供专门的导入器。要准备导出文件，请遵循[这些说明](../condition-bitwarden-import.md)。
+目前，Bitwarden 没有为此种文件类型提供专门的导入器。要准备导出文件以便导入，请遵循[这些说明](../condition-bitwarden-import.md)。
 
 ## 导入到 Bitwarden <a href="#import-to-bitwarden" id="import-to-bitwarden"></a>
 

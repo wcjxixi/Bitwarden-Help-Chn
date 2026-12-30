@@ -12,23 +12,23 @@
 
 {% tabs %}
 {% tab title="最新版本" %}
-要从最新版 Firefox 导出您的登录信息：
+要从最新版 Firefox 导出您的登录：
 
-1、使用地址栏导航到 `about:logins`。
+1、使用浏览器的地址栏，导航到 `about:logins`。
 
-2、选择右上方的 **⋯**&#x83DC;单按钮，并从下拉列表中选择**导出登录信息...**。
+2、选择右上方的 **⋯**&#x83DC;单按钮，并从下拉列表中选择**导出密码...**。
 
-将提示您指定一个位置来保存导出的登录信息。
+将提示您指定一个位置来保存导出的密码。
 
-Firefox 会将登录信息导出为 `.csv` 文件。
+Firefox 会将您的凭据导出为 `.csv` 文件。
 {% endtab %}
 
 {% tab title="旧版本" %}
-某些旧版本的 Firefox 不支持本地导出。完成以下步骤以使用 FF Password Exporter 导出：
+某些旧版本的 Firefox 不支持原生导出。完成以下步骤以使用 FF Password Exporter 进行导出：
 
-1、[下载](https://github.com/kspearrin/ff-password-exporter)，安装然后打开 FF Password Exporter。
+1、[下载](https://github.com/kspearrin/ff-password-exporter)、安装，然后打开 FF Password Exporter。
 
-2、从检测到的 Firefox 用户配置中或从指定的自定义配置目录中，选择一个用户配置。如果您为用户配置设置了主密码，请输入该密码。
+2、从已检测到的 Firefox 用户配置中或从指定的自定义配置目录中，选择一个用户配置。如果您为该用户配置设置了主密码，请输入密码。
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7roVmndD8pbSSBawXTrl1r/ecbf9ac6492e7c77109c76216490780a/ff-password-exporter.png?w=668&#x26;fm=avif" alt=""><figcaption><p>Firefox 导出器</p></figcaption></figure></div>
 
@@ -38,9 +38,9 @@ Firefox 会将登录信息导出为 `.csv` 文件。
 {% endtab %}
 
 {% tab title="基于 Firefox" %}
-某些基于 Firefox 的浏览器提供了不同于 vanilla Firefox 的登录导出位置。如果从**最新版本**导出不成功，请尝试以下方法：
+某些基于 Firefox 的浏览器提供的登录信息导出位置与原版 Firefox 不同。如果从**最新版本**导出不成功，请尝试以下方法：
 
-1、使用地址栏导航到 `about:preferences#privacy`。
+1、使用地址栏，导航到 `about:preferences#privacy`。
 
 2、点击**保存登录信息**按钮。
 
