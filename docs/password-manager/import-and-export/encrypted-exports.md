@@ -4,10 +4,10 @@
 对应的[官方文档地址](https://bitwarden.com/help/article/encrypted-export/)
 {% endhint %}
 
-密码库数据可以导出为[用于个人](export-vault-data.md)和[用于组织](../../admin-console/manage-shared-items/export-organization-items/)的加密的 `.json` 文件。提供两种加密导出类型：
+密码库数据可以[从个人密码库](export-vault-data.md)和[从共享密码库](../../admin-console/manage-shared-items/export-organization-items/export-shared-vaults.md)导出为加密的 `.json` 文件。提供两种加密导出类型：
 
-* **账户限制**：导出加密文件，该文件只能重新导入到生成该加密导出文件的 Bitwarden 账户或组织。此过程使用与该受限导出对应的账户或组织的专用加密密钥。。
-* **密码保护**：使用您选择的密码保护导出的加密文件。该文件使用您选择的密码解密，并且可以导入任何 Bitwarden 账户。此指定的密码经过加盐处理，使用 PBKDF2 以 100,000 次迭代派生出加密密钥，最后使用 HDKF 拉伸为一个新的加密密钥，用于加密您的数据以及消息身份验证代码 (MAC)。
+* **账户限制**：导出加密文件，该文件只能重新导入到生成该加密导出文件的 Bitwarden 账户或组织。此过程使用与该受限导出对应的[账户](../../security/encryption/encryption-key-rotation.md)或组织的专用加密密钥。。
+* **密码保护**：使用您选择的密码保护导出的加密文件。该文件使用您选择的密码解密，并且可以导入任何 Bitwarden 账户。此指定的密码经过加盐处理，使用[您配置的 KDF 设置](../../security/encryption/encryption-key-derivation.md#changing-kdf-algorithm)生出加密密钥，最后使用 HDKF 扩展生成一个新的加密密钥，用于加密您的数据以及消息身份验证代码 (MAC)。
 
 {% hint style="warning" %}
 **账户限制**的导出只能导入到其来源的同一账户。账户限制的导出不能导入到其他账户。包括：
@@ -49,6 +49,6 @@
 ## 下一步 <a href="#next-steps" id="next-steps"></a>
 
 * [作为个人用户创建加密导出](export-vault-data.md)。
-* [创建您组织数据的加密导出](../../admin-console/manage-shared-items/export-organization-items/export-shared-vaults.md)。
+* [创建您共享密码库数据的加密导出](../../admin-console/manage-shared-items/export-organization-items/export-shared-vaults.md)。
 * [作为个人用户重新导入加密导出](import-data.md)。
-* [作为组织身份重新导入加密导出](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md)。
+* [作为共享密码库成员重新导入加密导出](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md)。
