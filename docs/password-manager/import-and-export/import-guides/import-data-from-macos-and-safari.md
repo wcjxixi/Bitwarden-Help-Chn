@@ -6,10 +6,8 @@
 
 使用这篇文章帮助您从以下平台导出数据并导入到 Bitwarden。
 
-* Safari
-* macOS
-* iCloud
-* Mac Keychain
+* Safari（macOS 和 iOS）
+* 密码 App（macOS）
 
 {% hint style="success" %}
 导出密码要求 **Safari 15.0+** 或 **macOS Monterey (12.0)+**。
@@ -17,23 +15,39 @@
 
 ## 从 Safari 或 macOS 导出 <a href="#export-from-safari-or-macos" id="export-from-safari-or-macos"></a>
 
-您可以直接从 Mac 计算机上的 Safari 或 macOS 密码导出密码：
+您可以直接从 Mac 计算机上的 Safari 或 macOS 密码 App 导出密码：
 
 {% tabs %}
 {% tab title="Safari" %}
+### 从桌面端 <a href="#from-your-desktop" id="from-your-desktop"></a>
+
 要从 Safari 导出数据：
 
 1、从 macOS 菜单栏中选择**文件** → **导出浏览器数据到文件**，选择**密码**，然后选择**下载**：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3j4W80s3G7wqFtVrbzKMO4/36308c2c647912bf204739f2bc5f80f2/2024-12-30_12-58-55.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>从 Safari 导出</p></figcaption></figure></div>
 
-2、将导出保存到任何位置，然后使用触控 ID 或您的 macOS 密码来完成导出。
+2、将 `.zip` 导出保存到任何位置，然后使用触控 ID 或您的 macOS 密码来完成导出。
+
+3、准备好后，解压缩 `.zip` 文件，即可获得 `Passwords.csv` 文件，以便将其导入 Bitwarden。
+
+### 从 iPhone <a href="#from-an-iphone" id="from-an-iphone"></a>
+
+要从 Safari 导出数据：
+
+1、打开 iPhone 上的**设置** App，然后导航到 **App** → **Safari 浏览器**。
+
+2、向下滚动到**历史记录和网站数据**部分，然后点击**导出**。
+
+3、选择**密码**选项，然后点击**保存到下载**。
+
+您的数据将以未加密的形式保存到您的 iCloud 网盘中。和往常一样，请确保在数据导入 Bitwarden 后删除导出的文件。
 {% endtab %}
 
 {% tab title="macOS 密码 App" %}
 要从 macOS 密码 App 导出数据：
 
-1、定位并打开 macOS **密码** App。系统会提示您使用触控 ID 或密码以继续。
+1、找到并打开 macOS **密码** App。系统会提示您使用触控 ID 或密码以继续。
 
 3、App 解锁后，选择**文件**，然后选择**将所有密码导出到文件...**：
 
@@ -41,7 +55,7 @@
 
 3、系统会弹出一个对话框，以确认您想要导出已保存的密码。选择**导出密码...**&#x4EE5;继续。
 
-4、将导出保存到任何位置，然后使用触控 ID 或您的 macOS 密码来完成导出。
+4、将导出保存到任何位置，然后使用触控 ID 或您的密码来完成导出。
 {% endtab %}
 {% endtabs %}
 
@@ -238,4 +252,4 @@ bw import <format> /Users/myaccount/Documents/mydata.csv
 
 ### iCloud/Mac 钥匙串/Safari 导入问题 <a href="#icloud-mac-keychain-safari-import-issues" id="icloud-mac-keychain-safari-import-issues"></a>
 
-* 从 Safari 15.0 开始，您可以将密码从 Safari 导出到 `.csv` 文件中。导出后，[调整您的 .csv](../condition-bitwarden-import.md) 以符合 Bitwarden 的格式，然后导入您的数据。
+从 Safari 15.0 开始，您可以将密码从 Safari 导出为 `.csv` 文件。导出后，[调整您的 .csv](../condition-bitwarden-import.md) 以符合 Bitwarden 的格式，然后导入您的数据。

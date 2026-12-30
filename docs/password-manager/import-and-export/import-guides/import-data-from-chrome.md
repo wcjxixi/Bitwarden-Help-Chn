@@ -1,4 +1,4 @@
-# =从 Chrome、Edge & Chromium 浏览器导入
+# 从 Chrome、Edge & Chromium 浏览器导入
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/import-from-chrome/)
@@ -238,9 +238,9 @@ Bitwarden 桌面 App 可以从这些浏览器导入密码，而无需手动导�
 此选项适用于从此[下载页面](https://bitwarden.com/download/#downloads-desktop)安装的 Windows 和 Mac 桌面 App。直接导入方式不适用于 Linux 系统，也不适用于从 Mac App Store 或 Windows Microsoft Store 安装的桌面 App。
 
 {% hint style="info" %}
-已知在 2025.11.0 及更高版本中，**从浏览器直接导入**选项（具体来说是 `bitwarden_chromium_import_helper.exe` 进程）在尝试从浏览器存储中提取凭据时，可能会被某些 EDR 软件或 Windows 用户账户控制 (UAC) 标记。
+已知在 2025.11.0 及更高版本中，**从浏览器直接导入**选项（具体来说是 `bitwarden_chromium_import_helper.exe` 进程）在尝试从浏览器存储中提取凭据时，可能会被某些 EDR 软件或 Windows 用户账户控制 (UAC) 标记：
 
-* **作为管理员**，您可以主动通过 UAC 或 EDR 软件将 `bitwarden_chromium_import_helper.exe` 设置为以管理员身份运行，以防止用户尝试导入时出现失败或警告。
+* **作为管理员**，您可以通过 UAC 或 EDR 软件主动将 `bitwarden_chromium_import_helper.exe` 设置为以管理员身份运行，以防止用户尝试导入时出现失败或警告。
 * **作为用户**，如果在此过程中出现允许 App 更改您的设备的提示，请选择**是**以继续导入。
 
 **\[译者注]**：EDR - Endpoint Detection and Response（终端威胁检测与响应）。EDR 是一种企业级安全软件，用来监控电脑（终端）上的可疑行为，并及时阻止或警告潜在的攻击。
@@ -257,20 +257,20 @@ Bitwarden 桌面 App 可以从这些浏览器导入密码，而无需手动导�
 4、从**密码库**下拉菜单中，选择数据的保存目的地：
 
 * **个人密码库**：选择**我的密码库**以及（可选）选择移动项目到的**文件夹**。
-* **组织密码库**：选择组织密码库名称然后选择一个**集合**。(需要[**管理集合**](../../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md#collections-permissions)权限）。
+* **共享密码库**：选择组织密码库名称，然后选择一个**共享文件夹**(需要[**管理**](../../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md#collections-permissions)权限）。
 
-5、从**文件格式**下拉菜单中选择您的浏览器。如果该浏览器兼容并安装在同一设备上，下方将显示两个选项。
+5、从**文件格式**下拉菜单中选择您的浏览器。如果该浏览器兼容并已安装在同一设备上，下方将显示两个选项。
 
 6、选择**从浏览器直接导入**：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1dZKYVPQpd1TVDcmUuwLq2/23e9b222768964108ade8c02e52134ee/Directly_import_with_Chromium.png?w=652&#x26;fm=avif" alt=""><figcaption><p>直接从浏览器导入</p></figcaption></figure></div>
 
-7、选择包含密码的**浏览器配置文件**。
+7、选择包含您密码的**浏览器配置文件**。
 
 8、选择**导入**。
 
-9、输入计算机密码以确认。
+9、输入您的计算机密码以确认。
 
-{% hint style="danger" %}
-导入过程不会检查重复。如果您多次导入同一文件或导入的项目已经存在于密码库中，则会创建重复的项目。
+{% hint style="warning" %}
+导入过程不会检查重复。如果您多次导入同一文件或导入已经存在于密码库中的项目，则会创建重复的项目。
 {% endhint %}
