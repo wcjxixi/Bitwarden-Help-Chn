@@ -1,4 +1,4 @@
-# 从 1Password 导入
+# =从 1Password 导入
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/import-from-1password/)
@@ -87,7 +87,7 @@
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1NbyPb9dN545ZqKGRZYB3x/e6b8f3f31aa82bb05cef12c5a5c4c193/2025-12-17_11-25-08.png?w=1156&#x26;fm=avif" alt=""><figcaption><p>导入项目</p></figcaption></figure></div>
 
-3、从**密码库**下拉菜单中，选择数据的保存目的地：
+3、从**密码库**下拉菜单中，选择数据的保存位置：
 
 * 要将数据保存到您的个人密码库中，请选择**我的密码库**。（可选）选择一个现有[**文件夹**](../../your-vault/vault-navigation/folders.md)来组织导入的项目。
 

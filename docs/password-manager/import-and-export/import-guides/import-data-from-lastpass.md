@@ -1,4 +1,4 @@
-# =从 LastPass 导入
+# 从 LastPass 导入
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/import-from-lastpass/)
@@ -50,11 +50,11 @@
 
 2、输入您的主密码以验证导出尝试。
 
-根据您的浏览器，您的密码库数据将自动保存为 `.csv` 文件或以 `.csv` 格式显示在屏幕上：
+根据您使用的浏览器，您的数据将自动保存为 `.csv` 文件，或以 `.csv` 格式显示在屏幕上：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6TIRhpByBC4coLrP58zG8a/fb2da8df01a2e0f56e87f45612182e86/lastpass-copy.png?w=749&#x26;fm=avif" alt=""><figcaption><p>LastPass 导出</p></figcaption></figure></div>
 
-3、如果您的密码库数据显示在屏幕上，全选显示的文本数据，然后将其复制并粘帖到一个新的 `export.csv` 文件中。
+3、如果您的数据显示在屏幕上，全选显示的数据，将其复制并粘贴到一个新的 `export.csv` 文件中。
 {% endtab %}
 {% endtabs %}
 
@@ -102,29 +102,36 @@
 {% endtab %}
 
 {% tab title="文件导入" %}
-从大多数 Password Manager App 导出的文件可以导入到 Bitwarden（了解如何[从 LastPass 导出文件](import-data-from-lastpass.md#export-from-lastpass)）。在本节中，我们将重点介绍使用网页 App 进行导入：
+从大多数密码管理器 App 导出的文件都可以导入到 Bitwarden（了解如何[从 LastPass 导出文件](import-data-from-lastpass.md#export-from-lastpass)）。在本节中，我们将重点介绍使用网页 App 进行导入：
 
-1、通过 [https://vault.bitwarden.com](https://vault.bitwarden.com)，[https://vault.bitwarden.eu](https://vault.bitwarden.eu) 或自托管的 `https://your.bitwarden.domain.com` 登录到网页密码库。
+1、导航至**所有项目**视图，然后选择**导入**：
 
-2、从导航选择**工具** → **导入**：
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1NbyPb9dN545ZqKGRZYB3x/97c596088abbf87d2d281adba072b29e/2026-10-06_16-40-58.png?w=1302&#x26;fm=avif" alt=""><figcaption><p>导入项目</p></figcaption></figure></div>
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1NbyPb9dN545ZqKGRZYB3x/e6b8f3f31aa82bb05cef12c5a5c4c193/2025-12-17_11-25-08.png?w=1156&#x26;fm=avif" alt=""><figcaption><p>导入项目</p></figcaption></figure></div>
+2、从**密码库**下拉菜单中，选择数据的保存目的地：
 
-3、从下拉菜单中完成以下字段：
+* 要将数据保存到您的个人密码库中，请选择**我的密码库**。（_可选_）选择一个现有[**文件夹**](../../your-vault/vault-navigation/folders.md)来整理导入的项目。
 
-* **导入目的地**：选择导入目的地，例如您的个人密码库或您拥有访问权限的组织密码库。
-* **文件夹**或**集合**：选择您希望将导入的内容移动到的特定文件夹或您拥有访问权限的组织集合。
-* [**文件格式**](../import-and-export-faqs.md#q-what-file-formats-does-bitwarden-support-for-import)：选择导入文件的格式。
-
-4、选择**选择文件**然后添加一个文件用于导入，或将文件内容**复制/粘贴**到输入框中。
-
-{% hint style="warning" %}
-导入时不会检查重复。如果您多次导入同一文件或导入密码库中已有的项目，则会创建重复的项目。
+{% hint style="info" %}
+如果您的数据文件包含您之前密码管理器中的文件夹，并且您从下拉菜单中选择了一个目标文件夹，则导入的文件夹将被嵌套在您选择的文件夹内。
 {% endhint %}
 
-5、选择**导入**按钮以触发导入。如果您要导入受密码保护的 .`json` 文件，请在出现的**确认密码库导入**窗口中输入密码。
+* 要将数据保存到某个共享密码库中，请选择共享密码库的名称。（_可选_）选择一个[共享文件夹](../../../admin-console/manage-shared-items/shared-folder/add-shared-folder.md)来整理导入的项目并与其他成员共享。（您只能选择您具有[**管理**](../../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md#permissions)权限的共享文件夹。）
 
-6、成功导入后，从您的计算机中将导入源文件删除。这将在您的计算机受到威胁时为您提供保护。
+3、从**文件格式**下拉菜单中，选择您的导出数据的[文件格式](../import-and-export-faqs.md#q-what-file-formats-does-bitwarden-support-for-import)。
+
+4、要输入您的数据，请执行以下操作之一：
+
+* 选择**选择文件**，然后从您的计算机中选择已导出的文件。
+* 将已导出的文件的内容复制并粘贴到文本框中。
+
+{% hint style="warning" %}
+导入过程不会检查重复。如果您多次导入同一文件或导入已经存在于密码库中的项目，则会创建重复的项目。
+{% endhint %}
+
+5、选择**导入**。如果您正在导入受密码保护的 `.json` 文件，请在出现的**确认密码库导入**窗口中输入密码。
+
+6、数据导入后，请从您的计算机中删除已导出的数据文件。这将在您的计算机受到威胁时为您提供保护。如果您是从其他密码管理器或浏览器导入到 Bitwarden，您可能还需要从该工具中删除数据。
 
 [文件附件](../../your-vault/vault-items/file-attachments.md)、回收站等附加项目需要手动上传到您的密码库。
 {% endtab %}
@@ -157,22 +164,20 @@ bw import <format> /Users/myaccount/Documents/mydata.csv
 
 如果您是使用 SSO 的 LastPass 团队管理员，则您需要先完成以下操作，然后您的团队才能使用**直接导入**选项：
 
-* 在 IdP 的 LastPass 应用程序中添加 `bitwarden://sso-callback-lp` 和 `bitwarden://import-callback-lp` 作为允许的回调 URL。
+* 在 IdP 的 LastPass 应用程序中，添加 `bitwarden://sso-callback-lp` 和 `bitwarden://import-callback-lp` 作为允许的回调 URL（在某些 IdP 中，称为「Reply URL」或「Redirect URL」）。
 
-如果您的用户使用 Password Manager 浏览器扩展：
+如果您的用户使用 Password Manager 浏览器扩展，请添加：
 
-* 在您的 IdP 的 LastPass 应用程序中添加 `[protocol]://[identifier]/sso-connector.html?lastpass=1` 或 `https://your.server.com/sso-connector.html?lp=1` 作为允许的回调 URL。
-* 在您的 IdP 的 LastPass 应用程序中添加 `chrome-extension://nngceckbapebfimnlniiiahkandclblb`，`ms-browser-extension://jbkfoedolllekgbhcbcoahefnbanhhlh` 和/或 `moz-extension://23462205-0e62-4cc8-80c4-910cf54b82c2` 作为允许的回调 URL。
+* 在您的 IdP 的 LastPass 应用程序中，添加 `https://vault.bitwarden.com/sso-connector.html?lp=1`、`https://vault.bitwarden.eu/sso-connector.html?lp=1` 或 `https://your.server.com/sso-connector.html?lp=1` 作为允许的回调 URL（在某些 IdP 中，称为「Reply URL」或「Redirect URL」）。
+* 在您的 IdP 的 LastPass 应用程序中，添加 `chrome-extension://nngceckbapebfimnlniiiahkandclblb` 和/或 `chrome-extension://jbkfoedolllekgbhcbcoahefnbanhhlh` 作为允许的回调 URL（在某些 IdP 中，称为「Reply URL」或「Redirect URL」）。如果您的 LastPass 组织使用 SSO，则 Firefox 扩展目前不支持直接导入。
 
 ## 导入错误故障排除 <a href="#troubleshoot-import-errors" id="troubleshoot-import-errors"></a>
 
 如果出现「导入错误」消息，则不会有任何数据添加到您的密码库中。[修复导入文件问题](../import-data.md#troubleshoot-import-errors)然后重试。
 
-### 组织最多只能拥有俩个集合 <a href="#organization-can-only-have-a-maximum-of-two-collections" id="organization-can-only-have-a-maximum-of-two-collections"></a>
+### 共享密码库最多只能拥有俩个共享文件夹 <a href="#shared-vault-can-only-have-a-maximum-of-two-shared-folders" id="shared-vault-can-only-have-a-maximum-of-two-shared-folders"></a>
 
-免费 Bitwarden 组织最多可以拥有两个集合来组织项目。导入数据时，Bitwarden 会将 LastPass  `grouping` 值视为集合。如果您的 LastPass 导出包含 3 个或更多 `grouping` 值，并且您是免费 Bitwarden 组织的一部分，您将收到 「This organization can only have a maximum of two collections（该组织最多只能拥有两个集合）」的导入错误。
-
-当 Lastpass 导出包含 3 个或更多 `grouping` 值时，就会发生该错误。`grouping` 字段中的值被 Bitwarden 解释为[集合](../../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)，但[免费组织](../../../plans-and-pricing/password-manager/about-bitwarden-plans.md)限制为仅两个集合。例如，下面的 `.csv` 将导致该错误：
+免费的 2 人共享密码库最多可以拥有两个[共享文件夹](../../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)来整理项目。导入数据时，Bitwarden 会将 LastPass  `grouping` 值视为共享文件夹。如果您的 LastPass 导出包含 3 个或更多 `grouping` 值，并且您使用的是免费的 2 人共享密码库，您将收到 「This shared vault can only have a maximum of two shared folders（该共享密码库最多只能拥有两个共享文件夹）」的导入错误。例如，下面的 `.csv` 将导致该错误：
 
 ```
 url,username,password,totp,extra,name,grouping,fav
@@ -184,7 +189,7 @@ https://www.paypal.com/login,username,password,,,Paypal,Finance,0
 https://www.bankofamerica.com/,username,password,,,Bankofamerica,Finance,0
 ```
 
-要解决这个问题，请删除每个项目的 `grouping` 列和 `grouping` 基准，包括后面的逗号，例如，编辑：
+要解决此问题，请删除每个项目的 `grouping` 列和 `grouping` 基准，包括后面的逗号，例如，编辑：
 
 ```
 https://github.com/login,username,password,,,Github,Productivity Tools,0
