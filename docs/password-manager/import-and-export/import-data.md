@@ -4,7 +4,7 @@
 对应的[官方文档地址](https://bitwarden.com/help/article/import-data/)
 {% endhint %}
 
-从不同的密码管理器、其他 Bitwarden 密码库或[加密导出](encrypted-exports.md)来导入登录和数据，以立即转移您的信息，省去手动输入。您可以从任何允许导出的密码管理解决方案导入数据。
+从不同的密码管理器、其他 Bitwarden 密码库或[加密导出](encrypted-exports.md)来导入登录和数据，以立即传输传输传输您的信息，省去手动输入。您可以从任何允许导出的密码管理解决方案导入数据。
 
 {% hint style="success" icon="lightbulb" %}
 本文介绍如何导入到您自己的密码库或您具有访问权限的[共享文件夹](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)。如果您是某个共享密码库的管理员，则可能更倾向于[导入到共享密码库](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md)。
@@ -25,7 +25,7 @@ Bitwarden 兼容来自其他密码管理器的[其他文件类型](import-and-ex
 
 ## 导入到您的密码库 <a href="#import-to-your-vault" id="import-to-your-vault"></a>
 
-数据可以从网页 App、浏览器扩展、桌面 App 或 CLI 导入到 Bitwarden。数据在发送到服务器存储之前会在本地进行[加密](../../security/encryption/encryption-protocols.md)。
+数据可以从网页 App、浏览器扩展、桌面 App 以及 CLI 导入到 Bitwarden。数据在发送到服务器存储之前会在本地进行[加密](../../security/encryption/encryption-protocols.md)。
 
 {% hint style="info" %}
 虽然某些项目类型无法导入，但您仍可将其添加到密码库中：

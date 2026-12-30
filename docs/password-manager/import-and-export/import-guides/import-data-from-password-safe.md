@@ -54,36 +54,34 @@
 {% tab title="网页 App" %}
 要将数据导入到您的 Bitwarden 密码库：
 
-1、选择**工具**。
+1、导航到**所有项目**视图，然后选择**导入**：
 
-2、选择**导入**：
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1NbyPb9dN545ZqKGRZYB3x/97c596088abbf87d2d281adba072b29e/2026-10-06_16-40-58.png?w=1302&#x26;fm=avif" alt=""><figcaption><p>导入项目</p></figcaption></figure></div>
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1NbyPb9dN545ZqKGRZYB3x/e6b8f3f31aa82bb05cef12c5a5c4c193/2025-12-17_11-25-08.png?w=1156&#x26;fm=avif" alt=""><figcaption><p>导入项目</p></figcaption></figure></div>
+2、从**密码库**下拉菜单中，选择数据的保存目的地：
 
-3、从**密码库**下拉菜单中，选择数据的保存目的地：
-
-* 要将数据保存到您的个人密码库中，请选择**我的密码库**。（可选）选择一个现有[**文件夹**](../../your-vault/vault-navigation/folders.md)来组织导入的项目。
+* 要将数据保存到您的个人密码库中，请选择**我的密码库**。（_可选_）选择一个现有[**文件夹**](../../your-vault/vault-navigation/folders.md)来整理导入的项目。
 
 {% hint style="info" %}
 如果您的数据文件包含您之前密码管理器中的文件夹，并且您从下拉菜单中选择了一个目标文件夹，则导入的文件夹将被嵌套在您选择的文件夹内。
 {% endhint %}
 
-* 要将数据保存到某个组织密码库中，请选择组织的名称。（可选）选择一个[集合](../../../admin-console/manage-shared-items/shared-folder/add-shared-folder.md)来组织导入的项目并与其他成员共享。（您只能选择您具有[**管理集合**](../../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md#permissions)权限的集合。）
+* 要将数据保存到某个共享密码库中，请选择共享密码库的名称。（_可选_）选择一个[共享文件夹](../../../admin-console/manage-shared-items/shared-folder/add-shared-folder.md)来整理导入的项目并与其他成员共享。（您只能选择您具有[**管理**](../../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md#permissions)权限的共享文件夹。）
 
-4、从**文件格式**下拉菜单中，选择您的导出数据的[文件格式](../import-and-export-faqs.md#q-what-file-formats-does-bitwarden-support-for-import)。
+3、从**文件格式**下拉菜单中，选择您的导出数据的[文件格式](../import-and-export-faqs.md#q-what-file-formats-does-bitwarden-support-for-import)。
 
-5、要输入您的数据，请执行以下操作之一：
+4、要输入您的数据，请执行以下操作之一：
 
 * 选择**选择文件**，然后从您的计算机中选择已导出的文件。
 * 将已导出的文件的内容复制并粘贴到文本框中。
 
-{% hint style="danger" %}
-导入过程不会检查重复。如果您多次导入同一文件或导入的项目已经存在于密码库中，则会创建重复的项目。
+{% hint style="warning" %}
+导入过程不会检查重复。如果您多次导入同一文件或导入已经存在于密码库中的项目，则会创建重复的项目。
 {% endhint %}
 
-6、选择**导入**。如果您正在导入受密码保护的 `.json` 文件，请在出现的**确认密码库导入**窗口中输入密码。
+5、选择**导入**。如果您正在导入受密码保护的 `.json` 文件，请在出现的**确认密码库导入**窗口中输入密码。
 
-7、数据导入后，请从您的计算机中删除已导出的数据文件。这将在您的计算机受到威胁时为您提供保护。如果您是从其他密码管理器或浏览器导入到 Bitwarden，您可能还需要从该工具中删除数据。
+6、数据导入后，请从您的计算机中删除已导出的数据文件。这将在您的计算机受到威胁时为您提供保护。如果您是从其他密码管理器或浏览器导入到 Bitwarden，您可能还需要从该工具中删除数据。
 {% endtab %}
 
 {% tab title="浏览器扩展" %}
@@ -97,20 +95,20 @@
 
 4、从**密码库**下拉菜单中，选择数据的保存目的地：
 
-* 要将数据保存到您的个人密码库中，请选择**我的密码库**。（可选）选择一个现有[**文件夹**](../../your-vault/vault-navigation/folders.md)来组织导入的项目。
+* 要将数据保存到您的个人密码库中，请选择**我的密码库**。（_可选_）选择一个现有[**文件夹**](../../your-vault/vault-navigation/folders.md)来整理导入的项目。
 
-{% hint style="success" icon="lightbulb" %}
+{% hint style="info" %}
 如果您的数据文件包含您之前密码管理器中的文件夹，并且您从下拉菜单中选择了一个目标文件夹，则导入的文件夹将被嵌套在您选择的文件夹内。
 {% endhint %}
 
-* 要将数据保存到某个组织密码库中，请选择组织的名称。（可选）选择一个[集合](../../../admin-console/manage-shared-items/shared-folder/add-shared-folder.md)来组织导入的项目并与其他成员共享。（您只能选择您具有[**可以管理**](../../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md#permissions)权限的集合。）
+* 要将数据保存到某个共享密码库中，请选择共享密码库的名称。（_可选_）选择一个[共享文件夹](../../../admin-console/manage-shared-items/shared-folder/add-shared-folder.md)来整理导入的项目并与其他成员共享。（您只能选择您具有[**管理**](../../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md#permissions)权限的共享文件夹。）
 
 5、从**文件格式**下拉菜单中，选择[导入文件的格式](../import-and-export-faqs.md#q-what-file-formats-does-bitwarden-support-for-import)。
 
 6、选择**选择文件**然后选取一个文件，或将文件内容复制并粘贴到文本框中。
 
 {% hint style="warning" %}
-导入过程不会检查重复。如果您多次导入同一文件或导入的项目已经存在于密码库中，则会创建重复的项目。
+导入过程不会检查重复。如果您多次导入同一文件或导入已经存在于密码库中的项目，则会创建重复的项目。
 {% endhint %}
 
 7、选择**导入数据**。如果您正在导入受密码保护的 `.json` 文件，请在出现的**确认密码库导入**窗口中输入密码。
@@ -123,7 +121,7 @@
 
 ### 移动设备最常用的方式 <a href="#most-common-method-for-mobile" id="most-common-method-for-mobile"></a>
 
-对于大多数设备，打开移动浏览器，登录 Bitwarden，然后按照[网页 App 的导入步骤](import-data-from-password-safe.md#wang-ye-app)操作。
+对于大多数设备，打开移动浏览器。登录 Bitwarden，然后按照[网页 App 的导入步骤](import-data-from-password-safe.md#wang-ye-app)操作。
 
 ### 使用凭据交换协议 (CXP) 直接导入 <a href="#direct-import-with-the-cxp" id="direct-import-with-the-cxp"></a>
 
@@ -140,12 +138,12 @@ Bitwarden 支持 [FIDO 凭据交换协议 (CXP)](https://fidoalliance.org/specif
 {% hint style="info" %}
 例如，在 **Apple 密码** App 中：
 
-1. 点击 <i class="fa-ellipsis">:ellipsis:</i>选项图标。
+1. 点击 <i class="fa-ellipsis">:ellipsis:</i>**选项**图标。
 2. 点击**导出数据到其他 App**。
 3. 在出现的列表中，勾选您想要转移的密码和通行密钥。完成后，点击**继续**。
 {% endhint %}
 
-3、在**导出密码**界面上，点击**继续**。
+3、在**导出密码**界面，点击**继续**。
 
 4、选择 **Bitwarden** 作为目标位置，然后点击**继续**。
 
@@ -183,24 +181,26 @@ Bitwarden 支持 [FIDO 凭据交换协议 (CXP)](https://fidoalliance.org/specif
 {% tab title="桌面端" %}
 要将数据导入到您的密码库：
 
-1、从导航菜单选择**导入**。
+1、导航至**所有项目**视图，然后选择**导入**：
+
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6SMAerKWKmPG68LgXdQfii/c009aefa7d56c6929f78fadce905785e/2026-10-06_16-50-59.png?w=1302&#x26;fm=avif" alt=""><figcaption><p>从桌面端导入</p></figcaption></figure></div>
 
 2、从**密码库**下拉菜单中，选择数据的保存目的地：
 
-* 要将数据保存到您的个人密码库中，请选择**我的密码库**。（可选）选择一个现有[**文件夹**](../../your-vault/vault-navigation/folders.md)来组织导入的项目。
+* 要将数据保存到您的个人密码库中，请选择**我的密码库**。（_可选_）选择一个现有[**文件夹**](../../your-vault/vault-navigation/folders.md)来整理导入的项目。
 
-{% hint style="success" icon="lightbulb" %}
+{% hint style="info" %}
 如果您的数据文件包含您之前密码管理器中的文件夹，并且您从下拉菜单中选择了一个目标文件夹，则导入的文件夹将被嵌套在您选择的文件夹内。
 {% endhint %}
 
-* 要将数据保存到某个组织密码库中，请选择组织的名称。（可选）选择一个[集合](../../../admin-console/manage-shared-items/shared-folder/add-shared-folder.md)来组织导入的项目并与其他成员共享。（您只能选择您具有[**可以管理**](../../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md#permissions)权限的集合。）
+* 要将数据保存到某个共享密码库中，请选择共享密码库的名称。（_可选_）选择一个[共享文件夹](../../../admin-console/manage-shared-items/shared-folder/add-shared-folder.md)来整理导入的项目并与其他成员共享。（您只能选择您具有[**管理**](../../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md#permissions)权限的共享文件夹。）
 
 3、从**文件格式**下拉菜单中，选择[导入文件的格式](../import-and-export-faqs.md#q-what-file-formats-does-bitwarden-support-for-import)。
 
 4、选择**选择文件**然后选取一个文件，或将文件内容复制并粘贴到文本框中。
 
 {% hint style="warning" %}
-导入过程不会检查重复。如果您多次导入同一文件或导入的项目已经存在于密码库中，则会创建重复的项目。
+导入过程不会检查重复。如果您多次导入同一文件或导入已经存在于密码库中的项目，则会创建重复的项目。
 {% endhint %}
 
 5、选择**导入数据**。如果您正在导入受密码保护的 `.json` 文件，请在出现的**确认密码库导入**窗口中输入密码。
@@ -215,7 +215,7 @@ Bitwarden 支持 [FIDO 凭据交换协议 (CXP)](https://fidoalliance.org/specif
 bw import <format> <path>
 ```
 
-`bw import` 命令需要格式（使用 `bw import --formats` 获取格式列表）和路径，例如：
+`bw import` 需要指定格式（使用 `bw import --formats` 获取格式列表）和路径，例如：
 
 ```shell
 bw import <format> /Users/myaccount/Documents/mydata.csv
