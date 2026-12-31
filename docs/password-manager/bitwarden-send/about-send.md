@@ -4,25 +4,25 @@
 对应的[官方文档地址](https://bitwarden.com/help/article/about-send/)
 {% endhint %}
 
-Bitwarden Send 是一种加密的文件和文本共享工具，可通过安全、临时的链接将敏感的文本或文件直接传输给任何人。Send 可用于传输多达 1000 个加密字符的文本或多达 500 MB（移动设备上为 100 MB）的文件，并可以通过文本、电子邮件或任何您喜欢的通信渠道[与任何人分享](receive-a-send.md)。
+Bitwarden Send 是一种工具，可通过安全临时的链接直接向任何人传输敏感文本或文件。Send 可用于传输多达 1000 个加密字符的文本或多达 500 MB（移动设备上为 100 MB）的文件，并可以通过文本、电子邮件或任何您喜欢的通信渠道[与任何人分享](receive-a-send.md)。
 
 {% hint style="info" %}
-如果您所在的组织已在[管理 Send 策略](../../admin-console/oversight-visibility/enterprise-policies.md#manage-send)下关闭了 Send 功能，您对 Send 的访问将受到限制：
+如果您是在[管理 Send 和共享](../../admin-console/oversight-visibility/enterprise-policies.md#manage-send-and-share)策略下关闭了 Send 功能的共享密码库成员，您对 Send 的访问将受到限制：
 
 * 您无法创建新的 Send，也无法编辑现有的 Send。
 * 您可以在所有 Bitwarden 客户端（网页 App 除外）的 **Send** 页面查看和删除 Send。
 * 您无法通过 Bitwarden 网页 App 访问 Send 页面。
 
-使用管理 Send 策略，组织所有者和管理员还可以控制创建新 Send 时哪些字段不可用。
+使用管理 Send 和共享策略，企业所有者和管理员还可以控制创建新 Send 时哪些字段不可用。
 {% endhint %}
 
 ## 访问 Send <a href="#accessing-send" id="accessing-send"></a>
 
 可以从任何 Bitwarden App 的 **Send** 视图创建、编辑、管理和删除 Send。从主导航访问 Send 视图：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7umXxS0YG58NdB3vb4kwKo/c2a5f8ae8fa0bae6becb2e20e7f59390/2026-02-24_12-52-46.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>网页 App 中的 Send</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7umXxS0YG58NdB3vb4kwKo/16710da0691c801d642ec0bcd325236e/Send_in_the_web_app.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>网页 App 中的 Send</p></figcaption></figure></div>
 
-每个 Send 都有一个[配置的生命周期](send-lifespan.md)，以允许您跟踪 Send。每当发生一个生命周期事件（例如，到期）时，您创建的 Send 将显示状态图标：
+每个 Send 都有一个[配置的生命周期](send-lifespan.md)，以允许您跟踪 Send。每当发生一个生命周期事件时，您创建的 Send 将显示状态图标：
 
 <table><thead><tr><th width="100">图标</th><th>含义</th></tr></thead><tbody><tr><td><i class="fa-lock-keyhole">:lock-keyhole:</i></td><td>此 Send <a href="send-privacy.md#send-passwords">受密码保护</a>。</td></tr><tr><td><i class="fa-circle-exclamation">:circle-exclamation:</i></td><td>此 Send 已<a href="send-lifespan.md#manually-disable-or-delete">被手动禁用</a>。</td></tr><tr><td><i class="fa-clock">:clock:</i></td><td>此 Send 已达到指定的<a href="send-lifespan.md#expiration-date">有效期</a>。</td></tr><tr><td><i class="fa-circle-exclamation">:circle-exclamation:</i></td><td>此 Send 已达到指定的<a href="send-lifespan.md#maximum-access-count">最大访问次数</a>。</td></tr><tr><td><i class="fa-trash-can">:trash-can:</i></td><td>此 Send 已达到指定的<a href="send-lifespan.md#deletion-date">删除日期</a>，<strong>正等待删除</strong>。</td></tr></tbody></table>
 
@@ -30,7 +30,7 @@ Bitwarden Send 是一种加密的文件和文本共享工具，可通过安全�
 
 使用 Bitwarden Send 是一个三步过程：
 
-1、[创建 Send](create-a-send.md) 并选择所需的[生命周期选项](send-lifespan.md)和[隐私选项](send-privacy.md)以满足您的分享需求。
+1、[创建 Send](create-a-send.md) 并配置其[生命周期选项](send-lifespan.md)和[隐私选项](send-privacy.md)以满足您的共享需求。
 
 2、通过您喜欢的任何通信渠道分享 Send 链接。
 
