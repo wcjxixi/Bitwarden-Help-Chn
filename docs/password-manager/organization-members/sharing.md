@@ -1,4 +1,4 @@
-# =共享项目
+# 共享项目
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/sharing/)
@@ -14,7 +14,7 @@ Bitwarden 提供了两种共享密码库项目的方式：将其添加到共享�
 要使用共享文件夹共享项目，您需要成为[共享密码库](../../admin-console/organizations-overview.md)的成员。共享项目可能涉及两项更改：
 
 * 将项目添加到某个[共享密码库](../../admin-console/organizations-overview.md)。这将把项目的所有权转移给与您共享项目的密码库中。
-* 将项目添加到一个或多个[共享文件夹](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)。共享文件夹的**访问权限**设置决定了谁可以查看该项目。如果共享文件夹具有[特权控制访问规则 ](../../privileged-controls/access-rules.md)，则成员必须先[请求访问权限](../../privileged-controls/request-privileged-access.md)才能使用其凭据。
+* 将项目添加到一个或多个[共享文件夹](../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)。共享文件夹的**访问权限**设置决定了谁可以查看该项目。如果共享文件夹具有 [Privileged Controls 访问规则](../../privileged-controls/access-rules.md)，则成员必须先[请求访问权限](../../privileged-controls/request-privileged-access.md)才能使用其凭据。
 
 ### 共享新项目 <a href="#share-new-items" id="share-new-items"></a>
 
@@ -27,7 +27,7 @@ Bitwarden 提供了两种共享密码库项目的方式：将其添加到共享�
 1、在任何 Bitwarden App 的**所有项目**视图中，选择 <i class="fa-plus">:plus:</i>**添加**按钮，然后选择所需的项目类型。
 
 {% hint style="success" icon="lightbulb" %}
-组织[所有者、管理员和某些自定义用户](../../admin-console/manage-members/member-roles.md)也可以直接从 **Admin Console** 执行此步骤，以跳过此过程中的一些步骤。
+组织[所有者、管理员和某些自定义用户](../../admin-console/manage-members/member-roles.md)也可以直接从 **Admin Console** 执行此步骤，以跳过此过程中的某些步骤。
 {% endhint %}
 
 2、使用**密码库**下拉菜单，选择希望此项目归属的共享密码库。
@@ -44,52 +44,52 @@ Bitwarden 提供了两种共享密码库项目的方式：将其添加到共享�
 {% endtab %}
 
 {% tab title="导入项目" %}
-向 Password Manager 导入项目时，可以直接导入到共享上下文。如果要导入的项目不止几个，建议参考[导入到组织](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md)一文。
+向 Password Manager 导入项目时，可以直接导入到共享上下文。如果要导入的项目不止几个，建议参考[导入到共享密码库](../../admin-console/manage-shared-items/import-organization-items/import-to-shared-vault.md)一文。
 
-1、导航至**工具** → **导入数据**。
+1、在**所有项目**视图中，选择**导入**。
 
 {% hint style="success" %}
-组织[所有者、管理员和某些自定义用户](../../admin-console/manage-members/member-roles.md)也可以直接从 **Admin Console** 执行此步骤，以跳过此过程中的一些步骤。
+组织[所有者、管理员和某些自定义用户](../../admin-console/manage-members/member-roles.md)也可以直接从 **Admin Console** 执行此步骤，以跳过此过程中的某些步骤。
 {% endhint %}
 
-2、使用**密码库**下拉菜单选择希望此项目归属的组织。
+2、使用**密码库**下拉菜单，选择您希望这些项目归属的共享密码库。
 
-3、使用**集合**下拉菜单选择要共享此项目的集合。在这些集合上设置的**访问权限**设置将决定谁可以访问该项目。
+3、使用**共享文件夹**下拉菜单，选择要将项目添加到的共享文件夹。在这些共享文件夹上设置的**访问权限**设置将决定谁可以访问该项目。
 
-4、选择**文件格式**然后选择**导入文件**。
+4、选择**文件格式**，然后选择**导入文件**。
 
-5、选择**导入数据**以完成共享。
+5、选择**导入**以完成共享。
 
 {% hint style="info" %}
-**提醒**：共享某个项目涉及将其所有权交给组织。管理团队应妥善管理[集合的权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)，因为拥有正确权限级别的成员有能力更改或删除已共享的项目。您可以通过项目名称旁边的徽标来判断该项目是否为共享项目：
+**提醒**：共享某个项目涉及将其所有权转让给共享密码库。管理团队应妥善管理[共享文件夹的权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)，因为拥有正确权限级别的成员有能力更改或删除已共享的项目。您可以通过项目名称旁边的徽标来判断该项目是否为共享项目：
 
-<img src="https://bitwarden.com/assets/6tnBV4hUxUNtWvGNAp8eua/215f54e0a26f5a1b2d41e18119fdcd71/2024-12-02_15-31-38.png?w=604&#x26;fm=avif&#x26;q=80" alt="" data-size="original">
+<img src="https://bitwarden.com/assets/2RfEdomFa7fgOexbpHapvf/cee1a8674e8defab8444b45ebfed2513/Shared_item_badge.png?w=1332&#x26;fm=avif" alt="" data-size="original">
 {% endhint %}
 {% endtab %}
 {% endtabs %}
 
 ### 共享现有项目 <a href="#share-existing-items" id="share-existing-items"></a>
 
-您可能会发现，您当前拥有的项目需要与您共享密码库中的其他成员共享。您可以在任何 Bitwarden App 中，与拥有合适[权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的任何共享文件夹共享项目：
+您可能会发现，您当前拥有的项目需要与您共享密码库中的其他成员共享。您可以在任何 Bitwarden App 中，将项目添加到您拥有合适[权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的任何共享文件夹中：
 
 {% tabs %}
 {% tab title="网页 App" %}
-使用网页 App 是共享现有项目的最通用方式，可用于共享组织的全新项目，或简单地将更多集合添加到共享列表中：
+要从网页 App 共享现有项目：
 
-1、在**密码库**视图中，使用复选框选择要共享的项目。
+1、在**所有项目**视图中，使用复选框选择要共享的项目。
 
 {% hint style="success" icon="lightbulb" %}
-组织[所有者、管理员和某些自定义用户](../../admin-console/manage-members/member-roles.md)也可以直接从 **Admin Console** 执行此步骤，以跳过此过程中的一些步骤。
+组织[所有者、管理员和某些自定义用户](../../admin-console/manage-members/member-roles.md)也可以直接从 **Admin Console** 执行此步骤，以跳过此过程中的某些步骤。
 {% endhint %}
 
-2、使用操作栏，选择**分配到集合**：
+2、使用操作栏，选择**添加到共享文件夹**：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/stm9byteqzZn9dvqonHrc/000099fa7e49dffd712f1c94b966fa09/assign_to_collections.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>分配到集合</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/dc20796df6350c58c981e7da60bf0268/Assign_to_Shared_folder.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>批量分配到共享文件夹</p></figcaption></figure></div>
 
-3、在**分配到集合**弹出窗口中：
+3、在**添加到共享文件夹**弹出窗口中：
 
-* 使用**移动到组织**下拉菜单选择希望此项目归属的组织。
-* 使用**选择要分配的集合**下拉菜单选择要共享此项目的集合。在这些集合上设置的**访问权限**设置将决定谁可以访问该项目。
+* 使用**密码库**下拉菜单，选择希望此项目归属的共享密码库。
+* 使用**共享文件夹**下拉菜单，选择要共享此项目的共享文件夹。在这些共享文件夹上设置的**访问权限**设置将决定谁可以访问该项目。
 
 4、点击**分配**以完成共享。
 
@@ -97,26 +97,23 @@ Bitwarden 提供了两种共享密码库项目的方式：将其添加到共享�
 
 前面介绍的方法是最通用、最简单的方式，不过还有其他一些共享您拥有访问权限的项目的方式：
 
-* **从 Admin Console 共享**：如前所述，组织所有者、管理员和某些自定义用户可以直接从 Admin Console 进行共享，从而简化共享过程：
+* **从 Admin Console 共享**：如前所述，组织[所有者、管理员和某些自定义用户](../../admin-console/manage-members/member-roles.md)可以直接从 Admin Console 进行共享，从而简化共享流程。
+* **直接编辑项目**：如果您需要在共享某个项目之前对其进行更改，请打开该项目，然后在**编辑**视图中使用**密码库**和**共享文件夹**下拉菜单，选择要与之共享的对象，同时进行必要的更改：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/e403afa9610a8fc26176d9f4223d8392/Assign_to_collections_in_bulk_edited.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>批量分配到集合</p></figcaption></figure></div>
-
-* **直接编辑项目**：如果您需要在共享某个项目之前对其进行更改，请打开该项目，然后在**编辑**视图中使用**所有者**和**集合**下拉菜单选择要与之共享的对象，同时进行必要的更改：
-
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/34zUaUOVRSXEv90fQiq5mD/e1e41fb5b40e3efcd974c770b101ad55/2025-01-28_10-40-03.png?w=1027&#x26;fm=avif" alt=""><figcaption><p>更改项目所有权</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/34zUaUOVRSXEv90fQiq5mD/2fa3e73132906b02de32c3ea14d0de06/Change_item_ownership.png?w=727&#x26;fm=avif" alt=""><figcaption><p>更改项目所有权</p></figcaption></figure></div>
 {% endtab %}
 
 {% tab title="浏览器扩展" %}
 要从浏览器扩展共享现有项目：
 
-1、在**密码库**视图中，使用 **≡**&#x9009;项菜单选择要共享的项目，然后选择**分配到集合**：
+1、在**所有项目**视图中，使用要共享的项目的 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> 选项菜单，然后选择**添加到共享文件夹**：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7t3FoxPnpWGQAEzH1ERVDi/6c5622df8525848c0b4eb9bba330b70f/2024-12-02_15-32-47.png?w=1016&#x26;fm=avif" alt=""><figcaption><p>分配到集合</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7t3FoxPnpWGQAEzH1ERVDi/2da511078fe639476ea39a3a25bac490/Browser_extension_assign_to_collections.png?w=479&#x26;fm=avif" alt=""><figcaption><p>分配到共享文件夹</p></figcaption></figure></div>
 
-2、在**分配到集合**弹出窗口中：
+2、在**添加到共享文件夹**弹出窗口中：
 
-* 使用**移动到组织**下拉菜单选择希望此项目归属的组织。
-* 使用**选择要分配的集合**下拉菜单选择要共享此项目的集合。在这些集合上设置的**访问权限**设置将决定谁可以访问该项目。
+* 使用**密码库**下拉菜单，选择希望此项目归属的共享密码库。
+* 使用**共享文件夹**下拉菜单，选择要共享此项目的共享文件夹。在这些共享文件夹上设置的**访问权限**设置将决定谁可以访问该项目。
 
 3、点击**分配**以完成共享。
 
@@ -124,9 +121,9 @@ Bitwarden 提供了两种共享密码库项目的方式：将其添加到共享�
 
 还有其他一些共享项目的方式：
 
-* **直接编辑项目**：如果您需要在共享某个项目之前对其进行更改，请打开该项目，然后在**编辑**视图中使用**所有者**和**集合**下拉菜单选择要与之共享的对象，同时进行必要的更改：
+* **直接编辑项目**：如果您需要在共享某个项目之前对其进行更改，请打开该项目，然后在**编辑**视图中使用**密码库**和**共享文件夹**下拉菜单，选择要与之共享的对象，同时进行必要的更改：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/X73xPwnn5yKQtHhAC8U0H/480609793077866d21105593767d7448/2025-07-29_09-33-57.png?w=882&#x26;fm=avif" alt=""><figcaption><p>编辑共享</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/X73xPwnn5yKQtHhAC8U0H/e620e9042595bbdb1c12bd09a601b305/Share_while_editing_browser.png?w=481&#x26;fm=avif" alt=""><figcaption><p>编辑共享</p></figcaption></figure></div>
 {% endtab %}
 
 {% tab title="移动端" %}
@@ -136,27 +133,27 @@ Bitwarden 提供了两种共享密码库项目的方式：将其添加到共享�
 2. 点击 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> 选项菜单，然后选择**移动到组织**选项。
 3. 在**移动到组织**面板上：
    * 使用**组织**下拉菜单选择希望此项目归属的组织。
-   * 使用**集合**选择器选择要与之共享此项目的集合。在这些集合上设置的**访问权限**设置将决定谁可以访问该项目。
-4. 点击移动以完成共享。
+   * 使用**共享文件夹**选择器选择要与之共享此项目的共享文件夹。在这些共享文件夹上设置的**访问权限**设置将决定谁可以访问该项目。
+4. 点击**移动**以完成共享。
 
 ### 更多共享方式 <a href="#more-methods-for-sharing" id="more-methods-for-sharing"></a>
 
 还有其他一些共享项目的方式：
 
-* **直接编辑项目**：如果您需要在共享某个项目之前对其进行更改，请打开该项目，然后在**编辑**视图中使用**所有者**和**集合**下拉菜单选择要与之共享的对象，同时进行必要的更改。
+* **直接编辑项目**：如果您需要在共享某个项目之前对其进行更改，请打开该项目，然后在**编辑**视图中使用**所有者**和**共享文件夹**下拉菜单，选择要与之共享的对象，同时进行必要的更改
 {% endtab %}
 
 {% tab title="桌面端" %}
 要从桌面 App共享现有项目：
 
-1、在**密码库**视图中，右键单击要共享的项目，然后从操作栏中选择**分配到集合**：
+1、在**所有项目**视图中，选择要共享的项目，然后在操作栏上选择**添加到共享文件夹**：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/2RRhv9udtSa49Uxzv6rRAQ/e5b579af047113cf7ea1eb60bbbb533e/2026-07-15_11-18-04.png?w=1308&#x26;fm=avif" alt=""><figcaption><p>分配到集合</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1xswcoVXzvNiKuWhkRSSkS/51032a88e821dddb13b586211d285af2/Assign_to_collection_on_desktop.png?w=1200&#x26;fm=avif" alt=""><figcaption><p>分配到共享文件夹</p></figcaption></figure></div>
 
-2、在**分配到集合**弹出窗口中：
+2、在**添加到共享文件夹**弹出窗口中：
 
-* 使用**移动到组织**下拉菜单选择希望此项目归属的组织。
-* 使用**选择要分配的集合**下拉菜单选择要共享此项目的集合。在这些集合上设置的**访问权限**设置将决定谁可以访问该项目。
+* 使用**密码库**下拉菜单，选择希望此项目归属的共享密码库。
+* 使用**共享文件夹**下拉菜单，选择要共享此项目的共享文件夹。在这些共享文件夹上设置的**访问权限**设置将决定谁可以访问该项目。
 
 3、点击**分配**以完成共享。
 
@@ -164,9 +161,9 @@ Bitwarden 提供了两种共享密码库项目的方式：将其添加到共享�
 
 还有其他一些共享项目的方式：
 
-* **直接编辑项目**：如果您需要在共享某个项目之前对其进行更改，请打开该项目，然后在**编辑**视图中使用**所有者**和**集合**下拉菜单选择要与之共享的对象，同时进行必要的更改：
+* **直接编辑项目**：如果您需要在共享某个项目之前对其进行更改，请打开该项目，然后在**编辑**视图中使用**密码库**和**共享文件夹**下拉菜单，选择要与之共享的对象，同时进行必要的更改：
 
-<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/4U6pHkqLgt3miuwFLJ9tkH/caeb931f14a8a6b10ba7e299a705e083/2026-04-23_11-41-17.png?w=800&#x26;fm=avif" alt=""><figcaption><p>编辑共享</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://bitwarden.com/assets/4U6pHkqLgt3miuwFLJ9tkH/1328a9f6198689629074c40b9ce38593/Share_while_editing_on_desktop.png?w=587&#x26;fm=avif" alt=""><figcaption><p>编辑共享</p></figcaption></figure></div>
 {% endtab %}
 
 {% tab title="CLI" %}
@@ -188,39 +185,39 @@ bw move <itemid> <organizationid> [encodedJson]
 ### 项目共享后 <a href="#after-items-are-shared" id="after-items-are-shared"></a>
 
 {% hint style="info" %}
-**提醒**：共享某个项目涉及将其所有权交给组织。管理团队应妥善管理[集合的权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)，因为拥有正确权限级别的成员有能力更改或删除已共享的项目。您可以通过项目名称旁边的徽标来判断该项目是否为共享项目：
+**提醒**：共享某个项目涉及将其所有权转让给共享密码库。管理团队应妥善管理[共享文件夹的权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)，因为拥有正确权限级别的成员有能力更改或删除已共享的项目。您可以通过项目名称旁边的徽标来判断该项目是否为共享项目：
 
-<img src="https://bitwarden.com/assets/6tnBV4hUxUNtWvGNAp8eua/215f54e0a26f5a1b2d41e18119fdcd71/2024-12-02_15-31-38.png?w=604&#x26;fm=avif" alt="" data-size="original">
+<img src="https://bitwarden.com/assets/2RfEdomFa7fgOexbpHapvf/cee1a8674e8defab8444b45ebfed2513/Shared_item_badge.png?w=1332&#x26;fm=avif" alt="" data-size="original">
 {% endhint %}
 
 ### 收回共享项目的所有权 <a href="#reclaimed-shared-item-ownership" id="reclaimed-shared-item-ownership"></a>
 
-拥有项目所存储的集合的[管理集合权限](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)的用户可以选择停止与组织共享项目：
+要停止共享某个项目，您需要拥有该项目所在共享文件夹的[管理](../../admin-console/manage-shared-items/shared-folder/shared-folder-permissions.md)权限，然后：
 
-1. 使用项目的 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> 选项菜单然后选择**克隆**，以克隆该项目。
-2. 在**添加项目**面板上，使用**所有者**下拉菜单选择您的账户电子邮箱。这将确保项目被克隆到非共享上下文中。
+1. 使用项目的 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> 选项菜单，然后选择**克隆**，以克隆该项目。
+2. 在**添加项目**面板上，使用**密码库**下拉菜单选择**我的密码库**。这将确保项目被克隆到非共享上下文中。
 3. **保存**克隆的项目。
-4. 使用项目的 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> 选项菜单然后选择**删除**，以删除原始项目。
+4. 使用项目的 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> 选项菜单，然后选择**删除**，以删除原始项目。
 
-请注意，在某些情况下，将项目移动到具有更高访问控制限制的集合中，或移动到只有您才能访问的集合中，可能比直接从组织中移除项目更有效。
+如果项目位于具有 [Privileged Controls 访问规则](../../privileged-controls/access-rules.md)的共享文件夹中，则在克隆或删除该项目之前，您需要先请求并发起访问。没有活动的访问会话，您无法克隆或删除特权项目。
 
 ## 通过链接共享 <a href="#share-via-link" id="share-via-link"></a>
 
 使用**通过链接共享**，以授予他人对密码库项目副本的临时访问权限，而原始项目仍保留在您的密码库中。通过链接共享会创建一个包含项目内容的 [Send](../bitwarden-send/about-send.md)，您可以通过任何渠道分享该 Send。通过链接共享适用于[高级版用户](../../plans-and-pricing/password-manager/about-bitwarden-plans.md)或付费版组织（家庭版、团队版或企业版）的成员。此外，组织管理员可以使用[管理 Send 和共享策略](../../admin-console/oversight-visibility/enterprise-policies.md#manage-send-and-share)来配置此功能的访问权限。
 
 {% hint style="info" %}
-**通过链接共享**不适用于 SSH 密钥项目、归档中的项目和回收站中的项目。要共享已归档或已删除的某个项目，请先将其取消归档或从回收站中恢复。要共享一个或多个集合中的某个项目，您需要至少其中一个集合的编辑权限。
+**通过链接共享**不适用于 SSH 密钥、[特权项目](../../privileged-controls/access-rules.md)、归档中的项目和回收站中的项目。要共享已归档或已删除的某个项目，请先将其取消归档或从回收站中恢复。附件和通行密钥将不会包含在共享项目中。要共享一个或多个共享文件夹中的某个项目，您至少需要对其中一个共享文件夹拥有编辑权限。
 {% endhint %}
 
-要与一个或多个不需要持续访问组织集合的人员共享密码库中的项目：
+要与一个或多个不需要持续访问共享文件夹的人员共享密码库中的项目：
 
-1、选择要共享的项目的 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> 菜单，然后选择**通过链接共享**：
+1、选择要共享的项目的 <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i> **选项**菜单，然后选择**通过链接共享**：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7LURUsVmunZxNFPjWwXAJn/fc31a656e4ec94b6fa6f7aa37648b1fa/web_share_link.png?w=800&#x26;fm=avif" alt=""><figcaption><p>通过链接共享</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7LURUsVmunZxNFPjWwXAJn/046870955df6a4eb6bd33bd7dd647fda/Share_with_link.png?w=481&#x26;fm=avif" alt=""><figcaption><p>通过链接共享</p></figcaption></figure></div>
 
-2、输入接收者的电子邮箱地址。如果发送给多个接收者，使用逗号分隔电子邮箱地址：
+2、输入接收者的电子邮箱地址。如果发送给多个接收者，请使用逗号分隔电子邮箱地址：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3vTrnas77a2ZHgWOBu65Xc/ecf1b5c7761351eb9adf207805c00f43/share_link_menu_web_app.png?w=800&#x26;fm=avif" alt=""><figcaption><p>通过链接共享菜单</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/3vTrnas77a2ZHgWOBu65Xc/cdb80bea159f7075045fa37c44f58481/Share_with_link_menu.png?w=477&#x26;fm=avif" alt=""><figcaption><p>通过链接共享菜单</p></figcaption></figure></div>
 
 3、配置共享规则：
 
@@ -238,8 +235,10 @@ bw move <itemid> <organizationid> [encodedJson]
 
 创建链接后，您可以对其进行编辑，以更改其设置或添加选项：
 
-1. 导航至 **Send** 页面，然后选择共享的密码库项目。
-2. 选择**编辑**。
+1. 导航至 **Send** 页面，然后选择已共享的密码库项目。
+2. 选择**编辑**：
+
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/600zyY8mC5Y6lqFJzIadlR/b832c5f1a7a0695539ee078178520de3/edit_share_item.png?w=1100&#x26;fm=avif" alt=""><figcaption><p>编辑共享项目</p></figcaption></figure></div>
 
 编辑密码库项目共享时，您可以配置共享链接的其他设置：
 
@@ -248,7 +247,7 @@ bw move <itemid> <organizationid> [encodedJson]
 * **私密备注**：将任何其他私密备注添加到此 Send。
 
 {% hint style="info" %}
-**通过链接分享**发送的项目副本与创建链接时相同。之后对原始项目的任何编辑都不会更新接收者的副本。
+**通过链接分享**发送的项目副本与创建链接时内容是一致的。之后对原始项目的任何编辑都不会更新接收者收到的副本。
 {% endhint %}
 
 ### 从共享链接接收项目 <a href="#receive-an-item-from-a-shared-link" id="receive-an-item-from-a-shared-link"></a>
