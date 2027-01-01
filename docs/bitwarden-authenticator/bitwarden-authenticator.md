@@ -1,4 +1,4 @@
-# Bitwarden Authenticator
+# =Bitwarden Authenticator
 
 {% hint style="success" %}
 对应的[官方文档地址](https://bitwarden.com/help/bitwarden-authenticator/)
@@ -35,7 +35,7 @@ Bitwarden Authenticator 可在 iOS 和 Android 设备上使用。要开始使用
 {% tab title="扫描二维码" %}
 &#x20;在 Bitwarden Authenticator App 中：
 
-1. 点击 <i class="fa-plus">:plus:</i> 添加图标。
+1. 点击  <i class="fa-plus">:plus:</i>**添加**图标。
 2. 将相机对准二维码。扫描将自动进行。
 3. 选择**保存在这里**（仅在 Authenticator 中）或是**保存到 Bitwarden**（保存为 Password Manager 中的登录项目）。
 {% endtab %}
@@ -57,7 +57,7 @@ Bitwarden Authenticator 可在 iOS 和 Android 设备上使用。要开始使用
 
 ## 编辑代码 <a href="#edit-codes" id="edit-codes"></a>
 
-要编辑从密码库同步的代码，请[更新 Password Manager 中的登录项目](../password-manager/your-vault/vault-items/vault-items.md#manage-items)。对于仅存储在 Authenticator 中的本地代码，长按该代码然后选择**编辑**以访问以下选项：
+要编辑从密码库同步的代码，请在 Password Manager 中[更新登录项目](../password-manager/your-vault/vault-items/vault-items.md#manage-items)。对于仅存储在 Authenticator 中的本地代码，长按该代码然后选择**编辑**以访问以下选项：
 
 * 编辑**名称**或**密钥**。
 * 添加**用户名**。当您在同一网站拥有多个账户并且每个账户需要单独的验证码时，请使用此字段。
