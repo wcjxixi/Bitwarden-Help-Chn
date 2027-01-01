@@ -1,7 +1,7 @@
-# DuckDuckGo macOS 浏览器集成
+# \*DuckDuckGo macOS 浏览器集成
 
 {% hint style="success" %}
-对应的[官方文档地址](https://bitwarden.com/help/duckduckgo-macos-browser-integration/)
+~~对应的~~[~~官方文档地址~~](https://bitwarden.com/help/duckduckgo-macos-browser-integration/)
 {% endhint %}
 
 {% hint style="success" icon="lightbulb" %}

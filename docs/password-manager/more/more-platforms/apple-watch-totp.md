@@ -14,15 +14,15 @@ TOTP 验证码的生成要求 Bitwarden 高级版或付费组织（家庭版、�
 
 ## 设置 <a href="#setup" id="setup"></a>
 
-1、确保您的 iOS 移动设备已安装了 Bitwarden App。
+1、在您的 iOS 移动设备上安装 Bitwarden App。
 
-2、检查你的 Apple Watch，Bitwarden 应该会自动安装在您的手表上。如果没有在您的 Apple Watch 上看到 Bitwarden ，请在 Apple Watch 上手动安装 Bitwarden。
+2、检查你的 Apple Watch，Bitwarden 应该会自动安装在您的手表上。如果没有在您的 Apple Watch 上看到 Bitwarden，请在 Apple Watch 上手动安装 Bitwarden。
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6pWZMbYpUERAe7wPVKBANZ/eb3046159b774c207510b762947e144d/Screen_Shot_2022-12-02_at_3.53.40_PM__2_.png?w=341&#x26;fm=avif" alt=""><figcaption><p>Apple Watch Bitwarden App</p></figcaption></figure></div>
 
-3、在 iPhone 移动 App 上访问您的 Bitwarden 账户，然后选择 <i class="fa-gear-complex">:gear-complex:</i>**设置**选项卡。
+3、在 iPhone 移动 App 上访问您的 Bitwarden 账户，然后点击 <i class="fa-gear-complex">:gear-complex:</i>**设置**选项卡。
 
-4、选择**其他**选项，然后打开**连接到 Watch**。选择后，在弹出窗口中确认该设置已**打开**。
+4、选择**其他**，然后打开**连接到 Watch**。选择后，在弹出窗口中确认该设置已**打开**。
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/349i1GulSBErWTuDSFOgkW/25a10a9b2a8584fb074c205236311fc8/2025-01-22_10-10-42.png?w=361&#x26;fm=avif" alt=""><figcaption><p>连接到 Apple Watch</p></figcaption></figure></div>
 
@@ -42,7 +42,7 @@ TOTP 验证码的生成要求 Bitwarden 高级版或付费组织（家庭版、�
 
 ## 使用 Apple Watch 访问 TOTP 代码 <a href="#sing-the-apple-watch-to-access-totp-codes" id="sing-the-apple-watch-to-access-totp-codes"></a>
 
-1、如果已启用手表 PIN 码，请输入手表 PIN 码解锁 Apple Watch。
+1、如果已启用手表 PIN 码，请输入手表 PIN 码解锁您的 Apple Watch。
 
 2、在 Apple Watch 上选择 Bitwarden。
 
@@ -64,7 +64,7 @@ Bitwarden 的零知识加密与 Apple 的 WatchConnectivity 和安全隔离区 (
 * 在 Apple Watch 上启用手腕检测，以便设备从用户手腕上取下后自动锁定。
 
 {% hint style="warning" %}
-如果启用了「使用 iPhone 解锁」设置，如果设备在附近，解锁连接的 iPhone 时，将自动解锁您的 Apple Watch。这可能会暴露 Apple Watch 上的 Bitwarden 信息。
+如果启用了「使用 iPhone 解锁」设置，如果设备在附近，解锁已连接的 iPhone 时，将自动解锁您的 Apple Watch。这可能会暴露 Apple Watch 上的 Bitwarden 信息。
 {% endhint %}
 
 请参阅 [Apple 的 watchOS 安全文档](https://support.apple.com/zh-cn/guide/security/secc7d85209d/web)以了解更多信息。

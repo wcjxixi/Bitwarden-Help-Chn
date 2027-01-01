@@ -14,13 +14,13 @@ Bitwarden Password Manager 桌面 App 可以作为 SSH 代理来安全地加密�
 
 ## 启用 SSH 代理 <a href="#enable-ssh-agent" id="enable-ssh-agent"></a>
 
-要在 Bitwarden 桌面 App 上启用 SSH 代理，请导航至**设置**然后选中**启用 SSH 代理**。然后，调整**使用 SSH 代理时要求身份验证**设置。该设置将决定 Bitwarden 何时要求验证对 SSH 密钥的访问权限：
+要在 Bitwarden 桌面 App 上启用 SSH 代理，请导航至**设置** → **App 设置**，然后选中**启用 SSH 代理**。接下来，调整**使用 SSH 代理时要求身份验证**设置。该设置将决定 Bitwarden 何时要求验证对 SSH 密钥的访问权限：
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7Fx7AnfIPXmiJpHq1lFhTx/d151287d040a69dcb52d36fc6a4593b9/Enable_SSH_agent_updated.png?w=651&#x26;fm=avif" alt=""><figcaption><p>在桌面客户端上启用 SSH 存储</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/7Fx7AnfIPXmiJpHq1lFhTx/659e42ca15e297405c64759aff04ca97/Enable_SSH_storage_on_desktop_.png?w=643&#x26;fm=avif" alt=""><figcaption><p>在桌面端上启用 SSH 存储</p></figcaption></figure></div>
 
 ### 根据密码库状态的行为 <a href="#behavior-by-vault-state" id="behavior-by-vault-state"></a>
 
-SSH 代理的行为会根据密码库的当前状态而有所不同。以下描述的是启用代理后单账户的行为。
+SSH 代理的行为会根据密码库的当前状态而有所不同。以下描述的是启用代理后单个账户的行为。
 
 <table><thead><tr><th width="183">密码库状态</th><th width="120">代理运行中</th><th width="111.99993896484375">列出请求</th><th>签署请求</th></tr></thead><tbody><tr><td>已注销</td><td>否</td><td></td><td></td></tr><tr><td>已锁定（初始解锁前）</td><td>是</td><td>支持</td><td>提示解锁密码库</td></tr><tr><td>已锁定（初始解锁后）</td><td>是</td><td>支持</td><td>提示解锁密码库，然后提示授权</td></tr><tr><td>已解锁</td><td>是</td><td>支持</td><td>支持</td></tr></tbody></table>
 
@@ -30,13 +30,13 @@ SSH 代理的行为会根据密码库的当前状态而有所不同。以下描�
 
 {% tabs %}
 {% tab title="Windows" %}
-要在 Windows 上启用 Bitwarden SSH 代理，必须禁用 Windows 机器上的 OpenSSH 服务。要禁用 OpenSSH：
+要在 Windows 上启用 Bitwarden SSH 代理，必须先禁用 Windows 机器上的 OpenSSH 服务：
 
-1、在 Windows 机器上，导航至**服务** → **OpenSSH Authentication Agent**。可使用 Windows 搜索栏查找服务。
+1、导航至**服务** → **OpenSSH Authentication Agent**。
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/77fTJpxIBH5ikJYQW1KFL7/0c6fa3b9f68f7a85569ad6ede489979e/openSSH_agent.png?w=700&#x26;fm=avif" alt=""><figcaption><p>Windows 服务面板</p></figcaption></figure></div>
 
-2、打开 OpenSSH Authentication Agent 属性窗口后，将**启动类型**设置设为**禁用**。
+2、在 OpenSSH Authentication Agent 属性窗口中，将**启动类型**设置设为**禁用**。
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/6Ghl3WkroGhoyy4fUMDbCg/800780f201fff9d6dc2de3d6577587ac/Screenshot_2024-12-04_142322.png?w=400&#x26;fm=avif" alt=""><figcaption><p>禁用 OpenSSH 窗口</p></figcaption></figure></div>
 
@@ -44,7 +44,7 @@ SSH 代理的行为会根据密码库的当前状态而有所不同。以下描�
 {% endtab %}
 
 {% tab title="macOS App Store" %}
-要在 macOS 商店下载上启用 Bitwarden SSH 代理：
+要在 macOS App Store 下载上启用 Bitwarden SSH 代理：
 
 1、配置 `SSH_AUTH_SOCK` 变量，使其指向 Bitwarden SSH 代理套接字。在下面的示例中，将 `<user>` 替换为您的用户名：
 
@@ -112,11 +112,11 @@ export SSH_AUTH_SOCK=/home/<user>/.var/app/com.bitwarden.desktop/data/.bitwarden
 ssh-add -L
 ```
 
-## 场景与工作流程 <a href="#scenarios-and-workflows" id="scenarios-and-workflows"></a>
+## 场景和工作流程 <a href="#scenarios-and-workflows" id="scenarios-and-workflows"></a>
 
 代理已启用且操作系统已配置完成后，您就可以在各种工具和工作流程中使用 Bitwarden SSH 密钥了。以下场景将为一系列常见设置和用例提供分步配置指南。
 
-### 使用 SSH 通过 Git 进行身份验证 <a href="#use-ssh-to-authenticate-with-git" id="use-ssh-to-authenticate-with-git"></a>
+### 使用 SSH 对 Git 进行身份验证 <a href="#use-ssh-to-authenticate-with-git" id="use-ssh-to-authenticate-with-git"></a>
 
 SSH 可用于 Git 身份验证。Bitwarden SSH 代理能为您的 Git 工作流增添安全性和易用性。在本示例中，Bitwarden SSH 代理将用于向 GitHub 进行身份验证。
 
@@ -131,7 +131,7 @@ SSH 可用于 Git 身份验证。Bitwarden SSH 代理能为您的 Git 工作流�
 4、在终端测试 GitHub SSH 密钥，例如您使用的是 macOS：
 
 ```bash
-ssh git@github.com
+ssh -T git@github.com
 ```
 
 5、如果成功，Bitwarden 将提示您验证访问请求。选择**授权**以确认。如果成功，您将收到一条验证身份验证尝试的消息：
@@ -160,7 +160,7 @@ ssh -V
 
 ### 为 SSH 签名配置 Git <a href="#configure-git-for-ssh-signing" id="configure-git-for-ssh-signing"></a>
 
-配置 Git 环境以将签名指向 SSH 密钥。为此，您可以设置全局变量或在您的 `.gitconfig` 文件中建立相关说明。
+配置您的 Git 环境以将签名指向您的 SSH 密钥。为此，您可以设置全局变量或在您的 `.gitconfig` 文件中建立相关说明。
 
 #### 设置全局变量 <a href="#set-global-variables" id="set-global-variables"></a>
 
@@ -178,7 +178,7 @@ git config --global gpg.format ssh
 git config --global user.signingkey "<YOUR_PUBLIC_KEY>"
 ```
 
-3、启用自动提交签名。
+3、启用自动提交签名：
 
 ```bash
 git config --global commit.gpgsign true
@@ -188,7 +188,7 @@ git config --global commit.gpgsign true
 
 要使用 `.gitconfig` 文件配置 Git：
 
-1、使用您喜欢的文本编辑器访问 `.gitconfig`：
+1、使用您喜欢的文本编辑器打开 `.gitconfig`：
 
 ```bash
 nano ~/.gitconfig
@@ -223,7 +223,7 @@ git config --global core.sshCommand "C:/Windows/System32/OpenSSH/ssh.exe"
   sshCommand = C:/Windows/System32/OpenSSH/ssh.exe
 ```
 
-2、接下来，可能需要设置 `gpg.ssh.program` 参数：
+2、接下来，您可能会被要求设置 `gpg.ssh.program` 参数：
 
 ```bash
 git config gpg.ssh.program "C:/Windows/System32/OpenSSH/ssh-keygen.exe"
@@ -244,7 +244,7 @@ git config gpg.ssh.program "C:/Windows/System32/OpenSSH/ssh-keygen.exe"
 git config --global gpg.ssh.allowedSigners "$HOME/.ssh/allowedSigners"
 ```
 
-4、将您的公钥添加到 allowedSignersFile 中：
+4、将您的公钥添加到 allowedSignersFile 文件中：
 
 ```shellscript
 # Create allowedSigners file
@@ -270,7 +270,7 @@ git commit -m "This commit is signed using SSH"
 
 7、Bitwarden 将根据用户设置提示您对此密钥的使用进行授权。
 
-<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/0aGz4U3YpB63EHRWVU2YY/d7e7883eb93065205226df80ffebde7c/github_auth_key.png?w=1400&#x26;fm=avif" alt=""><figcaption><p>使用客户端授权 SSH</p></figcaption></figure></div>
+<div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/0aGz4U3YpB63EHRWVU2YY/cb38706d26c1d5769f1d7163066418c7/Authorize_SSH_with_client.png?w=482&#x26;fm=avif" alt=""><figcaption><p>使用客户端授权 SSH</p></figcaption></figure></div>
 
 8、授权后，将初始化 SSH 密钥以批准提交。现在您可以推送提交：
 
@@ -278,17 +278,17 @@ git commit -m "This commit is signed using SSH"
 git push
 ```
 
-9、通过导航到 GitHub commits 以验证您在 Github 上的提交。
+9、通过导航到 GitHub commits 以验证您在 Github 上的提交：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1PR4Sss3Pvf3anlau5AlgC/ecfdb02b50fb83f59a21ebc7ed550042/2025-02-12_14-51-41.png?w=565&#x26;fm=avif" alt=""><figcaption><p>在 GitHub 中验证您的提交</p></figcaption></figure></div>
 
 ## SSH 代理转发 <a href="#ssh-agent-forwarding" id="ssh-agent-forwarding"></a>
 
-SSH 代理转发允许您访问的远程服务器使用您的密钥向其他服务器进行身份验证，而不会将您的私钥暴露在密码库之外。您登录的服务器可以请求您的本地 Bitwarden 实例对远程服务器进行身份验证。在本例中，我们将演示在服务器之间传输一个文件：
+SSH 代理转发允许您访问的远程服务器使用您的密钥向其他服务器进行身份验证，而不会将您的私钥暴露在密码库之外。您登录的服务器可以请求您的本地 Bitwarden 实例对远程服务器进行身份验证。在本例中，我们将演示在服务器之间传输文件：
 
 1、创建新的 SSH 密钥或导入现有的 SSH 密钥到 Bitwarden 桌面 App。
 
-2、打开与要发送文件的服务器的连接，激活代理转发：
+2、通过打开与要发送文件的服务器的连接，以激活代理转发：
 
 ```bash
 ssh -A <Hostname>

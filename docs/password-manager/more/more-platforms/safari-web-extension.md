@@ -16,7 +16,7 @@ Safari 网页扩展具有与以前的 App 扩展完全相同的功能。有关 S
 
 ## 启用扩展 <a href="#enable-the-extension" id="enable-the-extension"></a>
 
-启用 Safari 网页扩展之前，至少要运行一次桌面 App。在 Safari 中：
+启用 Safari 网页扩展之前，请至少运行一次桌面 App。在 Safari 中：
 
 1. 打开 **Safari** 菜单，然后选择**设置**。
 2. 导航到**扩展**页面。

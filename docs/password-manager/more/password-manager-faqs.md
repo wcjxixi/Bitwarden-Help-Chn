@@ -4,7 +4,7 @@
 对应的[官方文档地址](https://bitwarden.com/help/article/product-faqs/)
 {% endhint %}
 
-本文包含有关 **Bitwarden Password Manager** 常规功能的常见问题解答 (FAQ)。
+本文包含有关 **Bitwarden Password Manager** 一般功能的常见问题解答 (FAQ)。
 
 ## 最常问的问题 <a href="#most-asked-questions" id="most-asked-questions"></a>
 
@@ -18,11 +18,7 @@
 
 ### 问：如何更改我的主密码提示？ <a href="#q-how-do-i-change-my-master-password-hint" id="q-how-do-i-change-my-master-password-hint"></a>
 
-**答：**&#x8981;更改您的主密码提示：
-
-1. 在网页 App 中，导航至**设置** → **安全** → **主密码**。
-2. 要仅更改您的提示，请在**当前主密码**、**新主密码**和**确认主密码**框中全部输入您当前的主密码以防止被更改，然后在**主密码提示**框中输入新的提示。
-3. 选择**更改主密码**按钮。
+**答：**&#x8981;更改您的主密码提示，请按照[更改主密码](../../account/master-password.md#change-your-master-password)的工作流程操作。目前，您无法在不更改主密码本身的情况下更改提示。
 
 ### 问：如何更改我的电子邮箱地址？ <a href="#q-how-do-i-change-my-email-address" id="q-how-do-i-change-my-email-address"></a>
 
@@ -40,9 +36,11 @@
 
 更改电子邮箱地址后，您应该立即注销您使用的所有 Bitwarden 客户端 App，然后使用新的凭据重新登录。使用「过时」的电子邮箱地址的会话最终将被注销。
 
+如果您是共享密码库的成员，您的管理员也可能能够[更新您的账户电子邮箱](../../admin-console/manage-members/change-members-account-email-and-name.md)。
+
 ### 问：验证电子邮箱后会解锁哪些功能？ <a href="#q-what-features-are-unlocked-when-i-verify-my-email" id="q-what-features-are-unlocked-when-i-verify-my-email"></a>
 
-**答：**&#x5F53;验证您的电子邮箱地址后，将解锁[创建文件 Send](../bitwarden-send/create-a-send.md)（前提是您具有高级功能权限）。
+**答：**&#x5F53;验证您的电子邮箱地址后，将解锁[创建文件 Send](../bitwarden-send/create-a-send.md)（前提是您具有高级功能权限）。此外，您还必须验证电子邮箱地址才能接受共享密码库[邀请链接](../../admin-console/manage-members/user-management.md#lian-jie-yao-qing)。
 
 ### 问：为什么我的移动 App、桌面 App 或浏览器扩展程序中丢失了密码库项目？ <a href="#q-why-is-a-vault-item-missing-from-my-mobile-app-desktop-app-or-browser-extension" id="q-why-is-a-vault-item-missing-from-my-mobile-app-desktop-app-or-browser-extension"></a>
 
@@ -87,7 +85,7 @@
 
 ### 问：当我清空我的密码库时会发生什么？ <a href="#what-happens-when-i-purge-my-vault" id="what-happens-when-i-purge-my-vault"></a>
 
-**答：**&#x6E05;空**个人密码库**时，所有密码库项目和文件夹都将被删除。清空**组织密码库**时，所有已共享（即归组织所有）的密码库项目都将被删除，但现有的用户、集合和群组将保留在原来的位置。要清空您的密码库：
+**答：**&#x6E05;空**个人密码库**时，所有密码库项目和文件夹都将被删除。清空**共享密码库**时，所有共享密码库项目都将被删除，但现有的用户、共享文件夹和群组将保留。要清空您的密码库：
 
 {% tabs %}
 {% tab title="个人密码库" %}
@@ -101,14 +99,14 @@
 2. 在**危险区域**部分，选择**清除密码库**。您需要确认主密码才能完成清除操作。
 {% endtab %}
 
-{% tab title="组织密码库" %}
+{% tab title="共享密码库" %}
 {% hint style="warning" %}
 清空密码库是永久性的。无法撤销。
 {% endhint %}
 
-要清除组织密码库，您必须是[组织的所有者](../../admin-console/manage-members/member-roles.md)：
+要清除共享密码库，您必须是[组织的所有者](../../admin-console/manage-members/member-roles.md)：
 
-1. 在 Bitwarden 网页 App 中，打开管理控制台然后导航至**设置** → **组织信息**。
+1. 在 Bitwarden 网页 App 中，打开 Admin Console，然后导航至**设置** → **组织信息**。
 2. 在**危险区域**部分，选择**清除密码库**。您需要确认主密码才能完成清除操作。
 {% endtab %}
 {% endtabs %}
@@ -127,11 +125,11 @@
 
 ### 问：卸载或删除我的 Bitwarden App 是否也会删除我的密码库数据吗？ <a href="#q-does-uninstalling-or-deleting-my-bitwarden-app-also-delete-my-vault-data" id="q-does-uninstalling-or-deleting-my-bitwarden-app-also-delete-my-vault-data"></a>
 
-**答：**&#x4E0D;会，删除 Bitwarden App/扩展并不会删除您的密码库数据。密码库数据加密保存在服务器上。如果您希望**永久**删除您的密码库数据，请参阅[删除账户或组织](../../plans-and-pricing/delete-an-account-or-organization.md)。
+**答：**&#x4E0D;会。删除 Bitwarden App / 扩展并不会删除您的密码库数据。密码库数据加密保存在服务器上。如果您希望**永久**删除您的密码库数据，请参阅[删除账户或组织](../../plans-and-pricing/delete-an-account-or-organization.md)。
 
-### 问：Bitwarden 是否管理 Android 手机上的 Firefox 浏览器扩展？ <a href="#q-does-bitwarden-manage-the-firefox-browser-extension-on-android-mobile" id="q-does-bitwarden-manage-the-firefox-browser-extension-on-android-mobile"></a>
+### 问：Bitwarden 是否管理 Android 手机上的浏览器扩展？ <a href="#q-does-bitwarden-manage-the-firefox-browser-extension-on-android-mobile" id="q-does-bitwarden-manage-the-firefox-browser-extension-on-android-mobile"></a>
 
-**答：**&#x41;ndroid 移动设备上有适用于 Firefox 和 Edge 的 Bitwarden 浏览器扩展。但是，此扩展并未得到 Bitwarden 的正式支持，并且团队意识到此客户端中的某些功能无法正常工作。Android 用户可能更喜欢使用 Bitwarden [移动 App](../getting-started/getting-started-mobile.md) 作为官方支持的密码管理器客户端。
+**答：**&#x4E0D;。这些扩展并未得到 Bitwarden 的官方支持，并且已知自 2026.1 起无法正常工作。Android 用户应使用 Bitwarden [移动 App](../getting-started/getting-started-mobile.md) 作为官方支持的密码管理器客户端。
 
 ### 问：Bitwarden 是否有任何可以调整图形或性能的设置？ <a href="#q-does-bitwarden-have-any-settings-that-can-be-adjusted-for-graphics-or-performance" id="q-does-bitwarden-have-any-settings-that-can-be-adjusted-for-graphics-or-performance"></a>
 
