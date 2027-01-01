@@ -4,10 +4,10 @@
 对应的[官方文档地址](https://bitwarden.com/help/article/about-send/)
 {% endhint %}
 
-Bitwarden Send 是一种工具，可通过安全临时的链接直接向任何人传输敏感文本或文件。Send 可用于传输多达 1000 个加密字符的文本或多达 500 MB（移动设备上为 100 MB）的文件，并可以通过文本、电子邮件或任何您喜欢的通信渠道[与任何人分享](receive-a-send.md)。
+Bitwarden Send 是一种通过安全临时的链接直接向任何人传输敏感文本或文件的工具。Send 可用于传输多达 1000 个加密字符的文本或多达 500 MB（移动设备上为 100 MB）的文件，并可以通过文本、电子邮件或任何您喜欢的通信渠道[与任何人分享](receive-a-send.md)。
 
 {% hint style="info" %}
-如果您是在[管理 Send 和共享](../../admin-console/oversight-visibility/enterprise-policies.md#manage-send-and-share)策略下关闭了 Send 功能的共享密码库成员，您对 Send 的访问将受到限制：
+如果您是共享密码库成员，并且在[管理 Send 和共享](../../admin-console/oversight-visibility/enterprise-policies.md#manage-send-and-share)策略下关闭了 Send 功能，您对 Send 的访问将受到限制：
 
 * 您无法创建新的 Send，也无法编辑现有的 Send。
 * 您可以在所有 Bitwarden 客户端（网页 App 除外）的 **Send** 页面查看和删除 Send。
@@ -50,7 +50,7 @@ Bitwarden Send 是一种工具，可通过安全临时的链接直接向任何�
 
 <summary><strong>动态的短暂</strong></summary>
 
-Send 是为短暂分享而设计的，所以您[创建的每一个 Send](create-a-send.md) 都有一个可指定的[生命周期](send-lifespan.md)（最长 31 天），生命周期可以使用预先设置的选项或自定义的时间戳来进行选择。当达到删除日期时，该 Send 及其内容将被完全清除。使用额外的选项，如[到期日期](send-lifespan.md#expiration-date)和[最大访问次数](send-lifespan.md#maximum-access-count)，依据您的意愿确保终止接收者的访问。
+Send 是为短暂分享而设计的，所以您[创建的每一个 Send](create-a-send.md) 都有一个可指定的[生命周期](send-lifespan.md)（最长 31 天），生命周期可以从几个选项中选择或自定义时间戳。当达到删除日期时，该 Send 及其内容将被完全清除。使用其他选项，如[到期日期](send-lifespan.md#expiration-date)和[最大访问次数](send-lifespan.md#maximum-access-count)，确保依据您的意需求来终止接收者的访问权限。
 
 </details>
 
@@ -58,9 +58,9 @@ Send 是为短暂分享而设计的，所以您[创建的每一个 Send](create-
 
 <summary><strong>灵活的隐私</strong></summary>
 
-您可以使用多种灵活的隐私选项来保护您的 Send 的内容：
+您可以使用多种灵活的隐私选项来保护您的 Send：
 
-* 通过[配置密码](send-privacy.md#send-passwords)设置访问权限
+* [配置密码](send-privacy.md#send-passwords)设置访问权限
 * 对指定的接收者[电子邮箱验证](send-privacy.md#email-verified-recipients)访问权限
 * [对接收者隐藏您的电子邮箱地址](send-privacy.md#hide-email)
 
@@ -69,7 +69,7 @@ Send 是为短暂分享而设计的，所以您[创建的每一个 Send](create-
 </details>
 
 {% hint style="info" %}
-个人密码库项目的附件和所有 Send 均使用高级版订阅或组织授予的个人存储空间。组织拥有的项目的附件使用共享的组织存储空间。了解如何[添加存储空间](../your-vault/vault-items/file-attachments.md#add-storage-space)。
+个人密码库项目和所有 Send 的附件均使用高级版订阅或企业版订阅提供的独立存储空间。共享密码库中的项目的附件使用共享密码库的公共存储空间。了解如何[添加存储空间](../your-vault/vault-items/file-attachments.md#add-storage-space)。
 {% endhint %}
 
 ## 下一步 <a href="#next-steps" id="next-steps"></a>

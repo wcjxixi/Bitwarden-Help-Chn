@@ -123,7 +123,7 @@
     * [创建 & 编辑 Send](docs/password-manager/bitwarden-send/create-a-send.md)
     * [接收 Send](docs/password-manager/bitwarden-send/receive-a-send.md)
     * [Send 生命周期](docs/password-manager/bitwarden-send/send-lifespan.md)
-    * [Send 隐私](docs/password-manager/bitwarden-send/send-privacy.md)
+    * [=Send 隐私](docs/password-manager/bitwarden-send/send-privacy.md)
     * [CLI 上的 Send](docs/password-manager/bitwarden-send/send-from-cli.md)
     * [Send 加密](docs/password-manager/bitwarden-send/send-encryption.md)
     * [\*Send FAQ](docs/password-manager/bitwarden-send/send-faqs.md)
