@@ -8,7 +8,7 @@ Bitwarden 目前提供两种具有不同功能和用例的 API：
 
 ## 公共 API <a href="#public-api" id="public-api"></a>
 
-Bitwarden 公共 API 为组织提供了一套用于管理成员、集合、群组、事件日志和策略的工具。
+Bitwarden 公共 API 为组织提供了一套用于管理成员、共享文件夹、群组、事件日志和策略的工具。
 
 公共 API 是一个 RESTful API，具有可预测的面向资源的 URL，接受 JSON 编码的请求正文，返回 JSON 编码的响应，并使用标准的 HTTP 响应代码、身份验证和动词。
 

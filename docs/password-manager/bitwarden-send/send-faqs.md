@@ -1,7 +1,7 @@
-# Send FAQ
+# \*Send FAQ
 
 {% hint style="success" %}
-对应的[官方文档地址](https://bitwarden.com/help/article/send-faqs/)
+~~对应的~~[~~官方文档地址~~](https://bitwarden.com/help/article/send-faqs/)
 {% endhint %}
 
 ### 问：为什么我无法创建文件 Send？ <a href="#q-why-cant-i-create-a-file-send" id="q-why-cant-i-create-a-file-send"></a>

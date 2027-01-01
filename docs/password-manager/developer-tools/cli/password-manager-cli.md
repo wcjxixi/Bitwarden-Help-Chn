@@ -4,7 +4,7 @@
 对应的[官方文档地址](https://bitwarden.com/help/article/cli/)
 {% endhint %}
 
-Bitwarden 命令行界面 (CLI) 是一个强大且功能齐全的工具，用于访问和管理您的密码库。您在其他 Bitwarden 客户端应用程序（桌面、浏览器扩展等）能找到的许多功能也可以通过 CLI 实现。
+Bitwarden 命令行界面 (CLI) 是一个强大且功能齐全的工具，用于访问和管理您的密码库。您在其他 Bitwarden 客户端应用程序（桌面、浏览器扩展等）能找到的许多功能，都可以通过 CLI 实现。
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/269bjiuC0f18YVu0VYJO9V/e192e552baa3bfe2f2efba30161f4a70/cli.png?w=799&#x26;fm=avif" alt=""><figcaption><p>Bitwarden CLI</p></figcaption></figure></div>
 
@@ -14,15 +14,15 @@ Bitwarden CLI 是自带文档的。在命令行中，使用以下命令了解可
 bw --help
 ```
 
-或者，在任何 `bw` 命令上传递 `--help` 选项，以查看命令可用的选项和示例：
+或者，在任何 `bw` 命令上传递 `--help` 选项，以查看可用的选项和示例：
 
 ```shellscript
 bw list --help
 
-bw share --help
+bw move --help
 ```
 
-您所需要的大部分信息都可以通过 `--help` 来获取，然而这篇文章复制了所有这些信息，并对一些主题进行了更深入的探讨。
+您所需要的大部分信息都可以通过 `--help` 来获取，然而这篇文章汇总了所有这些信息，并对某些主题进行了更深入的探讨。Bitwarden 客户端的最新更新已将**集合**重命名为**共享文件夹**，但 CLI 命令和参数中仍将继续使用 `collection`。
 
 ## 下载和安装 <a href="#download-and-install" id="download-and-install"></a>
 
@@ -34,13 +34,13 @@ bw share --help
 
 {% tabs %}
 {% tab title="本地可执行文件" %}
-CLI 的本地打包版本可用于每个平台，并且无须依赖。使用以下链接下载：
+每个平台都提供了原生打包的 CLI 版本，且无须任何依赖。使用以下链接下载：
 
 * <i class="fa-windows">:windows:</i> [Windows x64](https://vault.bitwarden.com/download/?app=cli\&platform=windows)
 * <i class="fa-apple">:apple:</i> [macOS x64](https://vault.bitwarden.com/download/?app=cli\&platform=macos)
 * <i class="fa-linux">:linux:</i> [Linux x64](https://vault.bitwarden.com/download/?app=cli\&platform=linux)
 
-请注意，当使用下载的本机可执行文件时，您需要将可执行文件添加到您的 PATH 中，或者从文件下载到的目录运行命令。
+请注意，当使用下载的本地可执行文件时，您需要将可执行文件添加到您的 PATH 中，否则需要从文件下载到的目录运行命令。
 
 {% hint style="success" icon="lightbulb" %}
 在 Linux 和 UNIX 系统中，您可能会收到 `Permission denied`（权限被拒绝）的消息。通过运行下面的命令授予权限：
@@ -243,11 +243,7 @@ bw list items --session "5PBYGU+5yt3RHcCjoeJKx/wByU34vokGRZjXpSH7Ylo8w=="
 ```
 
 {% hint style="success" icon="lightbulb" %}
-`BW_SESSION` 环境变量仅绑定到活动的终端会话，因此关闭终端窗口等同于锁定密码库。您也可以通过运行以下命令来销毁一个活动会话密钥以锁定您的密码库：
-
-```shellscript
-bw lock
-```
+完成后，请务必使用 `bw lock` 或 `bw logout` 命令结束会话。这将使当前会话密钥失效。
 {% endhint %}
 
 ## 核心命令 <a href="#core-commands" id="core-commands"></a>
@@ -283,14 +279,15 @@ bw get template item | jq ".name=\"My Login Item\" | .login=$(bw get template it
 
 #### create 其他项目类型 <a href="#create-other-item-types" id="create-other-item-types"></a>
 
-`create` 命令默认创建登录项目，但您可以使用 [jq 之类的命令行 JSON 处理器](https://stedolan.github.io/jq/)更改 `.type=` 属性以创建其他项目类型：
+`create` 命令默认创建登录项目，但您可以使用 [jq 之类的命令行 JSON 处理器](https://stedolan.github.io/jq/)更改 `.type=` 属性以创建其他[项目类型](../../your-vault/vault-items/)：
 
-| 名称   | 值         |
-| ---- | --------- |
-| 登录   | `.type=1` |
-| 安全笔记 | `.type=2` |
-| 支付卡  | `.type=3` |
-| 身份   | `.type=4` |
+| 名称     | 值         |
+| ------ | --------- |
+| 登录     | `.type=1` |
+| 安全笔记   | `.type=2` |
+| 支付卡    | `.type=3` |
+| 身份     | `.type=4` |
+| SSH 密钥 | `.type=5` |
 
 例如，以下命令将创建一个安全笔记：
 
@@ -299,7 +296,7 @@ bw get template item | jq '.type = 2 | .secureNote.type = 0 | .notes = "Contents
 ```
 
 {% hint style="info" %}
-请注意，在上面的示例中，安全笔记需要一个子模板 (`.secureNote.type`)。您可以使用 `bw get template` 查看项目类型的子模板（详细见[此处](password-manager-cli.md#get)）。
+请注意，在上面的示例中，安全笔记需要一个子模板 (`.secureNote.type`)。您可以使用 `bw get template` 查看项目类型的子模板（详情请参阅[此处](password-manager-cli.md#get)）。
 {% endhint %}
 
 #### **create** attachment <a href="#create-attachment" id="create-attachment"></a>
@@ -388,9 +385,21 @@ bw get template item | jq ".name=\"My Login Item\" | .login=$(bw get template it
 ```
 {% endhint %}
 
+#### get fingerprint
+
+获取用户的 `fingerprint` 短语。您可以直接指定 `userId`，也可以使用快捷方式 `me` 获取您自己的指纹短语：
+
+```shellscript
+bw get fingerprint <userId>
+```
+
+```shellscript
+bw get fingerprint me
+```
+
 ### edit
 
-&#x20;`edit` 用于编辑密码库中的对象（ `item`、`item-collections` 等）：
+&#x20;`edit` 用于编辑密码库中的对象（`item`、`item-collections` 等）：
 
 ```shellscript
 bw edit (item|item-collections|folder|org-collection) <id> [encodedJson] [options]
@@ -409,7 +418,7 @@ bw edit (item|item-collections|folder|org-collection) <id> [encodedJson] [option
 bw get item 7ac9cae8-5067-4faf-b6ab-acfd00e2c328 | jq '.login.password="newp@ssw0rd"' | bw encode | bw edit item 7ac9cae8-5067-4faf-b6ab-acfd00e2c328
 ```
 
-或者，编辑一个集合：
+或者，编辑项目所在的共享文件夹：
 
 ```shellscript
 bw get collection ee9f9dc2-ec29-4b7f-9afb-aac8010631a1 | jq '.name="My Collection"' | bw encode | bw edit item-collections ee9f9dc2-ec29-4b7f-9afb-aac8010631a1
@@ -425,13 +434,21 @@ bw get collection ee9f9dc2-ec29-4b7f-9afb-aac8010631a1 | jq '.name="My Collectio
 bw list (items|folders|collections|organizations|org-collections|org-members) [options]
 ```
 
-`list` 命令的选项是**筛选器**，其决定了返回的内容，其包括 `--url <url>`、`--folderid <folderid>`、`--collectionid <collectionid>`、`--organizationid <organizationid>` 以及 `--trash`。任何筛选器都接受 `null` 或 `notnull`。在一个命令中组合多个筛选器将执行逻辑 OR 运算，例如：
+您可以向 `list` 命令添加**筛选**，以缩小返回结果的范围：
+
+* `--url <url>`
+* `--folderid <folderid>`
+* `--collectionid <collectionid`
+* `--organizationid <organizationid>`
+* `--trash`
+
+任何筛选都接受 `null` 或 `notnull`。在一个命令中组合使用多个筛选将执行逻辑 OR 运算，例如：
 
 ```shellscript
 bw list items --folderid null --collectionid null
 ```
 
-此命令将返&#x56DE;_&#x4E0D;属&#x4E8E;_&#x4EFB;何文件夹或集合的项目。
+此命令将返回不属于任何文件夹或共享文件夹的项目。
 
 另外，您可以使用 `--search <search-term>` 来搜索明确的对象。将筛选器和搜索结合在一个命令中将执行逻辑 AND 运算，例如：
 
@@ -486,21 +503,21 @@ bw report password-health > password-health.json
 bw delete (item|attachment|folder|org-collection) <id> [options]
 ```
 
-默认情况下，delete 将「软删除」一个项目（即将其发送到回收站）。您可以使用 `-p`，`--permanent` 选项永久删除项目。
+默认情况下，`delete` 将「软删除」一个项目（即将其发送到回收站）。您可以使用 `-p`、`--permanent` 选项永久删除项目。
 
 ```shellscript
 bw delete item 7063feab-4b10-472e-b64c-785e2b870b92 --permanent
 ```
 
-要删除 `org-collection`，您还需要指定 `--organizationid <organizationid>` 。请参阅[组织 ID](password-manager-cli.md#organization-ids)。
+要删除 `org-collection`，您还需要指定 `--organizationid <organizationid>`。请参阅[组织 ID](password-manager-cli.md#organization-ids)。
 
 {% hint style="warning" %}
-使用 `delete` 「软删除」的项目可以使用 `restore` 命令恢复（请参阅[详细信息](password-manager-cli.md#restore)），但是使用 `delete --permanent` 删除的项目**将被完全删除并且无法恢复**。
+使用 `delete` 「软删除」的项目可以使用 `restore` 命令恢复（请参阅[详细信息](password-manager-cli.md#restore)），但是使用 `delete --permanent` 删除的项目**将被彻底删除并且无法恢复**。
 {% endhint %}
 
 ### restore
 
-`restore` 命令用于从回收站中恢复已删除的对象。`restore` 仅使用确切的 `id` 作为其参数。
+`restore` 命令用于从回收站中恢复已删除的对象。`restore` **仅使用确切的** `id` 作为其参数。
 
 ```shellscript
 bw restore (item) <id> [options]
@@ -514,7 +531,7 @@ bw restore item 7063feab-4b10-472e-b64c-785e2b870b92
 
 ### send
 
-`send` 命令用于创建一个 [Bitwarden Send](../../bitwarden-send/about-send.md) 对象进行短暂的共享。本节将详细介绍简单的 `send` 操作，然而 Send 是一个高度灵活的工具，我们建议参阅 [CLI 上的 Send](../../bitwarden-send/send-from-cli.md) 这篇专门的文章。
+`send` 命令用于创建一个 [Bitwarden Send](../../bitwarden-send/about-send.md) 对象进行短暂的共享。本节将详细介绍简单的 `send` 操作，但 Send 是一个高度灵活的工具，我们建议参阅 [CLI 上的 Send](../../bitwarden-send/send-from-cli.md) 这篇专门的文章。
 
 要创建一个简单的文本 Send：
 
@@ -540,7 +557,7 @@ bw receive --password passwordforaccess https://vault.bitwarden.com/#/send/yawoi
 
 ### 组织 ID <a href="#organization-ids" id="organization-ids"></a>
 
-从 CLI 访问组织经常需要知道组织的 ID 以及单个[成员](../../../admin-console/manage-members/user-management.md)的 ID 和[集合](../../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)的 ID。
+从 CLI 访问组织需要知道组织的 ID 以及单个[成员](../../../admin-console/manage-members/user-management.md)的 ID 和[共享文件夹](../../../admin-console/manage-shared-items/shared-folder/about-shared-folder.md)的 ID。
 
 使用 `bw list` 命令从 CLI 直接检索这些信息，例如：
 
@@ -551,7 +568,7 @@ bw list org-collections --organizationid 4016326f-98b6-42ff-b9fc-ac63014988f5
 ```
 
 {% hint style="success" icon="lightbulb" %}
-您可以同时 `bw list`  `collections` 和 `org-collections`。`bw list collections`  将列&#x51FA;_&#x6240;&#x6709;_&#x96C6;合，而与它们所属的组织无关。`bw list org-collections` &#x5C06;_&#x4EC5;_&#x5217;出属于使用 `--organizationid` 指定的组织的集合。
+您可以同时 `bw list`  `collections` 和 `org-collections`。`bw list collections`  将列出所有共享文件夹，而与它们所属的组织无关。`bw list org-collections` 将仅列出属于使用 `--organizationid` 指定的组织的共享文件夹。
 {% endhint %}
 
 ### move
@@ -577,6 +594,15 @@ echo '["bq209461-4129-4b8d-b760-acd401474va2"]' | bw encode | bw move ed42f44c-f
 ### confirm
 
 `confirm` 命令用于确认已接受邀请的[受邀成员](../../../admin-console/manage-members/user-management.md#confirm)加入您的组织：
+
+{% hint style="warning" %}
+在执行 `confirm` 命令之前，强烈建议管理员验证请求的合法性，确保用户自行报告的指纹短语与您希望确认的用户关联的指纹短语相匹配：
+
+* 在 Admin Console 中，您可以在[确认步骤](../../../admin-console/manage-members/user-management.md#confirm)中查看用户关联的指纹短语。
+* 在 CLI 中，您可以使用命令 `bw get fingerprint` 查看用户的关联指纹短语，其中 `<id>` 是该成员的用户标识符。用户标识符可以通过[公共 API](../../../admin-console/bitwarden-public-api.md) 获取。
+
+用户被验证后，其便可解密共享密码库数据，因此在验证之前，确保用户自行报告的指纹短语与预期值匹配是一个重要的步骤。
+{% endhint %}
 
 ```shellscript
 bw confirm org-member <id> --organizationid <orgid>
@@ -636,7 +662,7 @@ bw device-approval deny-all --organizationid <organizationId>
 
 ### config
 
-`config` 命令用于指定 Bitwarden CLI 说使用的设置：
+`config` 命令用于指定 Bitwarden CLI 要使用的设置：
 
 ```shellscript
 bw config server <setting> [value]
@@ -649,27 +675,29 @@ bw config server https://your.bw.domain.com
 ```
 
 {% hint style="success" %}
-您可以通过传递不带值的 `bw config server` 来读取当前已连接的服务器。
-{% endhint %}
-
-具有唯一设置的用户可以选择使用以下方法单独指定每一个服务的 URL：
+运行以下命令连接到 Bitwarden [EU 服务器](../../../security/server-geographies.md)：
 
 ```shellscript
-bw config --web-vault <url>
-bw config --api <url>
-bw config --identity <url>
-bw config --icons <url>
-bw confbw config server --web-vault <url>
-bw config server --api <url>
-bw config server --identity <url>
-bw config server --icons <url>
-bw config server --notifications <url>
-bw config server --events <url>
-bw config server --key-connector <url>
+bw config server https://vault.bitwarden.eu
+```
+
+传递 `bw config server` 而不指定值，以读取您连接的服务器。
+{% endhint %}
+
+对于配置特殊的用户，可以选择单独指定每个服务的 URL。请注意，任何后续的 `config` 命令都会覆盖之前的所有配置，因此每次更改时都必须单独运行此命令：
+
+```shellscript
+bw config server --web-vault <url> \
+  --api <url> \
+  --identity <url> \ 
+  --icons <url> \
+  --notifications <url> \
+  --events <url> \
+  --key-connector <url>
 ```
 
 {% hint style="info" %}
-如果您的组织使用 [Key Connector](../../../self-hosting/key-connector/about-key-connector.md) 并且您在[移除您的主密码](../../../account/log-in-and-unlock/using-single-sign-on/using-login-with-sso.md#login-using-sso)后使用 `--apikey` 选项登录，则需要运行 `bw config server --key-connector` 命令。
+如果您的组织使用 [Key Connector](../../../self-hosting/key-connector/about-key-connector.md)，并且您在[移除您的主密码](../../../account/log-in-and-unlock/using-single-sign-on/using-login-with-sso.md#login-using-sso)后使用 `--apikey` 选项登录，则需要运行 `bw config server --key-connector` 命令。
 
 联系组织所有者以获取所需的 URL。
 {% endhint %}
@@ -682,7 +710,7 @@ bw config server --key-connector <url>
 bw sync
 ```
 
-您可以传递 `--last` 选项，以仅返回上次执行同步的时间戳（[ISO 8601](https://zh.wikipedia.org/wiki/ISO_8601)）。
+您可以传递 `--last` 选项，以仅返回上次执行同步的时间戳 ([ISO 8601](https://zh.wikipedia.org/wiki/ISO_8601))。
 
 {% hint style="success" icon="lightbulb" %}
 重要的是要知道 `sync` **仅从服务器执行拉取操作**。任何时候您更改密码库时（例如 `create`、`edit`、`delete`），数据都会自动推送到服务器。
@@ -714,7 +742,17 @@ bw import lastpasscsv /Users/myaccount/Documents/mydata.csv
 
 {% hint style="success" icon="lightbulb" %}
 Bitwarden 支持多种导入格式，太多了而无法在这里一一列出！使用 `bw import --formats` 在  CLI 中返回列表，或[参阅这里](../../import-and-export/import-and-export-faqs.md#q-what-file-formats-does-bitwarden-support-for-import)。
+
+如果您要导入的是[用密码创建的加密 .json 文件](../../import-and-export/encrypted-exports.md)，则在导入完成之前，系统会提示您输入密码。
 {% endhint %}
+
+#### 导入到组织密码库 <a href="#import-to-an-organization-vault" id="import-to-an-organization-vault"></a>
+
+使用带有 `--organizationid` 选项的 `import` 命令，可以将数据导入到组织密码库中：
+
+```shellscript
+bw import --organizationid cf14adc3-aca5-4573-890a-f6fa231436d9 bitwardencsv ./from/source.csv
+```
 
 ### export
 
@@ -886,7 +924,7 @@ zinit creinstall ~/.local/share/zsh/completions
 
 如果您的自托管 Bitwarden 服务器公开为自签名 TLS 证书，请指定 Node.js 环境变量 [`NODE_EXTRA_CA_CERTS`](https://nodejs.org/api/cli.html#cli_node_extra_ca_certs_file)：
 
-<i class="fa-linux">:linux:</i><i class="fa-apple">:apple:</i> Bash：
+<i class="fa-linux">:linux:</i> <i class="fa-apple">:apple:</i> Bash：
 
 ```shellscript
 export NODE_EXTRA_CA_CERTS="absolute/path/to/your/certificates.pem"
@@ -934,7 +972,7 @@ CLI 不支持 FIDO2 和 Duo。
 
 | 名称    | 值 |
 | ----- | - |
-| 基础域   | 0 |
+| 域名    | 0 |
 | 主机    | 1 |
 | 开始于   | 2 |
 | 精确    | 3 |

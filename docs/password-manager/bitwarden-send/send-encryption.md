@@ -4,7 +4,7 @@
 协议对应的[官方文档地址](https://bitwarden.com/help/article/send-encryption/)
 {% endhint %}
 
-Send 是一种安全和短暂的机制，用于向任何人传输敏感信息，包括纯文本和文件。正如[关于 Send](about-send.md) 一文所指出的，Send 是**端到端加密**的，这意味着加密（如下所述）和解密发生在客户端内。当您创建一个 Send 时：
+[Send](about-send.md) 是一种安全和短暂的机制，用于向任何人传输敏感信息，包括纯文本和文件。Send 是**端到端加密**的，这意味着加密（如下所述）和解密发生在客户端内。当您创建一个 Send 时：
 
 1、生成一个用于 Send 的新的 128 位秘钥。
 
@@ -20,15 +20,15 @@ Send 是一种安全和短暂的机制，用于向任何人传输敏感信息，
 
 ## Send 解析 <a href="#send-anatomy" id="send-anatomy"></a>
 
-打开 [Send 链接](receive-a-send.md)即可解密 Send 内容，该链接由唯一的 Send ID 和衍生的加密密钥构成：
+打开 [Send 链接](receive-a-send.md)即可解密 Send 内容，该链接由唯一的 Send ID 和派生的加密密钥构成：
 
 `https://vault.bitwarden.com/#/send_id/encryption_key`
 
-这包括几个组件：
+它包括几个组件：
 
-<table><thead><tr><th width="100">组件</th><th>示例</th></tr></thead><tbody><tr><td>协议</td><td>https://</td></tr><tr><td>域名</td><td>vault.bitwarden.com</td></tr><tr><td>锚点/碎片/哈希</td><td><p>锚点/碎片/哈希包含 URL 的 Send ID 和 Send 密钥。</p><p></p><p>在示例链接中，表示为 <code>#/send_id/encryption_key</code>。</p></td></tr></tbody></table>
+<table><thead><tr><th width="100">组件</th><th>示例</th></tr></thead><tbody><tr><td>协议</td><td>https://</td></tr><tr><td>域名</td><td>vault.bitwarden.com</td></tr><tr><td>锚点/片段/哈希</td><td><p>锚点/片段/哈希包含 URL 的 Send ID 和 Send 密钥。</p><p></p><p>在示例链接中，表示为 <code>#/send_id/encryption_key</code>。</p></td></tr></tbody></table>
 
-锚点/碎片/哈希不会发送到服务器。该信息在浏览器本地用于识别和解密 Send 内容。
+锚点/片段/哈希不会发送到服务器。该信息在浏览器本地用于识别和解密 Send 内容。
 
 ## Send 解密 <a href="#send-decryption" id="send-decryption"></a>
 
@@ -50,7 +50,7 @@ Send 是一种安全和短暂的机制，用于向任何人传输敏感信息，
 传输 Bitwarden Send 链接时，您可以使用一些可选的步骤来提高其安全性：
 
 1. 为 Send 添加密码然后通过单独的渠道分享此密码。
-2. 要求对指定的 Send 收件人进行电子邮箱验证。
+2. 要求对指定的 Send 接收者进行电子邮箱验证。
 
 {% hint style="success" icon="lightbulb" %}
 您可以发送不包含密钥的链接（即最后一个正斜杠之前的所有内容）并通过单独的通道发送密钥。这种额外的安全措施可以利用上述的两个选项。重新组装 Send URL 时，请确保同时包含 Send ID 和加密密钥。
