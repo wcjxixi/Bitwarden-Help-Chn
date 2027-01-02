@@ -4,11 +4,11 @@
 对应的[官方文档地址](https://bitwarden.com/help/totp-sync/)
 {% endhint %}
 
-将 Authenticator 与 Password Manager 连接以同步您的验证码。激活后，Bitwarden App 将与您添加或编辑的任何代码（本地代码除外）保持同步。这可以帮助您从任一 App 快速查找和使用 TOTP：
+将 Authenticator 与 Password Manager 连接以同步您的验证码。激活后，Bitwarden App 将与您添加或编辑的任何代码（本地代码除外）保持同步。这有助于您通过任一 App 快速查找和使用 TOTP：
 
 <div align="left" data-with-frame="true"><figure><img src="https://bitwarden.com/assets/1DcAOWrPp1qDkIILFUu1f9/59504e02563a5a6faac1635b7e2b843f/2025-05-21_10-33-42.png?w=779&#x26;fm=avif" alt=""><figcaption><p>在 Bitwarden Authenticator（左）和 Password Manager（右）之间同步</p></figcaption></figure></div>
 
-如果您有多个 Password Manager 账户，您可以选择要与 Authenticator 同步的账户。同样，存储在 Authenticator 中的本地代码可以保持独立，也可以将它们移动到 Password Manager 以便从两个 App 进行访问。
+如果您有多个 Password Manager 账户，您可以选择要与 Authenticator 同步的账户。同样，存储在 Authenticator 中的本地代码可以保持独立，也可以将它们移动到 Password Manager，以便从两个 App 进行访问。
 
 {% hint style="info" %}
 如果您希望仅将验证码保存在一个 Bitwarden App 中，请不要同步您的账户。这有两种选择：
@@ -23,7 +23,7 @@
 
 ### 同步保存在 Bitwarden 密码库中的代码 <a href="#sync-codes-saved-in-your-bitwarden-vault" id="sync-codes-saved-in-your-bitwarden-vault"></a>
 
-要使用此功能，您必须拥有 iOS 或 Android 12+。要在两个 Bitwarden App 之间同步 TOTP：
+要使用此功能，您必须使用 iOS 或 Android 12+。要在两个 Bitwarden App 之间同步 TOTP：
 
 1. 确保您的设备上安装了 [Bitwarden Authenticator](https://bitwarden.com/download/#bitwarden-authenticator) 和 [Bitwarden Password Manager](https://bitwarden.com/download/#mobile-applications)。
 2. 在 Password Manager 中，登录要与 Authenticator 同步的账户。
@@ -40,12 +40,16 @@
 1. 在 Bitwarden Authenticator 中，长按该代码。
 2. 点击**复制到 Bitwarden 密码库**。
 3. 这将打开 Password Manager 并搜索匹配的登录项目。
-   * 如果找到匹配的登录项目，点击该登录项目。编辑或输入任何其他详细信息，然后在完成后点击 <i class="fa-circle-check">:circle-check:</i>**检查图标**。
-   * 如果未找到匹配的登录项目，点击 <i class="fa-plus">:plus:</i>**新增项目**。编辑或输入任何其他详细信息，然后在完成后点击 <i class="fa-circle-check">:circle-check:</i>**检查图标**。
+   * 如果找到匹配的登录项目，点击该登录项目。编辑或输入任何其他详细信息，然后在完成后点击 <i class="fa-circle-check">:circle-check:</i>**勾选**图标。
+   * 如果未找到匹配的登录项目，点击 <i class="fa-plus">:plus:</i>**新增项目**。编辑或输入任何其他详细信息，然后在完成后点击 <i class="fa-circle-check">:circle-check:</i>**勾选**图标。
+
+{% hint style="info" %}
+手动复制代码是单向传输，与 Password Manager 中的**允许验证器同步**设置无关。此同步设置仅控制是否在 Authenticator 中显示您密码库中已保存的 TOTP。如果您只想将本地代码从 Authenticator 移动到 Bitwarden 密码库，请勿启用此设置。
+{% endhint %}
 
 ## 同步工作原理 <a href="#how-syncing-works" id="how-syncing-works"></a>
 
-尽管各个平台的核心密钥交换工作流程是相同的，但用于实现 Password Manager 和 Authenticator 之间同步的安全存储和通信方法则因 Android 或 iOS 而异：
+尽管平台之间的核心密钥交换工作流程是相同的，但用于实现 Password Manager 和 Authenticator 之间同步的安全存储和通信方法则因 Android 或 iOS 而异：
 
 {% tabs %}
 {% tab title="Android" %}
@@ -55,7 +59,7 @@
 2. 您现有的**账户加密密钥**将本地持久化存储，这将允许在 TOTP 同步需要时使用它来解密 Password Manager 项目数据。
 
 {% hint style="success" %}
-AIDL 是一种进程间通信 (IPC) 抽象，它允许 Authenticator 和 Password Manager 安全地连接，而设备中的任何其他组件都无法访问交换的信息。
+AIDL 是一种进程间通信 (IPC) 抽象，它允许 Authenticator 和 Password Manager 安全地交换数据，而无需对您设备的任何其他组件授予访问权限。
 {% endhint %}
 
 当您打开 Authenticator 并且**允许验证器同步**被激活时：
@@ -91,3 +95,15 @@ AIDL 是一种进程间通信 (IPC) 抽象，它允许 Authenticator 和 Passwor
 > **\[译者注]**：App Group 是 Apple 提供的允许同一开发者账号下的多个 App 或 Extension 共享数据（如登录状态）的机制。它通过提供一个共享的容器 (Shared Container)，使得不同的 App 或 Extension 可以访问同一份数据，从而突破 iOS 沙盒 (Sandbox) 的限制，实现跨 App 数据共享。
 {% endtab %}
 {% endtabs %}
+
+## 注销对同步的影响 <a href="#how-logout-affects-sync" id="how-logout-affects-sync"></a>
+
+同步 TOTP 代码需要登录 Password Manager。用于解密和重新加密您的密码库项目的账户加密密钥仅在您登录期间保存在本地。注销 Password Manager 会导致保存的账户加密密钥被清除。Password Manager 将无法再处理 Authenticator 同步请求，并且您同步的 TOTP 代码将无法在 Authenticator 中使用，直到您重新登录。以下几种操作可能会导致您注销 Password Manager：
+
+* 会话到期
+* KDF 设置更改
+* 手动注销
+
+{% hint style="warning" %}
+同步的 TOTP 代码不会单独存储在您的设备上。如果您依赖 Bitwarden Authenticator 为您的 Bitwarden 账户进行两步登录，则注销 Password Manager 将导致您无法访问这些代码。我们建议您准备一个备用的两步登录方式。
+{% endhint %}
